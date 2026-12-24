@@ -1,0 +1,6 @@
+# host test: gcc -std=c11 -Wall -Wextra -Werror -O2 -IBSP/Inc -o /tmp/rb_test/ring_buffer_test tests/ring_buffer_test.c BSP/Src/ring_buffer.c && /tmp/rb_test/ring_buffer_test
+ring_buffer_test: ALL PASS
+exit=0
+
+# sanitizer run
+ring_buffer_test: ALL PASS

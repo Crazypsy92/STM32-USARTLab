@@ -1,0 +1,24 @@
+[22:01:28] symbols: {'g_uart_strategy_mode': '0x20001d40', 'g_uart_strategy_req': '0x200006d4', 'g_uart_strategy_cmd': '0x20001d41', 'g_uart_strategy_ack': '0x20001d42', 'g_uart_strategy_switch_count': '0x20001d44', 'g_uart_strategy_last_result': '0x20001d48', 'g_uart_bench': '0x20001d4c', 'g_usart_test': '0x20001e80', 'g_vofa_plot_enabled': '0x200006d5', 'g_sys_reset_cause': '0x20001f44', 'g_sys_clock_degraded': '0x20001f45', 'g_sys_reset_csr_raw': '0x20001f40'}
+[22:01:28] resources: Flash 43760 -> 46780 (+3020 B), RAM 11464 -> 9552 (-1912 B), reclaimed 1912 B, target<=9600: PASS
+[22:01:31] serial probe @115200: {'reply': '#stat mode=Ring rx_total=6 rx_drop=0 tx_drop=0 rx_ne=0 rx_fe=0 rx_ore=0', 'pass': True}
+[22:01:34] hot switch 1/9 Ring -> PingPong: exact=True wrong=0 rx_drop=0 tx_drop=0 rx_ne=0 sr_err=0 pass=True
+[22:01:36] hot switch 2/9 PingPong -> SimDouble: exact=True wrong=0 rx_drop=0 tx_drop=0 rx_ne=0 sr_err=0 pass=True
+[22:01:37] hot switch 3/9 SimDouble -> Ring: exact=True wrong=0 rx_drop=0 tx_drop=0 rx_ne=0 sr_err=0 pass=True
+[22:01:39] hot switch 4/9 Ring -> PingPong: exact=True wrong=0 rx_drop=0 tx_drop=0 rx_ne=0 sr_err=0 pass=True
+[22:01:40] hot switch 5/9 PingPong -> SimDouble: exact=True wrong=0 rx_drop=0 tx_drop=0 rx_ne=128 sr_err=0 pass=True
+[22:01:42] hot switch 6/9 SimDouble -> Ring: exact=True wrong=0 rx_drop=0 tx_drop=0 rx_ne=0 sr_err=0 pass=True
+[22:01:43] hot switch 7/9 Ring -> PingPong: exact=True wrong=0 rx_drop=0 tx_drop=0 rx_ne=0 sr_err=0 pass=True
+[22:01:45] hot switch 8/9 PingPong -> SimDouble: exact=True wrong=0 rx_drop=0 tx_drop=0 rx_ne=82 sr_err=0 pass=True
+[22:01:46] hot switch 9/9 SimDouble -> Ring: exact=True wrong=0 rx_drop=0 tx_drop=0 rx_ne=0 sr_err=0 pass=True
+[22:01:47] shared pool stress: 9/9 events pass
+[22:01:49] === command suite mode=PingPong ===
+[22:01:57] wave PingPong: default max=1016 frames=43; new max=428 min=28 period=0.499s cfg={'period_ms': 500, 'amp': 500} ok=True
+[22:01:59] command suite mode=PingPong: PASS
+[22:01:59] === command suite mode=SimDouble ===
+[22:02:07] wave SimDouble: default max=1004 frames=43; new max=476 min=76 period=0.499s cfg={'period_ms': 500, 'amp': 500} ok=True
+[22:02:09] command suite mode=SimDouble: PASS
+[22:02:09] === command suite mode=Ring ===
+[22:02:17] wave Ring: default max=1017 frames=43; new max=426 min=26 period=0.501s cfg={'period_ms': 500, 'amp': 500} ok=True
+[22:02:19] command suite mode=Ring: PASS
+[22:02:24] baseline restored: {'mode': 'Ring', 'brr': 625, 'echo_enabled': 0, 'vofa_enabled': 1, 'wave_cfg': {'period_ms': 4000, 'amp': 1024}, 'vofa_lines_in_1_25s': 12, 'sr_error_bits': 0, 'pass': True}
+[22:02:25] final_state: active=Ring brr=0x271 echo=0 vofa=1 wave={'period_ms': 4000, 'amp': 1024}

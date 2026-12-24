@@ -1,0 +1,1 @@
+t=3.0s trigger main-loop crash on B (IWDG ~1.28s expected reset)

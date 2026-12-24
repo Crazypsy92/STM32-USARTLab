@@ -1,0 +1,47 @@
+[1/2] Cleaning additional files...
+[2/2] Cleaning all built files...
+Cleaning... 41 files.
+[1/41] Building ASM object CMakeFiles/Circular_Queue.dir/startup_stm32f103xb.s.obj
+[2/41] Building C object CMakeFiles/Circular_Queue.dir/Core/Src/sysmem.c.obj
+[3/41] Building C object CMakeFiles/Circular_Queue.dir/BSP/Src/multi_button.c.obj
+[4/41] Building C object CMakeFiles/Circular_Queue.dir/BSP/Src/oled_data.c.obj
+[5/41] Building C object CMakeFiles/Circular_Queue.dir/Core/Src/syscalls.c.obj
+[6/41] Building C object CMakeFiles/Circular_Queue.dir/BSP/Src/oled_port.c.obj
+[7/41] Building C object CMakeFiles/Circular_Queue.dir/Core/Src/dma.c.obj
+[8/41] Building C object CMakeFiles/Circular_Queue.dir/Core/Src/stm32f1xx_it.c.obj
+[9/41] Building C object CMakeFiles/Circular_Queue.dir/BSP/Src/menu_hal.c.obj
+[10/41] Building C object CMakeFiles/Circular_Queue.dir/BSP/Src/key_port.c.obj
+[11/41] Building C object CMakeFiles/Circular_Queue.dir/BSP/Src/oled.c.obj
+[12/41] Building C object CMakeFiles/Circular_Queue.dir/BSP/Src/free_menu.c.obj
+[13/41] Building C object CMakeFiles/Circular_Queue.dir/BSP/Src/delay.c.obj
+[14/41] Building C object CMakeFiles/Circular_Queue.dir/Core/Src/main.c.obj
+[15/41] Building C object CMakeFiles/Circular_Queue.dir/Core/Src/usart.c.obj
+[16/41] Building C object CMakeFiles/Circular_Queue.dir/BSP/Src/ec11_port.c.obj
+[17/41] Building C object CMakeFiles/Circular_Queue.dir/Core/Src/gpio.c.obj
+[18/41] Building C object CMakeFiles/Circular_Queue.dir/BSP/Src/i2c_interface.c.obj
+[19/41] Building C object CMakeFiles/Circular_Queue.dir/BSP/Src/ring_buffer.c.obj
+[20/41] Building C object CMakeFiles/Circular_Queue.dir/BSP/Src/uart_strategy_pingpong.c.obj
+[21/41] Building C object CMakeFiles/Circular_Queue.dir/BSP/Src/sys_guard.c.obj
+[22/41] Building C object CMakeFiles/Circular_Queue.dir/BSP/Src/app_menu_test.c.obj
+[23/41] Building C object CMakeFiles/Circular_Queue.dir/BSP/Src/uart_strategy_ring.c.obj
+[24/41] Building C object CMakeFiles/Circular_Queue.dir/BSP/Src/Usart_async.c.obj
+[25/41] Building C object CMakeFiles/Circular_Queue.dir/BSP/Src/uart_strategy.c.obj
+[26/41] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_pwr.c.obj
+[27/41] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
+[28/41] Building C object CMakeFiles/Circular_Queue.dir/BSP/Src/uart_strategy_simdouble.c.obj
+[29/41] Building C object CMakeFiles/Circular_Queue.dir/BSP/Src/vofa_plot.c.obj
+[30/41] Building C object CMakeFiles/Circular_Queue.dir/BSP/Src/My_Usart.c.obj
+[31/41] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_gpio.c.obj
+[32/41] Building C object CMakeFiles/Circular_Queue.dir/BSP/Src/app_usart_test.c.obj
+[33/41] Building C object CMakeFiles/Circular_Queue.dir/BSP/Src/uart_cmd.c.obj
+[34/41] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_rcc.c.obj
+[35/41] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_dma.c.obj
+[36/41] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_exti.c.obj
+[37/41] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_utils.c.obj
+[38/41] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_i2c.c.obj
+[39/41] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_usart.c.obj
+[40/41] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_tim.c.obj
+[41/41] Linking C executable Circular_Queue.elf; Generating Circular_Queue.bin
+Memory region         Used Size  Region Size  %age Used
+             RAM:        9552 B        20 KB     46.64%
+           FLASH:       46780 B        64 KB     71.38%

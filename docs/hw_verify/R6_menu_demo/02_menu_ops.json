@@ -1,0 +1,250 @@
+{
+  "rx_mode": [
+    {
+      "step": 0,
+      "before": "Ring",
+      "after": "PingPong",
+      "expected": "PingPong",
+      "switch_count": 2,
+      "stat_reply": "#stat mode=PingPong rx_total=6 rx_drop=0 tx_drop=0 rx_ne=0 rx_fe=0 rx_ore=0",
+      "stat_mode": "PingPong",
+      "stat_rx_drop": 0,
+      "stat_tx_drop": 0,
+      "serial_wave": {
+        "frames": 14,
+        "wave_min": 0,
+        "wave_max": 800,
+        "upward_crossings": 2,
+        "estimated_period_s": 0.5,
+        "rx_drop_max": 0,
+        "tx_drop_max": 0,
+        "rx_used_max": 0,
+        "expected_period_s": 0.5,
+        "expected_amp": 800,
+        "shape": {
+          "shape": "square",
+          "lo_hi_frac": 1.0,
+          "inter_frac": 0.0,
+          "pos_step_frac": 0.4
+        },
+        "expected_shape": "square",
+        "period_ok": true,
+        "amp_ok": true,
+        "shape_ok": true,
+        "drop_ok": true,
+        "pass": true
+      },
+      "pass": true
+    },
+    {
+      "step": 1,
+      "before": "PingPong",
+      "after": "SimDouble",
+      "expected": "SimDouble",
+      "switch_count": 3,
+      "stat_reply": "#stat mode=SimDouble rx_total=6 rx_drop=0 tx_drop=0 rx_ne=0 rx_fe=0 rx_ore=0",
+      "stat_mode": "SimDouble",
+      "stat_rx_drop": 0,
+      "stat_tx_drop": 0,
+      "serial_wave": {
+        "frames": 14,
+        "wave_min": 57,
+        "wave_max": 697,
+        "upward_crossings": 2,
+        "estimated_period_s": 0.5,
+        "rx_drop_max": 0,
+        "tx_drop_max": 0,
+        "rx_used_max": 0,
+        "expected_period_s": 0.5,
+        "expected_amp": 800,
+        "shape": {
+          "shape": "sawtooth",
+          "lo_hi_frac": 0.214,
+          "inter_frac": 0.571,
+          "pos_step_frac": 0.769
+        },
+        "expected_shape": "sawtooth",
+        "period_ok": true,
+        "amp_ok": true,
+        "shape_ok": true,
+        "drop_ok": true,
+        "pass": true
+      },
+      "pass": true
+    },
+    {
+      "step": 2,
+      "before": "SimDouble",
+      "after": "Ring",
+      "expected": "Ring",
+      "switch_count": 4,
+      "stat_reply": "#stat mode=Ring rx_total=6 rx_drop=0 tx_drop=0 rx_ne=0 rx_fe=0 rx_ore=0",
+      "stat_mode": "Ring",
+      "stat_rx_drop": 0,
+      "stat_tx_drop": 0,
+      "serial_wave": {
+        "frames": 14,
+        "wave_min": 115,
+        "wave_max": 755,
+        "upward_crossings": 3,
+        "estimated_period_s": 0.5,
+        "rx_drop_max": 0,
+        "tx_drop_max": 0,
+        "rx_used_max": 0,
+        "expected_period_s": 0.5,
+        "expected_amp": 800,
+        "shape": {
+          "shape": "triangle",
+          "lo_hi_frac": 0.214,
+          "inter_frac": 0.571,
+          "pos_step_frac": 0.462
+        },
+        "expected_shape": "triangle",
+        "period_ok": true,
+        "amp_ok": true,
+        "shape_ok": true,
+        "drop_ok": true,
+        "pass": true
+      },
+      "pass": true
+    }
+  ],
+  "wave_presets": [
+    {
+      "clicks_from_default": 1,
+      "label": "1.00/500",
+      "start_wave_cfg": {
+        "period_ms": 4000,
+        "amp": 1024
+      },
+      "swd_wave_cfg": {
+        "period_ms": 1000,
+        "amp": 500
+      },
+      "swd_latency_ms": 271.5,
+      "capture_seconds": 2.4,
+      "serial": {
+        "frames": 24,
+        "wave_min": 36,
+        "wave_max": 464,
+        "upward_crossings": 2,
+        "estimated_period_s": 0.9999,
+        "rx_drop_max": 0,
+        "tx_drop_max": 0,
+        "rx_used_max": 0,
+        "expected_period_s": 1.0,
+        "expected_amp": 500,
+        "shape": {
+          "shape": "triangle",
+          "lo_hi_frac": 0.208,
+          "inter_frac": 0.583,
+          "pos_step_frac": 0.522
+        },
+        "expected_shape": "triangle",
+        "period_ok": true,
+        "amp_ok": true,
+        "shape_ok": true,
+        "drop_ok": true,
+        "pass": true
+      },
+      "swd_matches": true,
+      "pass": true
+    },
+    {
+      "clicks_from_default": 2,
+      "label": "2.00/800",
+      "start_wave_cfg": {
+        "period_ms": 4000,
+        "amp": 1024
+      },
+      "swd_wave_cfg": {
+        "period_ms": 500,
+        "amp": 800
+      },
+      "swd_latency_ms": 271.1,
+      "capture_seconds": 1.6,
+      "serial": {
+        "frames": 16,
+        "wave_min": 115,
+        "wave_max": 755,
+        "upward_crossings": 3,
+        "estimated_period_s": 0.5,
+        "rx_drop_max": 0,
+        "tx_drop_max": 0,
+        "rx_used_max": 0,
+        "expected_period_s": 0.5,
+        "expected_amp": 800,
+        "shape": {
+          "shape": "triangle",
+          "lo_hi_frac": 0.188,
+          "inter_frac": 0.625,
+          "pos_step_frac": 0.4
+        },
+        "expected_shape": "triangle",
+        "period_ok": true,
+        "amp_ok": true,
+        "shape_ok": true,
+        "drop_ok": true,
+        "pass": true
+      },
+      "swd_matches": true,
+      "pass": true
+    },
+    {
+      "clicks_from_default": 3,
+      "label": "0.25/1024",
+      "start_wave_cfg": {
+        "period_ms": 4000,
+        "amp": 1024
+      },
+      "swd_wave_cfg": {
+        "period_ms": 4000,
+        "amp": 1024
+      },
+      "swd_latency_ms": 271.3,
+      "capture_seconds": 8.6,
+      "serial": {
+        "frames": 86,
+        "wave_min": 18,
+        "wave_max": 1005,
+        "upward_crossings": 2,
+        "estimated_period_s": 3.9998,
+        "rx_drop_max": 0,
+        "tx_drop_max": 0,
+        "rx_used_max": 0,
+        "expected_period_s": 4.0,
+        "expected_amp": 1024,
+        "shape": {
+          "shape": "triangle",
+          "lo_hi_frac": 0.256,
+          "inter_frac": 0.698,
+          "pos_step_frac": 0.471
+        },
+        "expected_shape": "triangle",
+        "period_ok": true,
+        "amp_ok": true,
+        "shape_ok": true,
+        "drop_ok": true,
+        "pass": true
+      },
+      "swd_matches": true,
+      "pass": true
+    }
+  ],
+  "initial": {
+    "mode": "Ring",
+    "wave_cfg": {
+      "period_ms": 4000,
+      "amp": 1024
+    },
+    "menu_state": [
+      536875520,
+      1
+    ]
+  },
+  "ring_focus": [
+    536875580,
+    1
+  ],
+  "pass": true
+}

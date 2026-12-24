@@ -1,0 +1,13 @@
+program /home/mythepsy92/program/Cube_MX/Cmake/STM32F103C8T6/Agreement/Usart/Circular_Queue/build/Debug/Circular_Queue.elf verify reset
+program /home/mythepsy92/program/Cube_MX/Cmake/STM32F103C8T6/Agreement/Usart/Circular_Queue/build/Debug/Circular_Queue.elf verify reset
+[stm32f1x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x08002c3c msp: 0x20005000
+** Programming Started **
+device id = 0x00006410
+flash size = 128 KiB
+Adding extra erase range, 0x0800c680 .. 0x0800c7ff
+** Programming Finished **
+** Verify Started **
+** Verified OK **
+** Resetting Target **
+> 

@@ -1,0 +1,29 @@
+{
+  "reached_stage2_pingpong": true,
+  "cancel_click_at_s": 2.363,
+  "finished_at_s": 2.584,
+  "demo_state": {
+    "active": 0,
+    "result": 4,
+    "stage": 0,
+    "done_mask": 3,
+    "fail_mask": 0,
+    "cancelled": 1,
+    "saved_mode": 0,
+    "runs": 1,
+    "passes": 0,
+    "fails": 0,
+    "cancels": 1
+  },
+  "final_mode": "Ring",
+  "final_wave": {
+    "period_ms": 4000,
+    "amp": 1024
+  },
+  "final_vofa": 1,
+  "final_echo": 0,
+  "reset_cause_before": 12,
+  "reset_cause_after": 12,
+  "no_reset": true,
+  "pass": true
+}

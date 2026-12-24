@@ -1,0 +1,8 @@
+[A] samples(hist)=61603 samples(stats)=61612 min=534us max=801us p50=~544us (bucket 8: 512..576) p99=~736us (bucket 11: 704..768) bitrate=500000 level=1
+    bucket  8 [   512,    576) us : 60070
+    bucket  9 [   576,    640) us : 260
+    bucket 10 [   640,    704) us : 60
+    bucket 11 [   704,    768) us : 1161
+    bucket 12 [   768,    832) us : 52
+[B] samples(hist)=0 samples(stats)=0 min=4294967295us max=0us p50=n/a p99=n/a bitrate=500000 level=1
+json -> docs/hw_verify/hl1_30pct_hist.json

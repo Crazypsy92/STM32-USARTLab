@@ -1,0 +1,12 @@
+ÿûÿûÿýÿþOpen On-Chip Debugger
+> program /home/mythepsy92/program/Cube_MX/Cmake/STM32F103C8T6/Agreement/Usart/Circular_Queue/build/Debug/Circular_Queue.elf verify reset
+
+[stm32f1x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x08002c3c msp: 0x20005000
+** Programming Started **
+Adding extra erase range, 0x0800c030 .. 0x0800c3ff
+** Programming Finished **
+** Verify Started **
+** Verified OK **
+** Resetting Target **
+> 

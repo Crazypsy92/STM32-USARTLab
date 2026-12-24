@@ -1,0 +1,39 @@
+{
+  "echo_off_parser_enabled": true,
+  "mode_rxne_reply": "#ok mode=rxne",
+  "switch_to_rxne_ok": true,
+  "rxne_mode_actual": "RxneIdle",
+  "stat_reply": "#stat mode=RxneIdle rx_total=6 rx_drop=0 tx_drop=0 rx_ne=0 rx_fe=0 rx_ore=0",
+  "stat_mode": "RxneIdle",
+  "hw_rxne": {
+    "usart1_sr": 192,
+    "sr_error_bits": 0,
+    "sr_idle": 0,
+    "sr_rxne": 0,
+    "usart1_cr1": 8252,
+    "rxneie": 1,
+    "idleie": 1,
+    "usart1_cr3": 0,
+    "dmar": 0,
+    "dma1_ccr5": 4256,
+    "dma_ch5_enabled": 0
+  },
+  "mode_ring_reply": "#ok mode=ring",
+  "switch_back_ring_ok": true,
+  "hw_ring": {
+    "usart1_sr": 192,
+    "sr_error_bits": 0,
+    "sr_idle": 0,
+    "sr_rxne": 0,
+    "usart1_cr1": 8220,
+    "rxneie": 0,
+    "idleie": 1,
+    "usart1_cr3": 64,
+    "dmar": 1,
+    "dma1_ccr5": 4271,
+    "dma_ch5_enabled": 1
+  },
+  "reset_cause_before": 12,
+  "reset_cause_after": 12,
+  "pass": true
+}

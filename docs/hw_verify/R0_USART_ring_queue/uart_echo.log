@@ -1,0 +1,3 @@
+sent: b'PING_12345_abcdef\r\n'
+echo: b''
+match: False

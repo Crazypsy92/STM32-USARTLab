@@ -1,0 +1,13 @@
+[A] samples(hist)=9432 samples(stats)=9439 min=535us max=3050898us p50=~544us (bucket 8: 512..576) p99=~736us (bucket 11: 704..768) bitrate=500000 level=1
+    bucket  8 [   512,    576) us : 9216
+    bucket  9 [   576,    640) us : 37
+    bucket 11 [   704,    768) us : 145
+    bucket 12 [   768,    832) us : 3
+    bucket 19 [  2048,   2560) us : 1
+    bucket 21 [  3072,   3584) us : 1
+    bucket 24 [  5120,   6144) us : 1
+    bucket 25 [  6144,   8192) us : 1
+    bucket 26 [  8192,  10240) us : 2
+    bucket 31 [ 24576,    inf) us : 25
+[B] samples(hist)=0 samples(stats)=0 min=4294967295us max=0us p50=n/a p99=n/a bitrate=500000 level=1
+json -> docs/hw_verify/hl3_hist.json

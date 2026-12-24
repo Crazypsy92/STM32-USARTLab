@@ -1,0 +1,256 @@
+{
+  "meta": {
+    "started_at": "2026-12-21T14:57:26.446937+00:00",
+    "port": "/dev/ttyUSB0",
+    "baud": 115200,
+    "firmware": "build/Debug/Circular_Queue.elf (unmodified)",
+    "mode_switch": "OpenOCD SWD byte writes to echo_enabled / g_vofa_plot_enabled",
+    "link_probe": {
+      "sent": 200,
+      "rx_total_before": 0,
+      "rx_total_after": 0,
+      "rx_total_delta": 0,
+      "rx_fe_delta": 0,
+      "rx_idle_delta": 0,
+      "pc_to_pa10_alive": false
+    },
+    "finished_at": "2026-12-21T14:57:55.335334+00:00"
+  },
+  "tests": {
+    "water_level_count": {
+      "pass": false,
+      "detail": {
+        "before": {
+          "rx_used": 0,
+          "rx_drop": 0
+        },
+        "steps": [
+          {
+            "sent": 64,
+            "rx_used_before": 0,
+            "rx_used_after": 0,
+            "rx_used_delta": 0,
+            "rx_drop_before": 0,
+            "rx_drop_after": 0,
+            "pass": false
+          },
+          {
+            "sent": 256,
+            "rx_used_before": 0,
+            "rx_used_after": 0,
+            "rx_used_delta": 0,
+            "rx_drop_before": 0,
+            "rx_drop_after": 0,
+            "pass": false
+          }
+        ],
+        "swd_stats": {
+          "rx_total": 0,
+          "rx_dropped": 0,
+          "tx_total": 338205,
+          "tx_dropped": 0,
+          "tx_sent": 338225,
+          "rx_fe": 0,
+          "rx_idle": 0
+        }
+      }
+    },
+    "overflow_boundary": {
+      "pass": false,
+      "detail": {
+        "sent": 1500,
+        "rx_used_before": 0,
+        "rx_used_after": 0,
+        "rx_drop_before": 0,
+        "rx_drop_after": 0,
+        "rx_drop_expected_delta": 476,
+        "rx_drop_actual_delta": 0,
+        "firmware_alive": true,
+        "swd_stats": {
+          "rx_total": 0,
+          "rx_dropped": 0,
+          "tx_total": 338356,
+          "tx_dropped": 0,
+          "tx_sent": 338376,
+          "rx_fe": 0,
+          "rx_idle": 0
+        }
+      }
+    },
+    "echo_wrap_integrity": {
+      "pass": false,
+      "detail": {
+        "mode": {
+          "echo_enabled": 1,
+          "vofa_enabled": 0
+        },
+        "stats_before": {
+          "rx_total": 0,
+          "rx_dropped": 0,
+          "tx_total": 338416,
+          "tx_dropped": 0,
+          "tx_sent": 338416,
+          "rx_fe": 0,
+          "rx_idle": 0
+        },
+        "analysis": {
+          "sent_bytes": 5120,
+          "got_bytes": 0,
+          "wrong_bytes_prefix": 0,
+          "lost_bytes": 5120,
+          "extra_bytes": 0,
+          "good_frames": 0,
+          "bad_frames": 0,
+          "elapsed_s": 1.004,
+          "throughput_Bps": 5099.1
+        },
+        "mode_restored": {
+          "echo_enabled": 0,
+          "vofa_enabled": 1
+        },
+        "stats_after": {
+          "rx_total": 0,
+          "rx_dropped": 0,
+          "tx_total": 338507,
+          "tx_dropped": 0,
+          "tx_sent": 338527,
+          "rx_fe": 0,
+          "rx_idle": 0
+        },
+        "drops_during_echo": {
+          "rx_drop": 0,
+          "tx_drop": 0
+        },
+        "pass": false
+      }
+    },
+    "burst_stress": {
+      "pass": false,
+      "detail": {
+        "rows": [
+          {
+            "burst_size": 64,
+            "gap_s": 0.01,
+            "bursts": 8,
+            "sent_bytes": 1024,
+            "analysis": {
+              "sent_bytes": 1024,
+              "got_bytes": 0,
+              "wrong_bytes_prefix": 0,
+              "lost_bytes": 1024,
+              "extra_bytes": 0,
+              "good_frames": 0,
+              "bad_frames": 0
+            },
+            "rx_drop_delta": 0,
+            "tx_drop_delta": 0,
+            "nominal_burst_Bps": 6400.0,
+            "measured_Bps": 2047.5,
+            "pass": false
+          },
+          {
+            "burst_size": 128,
+            "gap_s": 0.01,
+            "bursts": 8,
+            "sent_bytes": 1024,
+            "analysis": {
+              "sent_bytes": 1024,
+              "got_bytes": 0,
+              "wrong_bytes_prefix": 0,
+              "lost_bytes": 1024,
+              "extra_bytes": 0,
+              "good_frames": 0,
+              "bad_frames": 0
+            },
+            "rx_drop_delta": 0,
+            "tx_drop_delta": 0,
+            "nominal_burst_Bps": 12800.0,
+            "measured_Bps": 2047.5,
+            "pass": false
+          },
+          {
+            "burst_size": 256,
+            "gap_s": 0.005,
+            "bursts": 8,
+            "sent_bytes": 2048,
+            "analysis": {
+              "sent_bytes": 2048,
+              "got_bytes": 0,
+              "wrong_bytes_prefix": 0,
+              "lost_bytes": 2048,
+              "extra_bytes": 0,
+              "good_frames": 0,
+              "bad_frames": 0
+            },
+            "rx_drop_delta": 0,
+            "tx_drop_delta": 0,
+            "nominal_burst_Bps": 51200.0,
+            "measured_Bps": 4094.9,
+            "pass": false
+          },
+          {
+            "burst_size": 512,
+            "gap_s": 0.002,
+            "bursts": 8,
+            "sent_bytes": 4096,
+            "analysis": {
+              "sent_bytes": 4096,
+              "got_bytes": 0,
+              "wrong_bytes_prefix": 0,
+              "lost_bytes": 4096,
+              "extra_bytes": 0,
+              "good_frames": 0,
+              "bad_frames": 0
+            },
+            "rx_drop_delta": 0,
+            "tx_drop_delta": 0,
+            "nominal_burst_Bps": 256000.0,
+            "measured_Bps": 7677.9,
+            "pass": false
+          },
+          {
+            "burst_size": 1024,
+            "gap_s": 0.001,
+            "bursts": 8,
+            "sent_bytes": 8192,
+            "analysis": {
+              "sent_bytes": 8192,
+              "got_bytes": 0,
+              "wrong_bytes_prefix": 0,
+              "lost_bytes": 8192,
+              "extra_bytes": 0,
+              "good_frames": 0,
+              "bad_frames": 0
+            },
+            "rx_drop_delta": 0,
+            "tx_drop_delta": 0,
+            "nominal_burst_Bps": 1024000.0,
+            "measured_Bps": 4690.1,
+            "pass": false
+          },
+          {
+            "burst_size": 2048,
+            "gap_s": 0.0005,
+            "bursts": 8,
+            "sent_bytes": 16384,
+            "analysis": {
+              "sent_bytes": 16384,
+              "got_bytes": 0,
+              "wrong_bytes_prefix": 0,
+              "lost_bytes": 16384,
+              "extra_bytes": 0,
+              "good_frames": 0,
+              "bad_frames": 0
+            },
+            "rx_drop_delta": 0,
+            "tx_drop_delta": 0,
+            "nominal_burst_Bps": 4096000.0,
+            "measured_Bps": 4682.8,
+            "pass": false
+          }
+        ],
+        "critical_point_no_drop": null
+      }
+    }
+  }
+}

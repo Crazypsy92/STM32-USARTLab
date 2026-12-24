@@ -1,0 +1,49 @@
+{
+  "active_mode": 0,
+  "req_mode": 255,
+  "bench": {
+    "rx_total": 353,
+    "rx_dropped": 0,
+    "tx_total": 4905,
+    "tx_dropped": 0,
+    "tx_sent": 4905,
+    "rx_ore": 0,
+    "rx_fe": 0,
+    "rx_ne": 0,
+    "rx_pe": 0,
+    "rx_idle_events": 22,
+    "rx_dma_wrap": 5,
+    "rx_dma_err": 0,
+    "switch_count": 13,
+    "switch_last_result": 1,
+    "rx_available": 0,
+    "rx_capacity": 1024,
+    "rx_peak": 6,
+    "tx_peak": 145,
+    "last_rx_byte": 10,
+    "active_mode": 0,
+    "req_mode": 255,
+    "cmd_ack": 16,
+    "reserved": 0
+  },
+  "hw": {
+    "usart1_sr": 192,
+    "sr_error_bits": 0,
+    "usart1_cr1": 8220,
+    "usart1_cr3": 64,
+    "dmar": 1,
+    "idleie": 1,
+    "dma1_ccr5": 4271,
+    "dma_ch5_enabled": 1
+  },
+  "brr": 625,
+  "echo_enabled": 0,
+  "vofa_enabled": 1,
+  "wave_cfg": {
+    "period_ms": 4000,
+    "amp": 1024
+  },
+  "reset_cause": 12,
+  "clock_degraded": 0,
+  "openocd_online": true
+}

@@ -1,0 +1,1443 @@
+Open On-Chip Debugger 0.12.0
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+adapter usb location: 1-3.3
+
+adapter speed: 1000 kHz
+
+Info : auto-selecting first available session transport "hla_swd". To override use 'transport select <transport>'.
+Info : The selected transport took over low-level target control. The results might differ compared to plain JTAG/SWD
+Info : Listening on port 6667 for tcl connections
+Info : Listening on port 4445 for telnet connections
+Info : clock speed 1000 kHz
+Info : STLINK V2J48S7 (API v2) VID:PID 0483:3748
+Info : Target voltage: 3.126901
+Info : [stm32f1x.cpu] Cortex-M3 r1p1 processor detected
+Info : [stm32f1x.cpu] target has 6 breakpoints, 4 watchpoints
+Info : starting gdb server for stm32f1x.cpu on 3334
+Info : Listening on port 3334 for gdb connections
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986182688398648___B
+__OCD_1796986182688398648___E
+Error: error during read: Connection reset by peer
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986183798095459___B
+__OCD_1796986183798095459___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986184908922332___B
+__OCD_1796986184908922332___E
+Error: error during read: Connection reset by peer
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986195990738090___B
+__OCD_1796986195990738090___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986198180368920___B
+__OCD_1796986198180368920___E
+__OCD_1796986199139077513___B
+__OCD_1796986199139077513___E
+__OCD_1796986200097858512___B
+__OCD_1796986200097858512___E
+__OCD_1796986201057055306___B
+__OCD_1796986201057055306___E
+__OCD_1796986202015913781___B
+__OCD_1796986202015913781___E
+__OCD_1796986202975140982___B
+__OCD_1796986202975140982___E
+__OCD_1796986203933614381___B
+__OCD_1796986203933614381___E
+__OCD_1796986204892530465___B
+__OCD_1796986204892530465___E
+__OCD_1796986205851773326___B
+__OCD_1796986205851773326___E
+__OCD_1796986206810137198___B
+__OCD_1796986206810137198___E
+__OCD_1796986207769453096___B
+__OCD_1796986207769453096___E
+__OCD_1796986208727685180___B
+__OCD_1796986208727685180___E
+__OCD_1796986209686648583___B
+__OCD_1796986209686648583___E
+Error: error during read: Connection reset by peer
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986234481354824___B
+__OCD_1796986234481354824___E
+__OCD_1796986235441046201___B
+__OCD_1796986235441046201___E
+__OCD_1796986236400312817___B
+__OCD_1796986236400312817___E
+__OCD_1796986237360633200___B
+__OCD_1796986237360633200___E
+__OCD_1796986238320086288___B
+__OCD_1796986238320086288___E
+__OCD_1796986239278317660___B
+__OCD_1796986239278317660___E
+__OCD_1796986240237711024___B
+__OCD_1796986240237711024___E
+__OCD_1796986241196719022___B
+__OCD_1796986241196719022___E
+__OCD_1796986242155193693___B
+__OCD_1796986242155193693___E
+__OCD_1796986243113909459___B
+__OCD_1796986243113909459___E
+__OCD_1796986244073755237___B
+__OCD_1796986244073755237___E
+Error: error during read: Connection reset by peer
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986258859141385___B
+__OCD_1796986258859141385___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986259972578714___B
+__OCD_1796986259972578714___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986274307710942___B
+__OCD_1796986274307710942___E
+__OCD_1796986274309229848___B
+__OCD_1796986274309229848___E
+Error: error during read: Connection reset by peer
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986274417049569___B
+__OCD_1796986274417049569___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986274677153494___B
+__OCD_1796986274677153494___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986274937119469___B
+__OCD_1796986274937119469___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986275197220869___B
+__OCD_1796986275197220869___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986275402325563___B
+__OCD_1796986275402325563___E
+__OCD_1796986275403833709___B
+__OCD_1796986275403833709___E
+__OCD_1796986275405964670___B
+__OCD_1796986275405964670___E
+__OCD_1796986275407077450___B
+__OCD_1796986275407077450___E
+__OCD_1796986275409328618___B
+__OCD_1796986275409328618___E
+__OCD_1796986275410406632___B
+__OCD_1796986275410406632___E
+__OCD_1796986275581592432___B
+__OCD_1796986275581592432___E
+__OCD_1796986275583399632___B
+__OCD_1796986275583399632___E
+__OCD_1796986275585509373___B
+__OCD_1796986275585509373___E
+__OCD_1796986275887361085___B
+__OCD_1796986275887361085___E
+__OCD_1796986275889154559___B
+__OCD_1796986275889154559___E
+__OCD_1796986275891460210___B
+__OCD_1796986275891460210___E
+__OCD_1796986275892461720___B
+__OCD_1796986275892461720___E
+__OCD_1796986275894373106___B
+__OCD_1796986275894373106___E
+__OCD_1796986275895385877___B
+__OCD_1796986275895385877___E
+__OCD_1796986276066554074___B
+__OCD_1796986276066554074___E
+__OCD_1796986276067926314___B
+__OCD_1796986276067926314___E
+__OCD_1796986276070519387___B
+__OCD_1796986276070519387___E
+__OCD_1796986276221978223___B
+__OCD_1796986276221978223___E
+__OCD_1796986276223542866___B
+__OCD_1796986276223542866___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986276331098368___B
+__OCD_1796986276331098368___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986276592765343___B
+__OCD_1796986276592765343___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986276853121945___B
+__OCD_1796986276853121945___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986277113610506___B
+__OCD_1796986277113610506___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986277374020518___B
+__OCD_1796986277374020518___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986277633567883___B
+__OCD_1796986277633567883___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986277894454806___B
+__OCD_1796986277894454806___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986278154413186___B
+__OCD_1796986278154413186___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986278413861274___B
+__OCD_1796986278413861274___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986278619336487___B
+__OCD_1796986278619336487___E
+__OCD_1796986278621023731___B
+__OCD_1796986278621023731___E
+__OCD_1796986278623376260___B
+__OCD_1796986278623376260___E
+__OCD_1796986278624661745___B
+__OCD_1796986278624661745___E
+__OCD_1796986278626843753___B
+__OCD_1796986278626843753___E
+__OCD_1796986278778094597___B
+__OCD_1796986278778094597___E
+__OCD_1796986278779697241___B
+__OCD_1796986278779697241___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986278887701250___B
+__OCD_1796986278887701250___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986279148107565___B
+__OCD_1796986279148107565___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986279408285340___B
+__OCD_1796986279408285340___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986279667973991___B
+__OCD_1796986279667973991___E
+Error: error during read: Connection reset by peer
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986279931848191___B
+__OCD_1796986279931848191___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986280191942287___B
+__OCD_1796986280191942287___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986280451732510___B
+__OCD_1796986280451732510___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986280711404130___B
+__OCD_1796986280711404130___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986280972212143___B
+__OCD_1796986280972212143___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986281232362025___B
+__OCD_1796986281232362025___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986341651452902___B
+__OCD_1796986341651452902___E
+__OCD_1796986341653224866___B
+__OCD_1796986341653224866___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986342314472752___B
+__OCD_1796986342314472752___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986342455259742___B
+__OCD_1796986342455259742___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986342594833201___B
+__OCD_1796986342594833201___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986342734893408___B
+__OCD_1796986342734893408___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986342875276245___B
+__OCD_1796986342875276245___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986342960045661___B
+__OCD_1796986342960045661___E
+__OCD_1796986342961382183___B
+__OCD_1796986342961382183___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986343067780392___B
+__OCD_1796986343067780392___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986343208859572___B
+__OCD_1796986343208859572___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986343348775748___B
+__OCD_1796986343348775748___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986343489746073___B
+__OCD_1796986343489746073___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986343629569334___B
+__OCD_1796986343629569334___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986343769431989___B
+__OCD_1796986343769431989___E
+Error: error during read: Connection reset by peer
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986343910368580___B
+__OCD_1796986343910368580___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986344050955672___B
+__OCD_1796986344050955672___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986344191469686___B
+__OCD_1796986344191469686___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986344332000131___B
+__OCD_1796986344332000131___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986344472185525___B
+__OCD_1796986344472185525___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986344558061539___B
+__OCD_1796986344558061539___E
+__OCD_1796986344559333089___B
+__OCD_1796986344559333089___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986344666007850___B
+__OCD_1796986344666007850___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986344806449527___B
+__OCD_1796986344806449527___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986344946878370___B
+__OCD_1796986344946878370___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986345087752404___B
+__OCD_1796986345087752404___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986345228088522___B
+__OCD_1796986345228088522___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986345368202982___B
+__OCD_1796986345368202982___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986345509743353___B
+__OCD_1796986345509743353___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986345649655601___B
+__OCD_1796986345649655601___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986345790044579___B
+__OCD_1796986345790044579___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986371164876914___B
+__OCD_1796986371164876914___E
+__OCD_1796986371166326790___B
+__OCD_1796986371166326790___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986371673519250___B
+__OCD_1796986371673519250___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986371863955085___B
+__OCD_1796986371863955085___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986372053832936___B
+__OCD_1796986372053832936___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986372298088426___B
+__OCD_1796986372298088426___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986372488390919___B
+__OCD_1796986372488390919___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986372678323283___B
+__OCD_1796986372678323283___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986372869037052___B
+__OCD_1796986372869037052___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986373059552757___B
+__OCD_1796986373059552757___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986373249454483___B
+__OCD_1796986373249454483___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986373439109605___B
+__OCD_1796986373439109605___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986373630073275___B
+__OCD_1796986373630073275___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986373820912621___B
+__OCD_1796986373820912621___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986374011441861___B
+__OCD_1796986374011441861___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986374201651469___B
+__OCD_1796986374201651469___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986374392140423___B
+__OCD_1796986374392140423___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986374582151687___B
+__OCD_1796986374582151687___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986374772158271___B
+__OCD_1796986374772158271___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986374961833700___B
+__OCD_1796986374961833700___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986375152435368___B
+__OCD_1796986375152435368___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986375343033228___B
+__OCD_1796986375343033228___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986375533366288___B
+__OCD_1796986375533366288___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986375727080379___B
+__OCD_1796986375727080379___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986375917414230___B
+__OCD_1796986375917414230___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986376107864702___B
+__OCD_1796986376107864702___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986376297334664___B
+__OCD_1796986376297334664___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986376487362679___B
+__OCD_1796986376487362679___E
+Error: error during read: Connection reset by peer
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986376678501871___B
+__OCD_1796986376678501871___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986376868949056___B
+__OCD_1796986376868949056___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986377060062199___B
+__OCD_1796986377060062199___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986377250162270___B
+__OCD_1796986377250162270___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986377441567042___B
+__OCD_1796986377441567042___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986377631726084___B
+__OCD_1796986377631726084___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986377822369570___B
+__OCD_1796986377822369570___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986397287301753___B
+__OCD_1796986397287301753___E
+__OCD_1796986397289280868___B
+__OCD_1796986397289280868___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986408003684314___B
+__OCD_1796986408003684314___E
+Error: error during read: Connection reset by peer
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986410160196261___B
+__OCD_1796986410160196261___E
+__OCD_1796986411118695488___B
+__OCD_1796986411118695488___E
+__OCD_1796986412078309709___B
+__OCD_1796986412078309709___E
+__OCD_1796986413037534125___B
+__OCD_1796986413037534125___E
+__OCD_1796986413997108231___B
+__OCD_1796986413997108231___E
+__OCD_1796986414956686364___B
+__OCD_1796986414956686364___E
+__OCD_1796986415915300248___B
+__OCD_1796986415915300248___E
+__OCD_1796986416874585569___B
+__OCD_1796986416874585569___E
+__OCD_1796986417834033466___B
+__OCD_1796986417834033466___E
+__OCD_1796986418793381936___B
+__OCD_1796986418793381936___E
+__OCD_1796986419752038260___B
+__OCD_1796986419752038260___E
+__OCD_1796986420711375469___B
+__OCD_1796986420711375469___E
+__OCD_1796986421670551604___B
+__OCD_1796986421670551604___E
+__OCD_1796986422630281223___B
+__OCD_1796986422630281223___E
+__OCD_1796986423589919740___B
+__OCD_1796986423589919740___E
+__OCD_1796986424549165917___B
+__OCD_1796986424549165917___E
+__OCD_1796986425508008522___B
+__OCD_1796986425508008522___E
+__OCD_1796986426466992254___B
+__OCD_1796986426466992254___E
+__OCD_1796986427427024224___B
+__OCD_1796986427427024224___E
+__OCD_1796986428386156175___B
+__OCD_1796986428386156175___E
+__OCD_1796986429344844820___B
+__OCD_1796986429344844820___E
+Error: error during read: Connection reset by peer
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986453787003559___B
+__OCD_1796986453787003559___E
+Error: error during read: Connection reset by peer
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986453947815564___B
+__OCD_1796986453947815564___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986454108768566___B
+__OCD_1796986454108768566___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986454268364777___B
+__OCD_1796986454268364777___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986454428650740___B
+__OCD_1796986454428650740___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986454588832366___B
+__OCD_1796986454588832366___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986454748651688___B
+__OCD_1796986454748651688___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986454909183265___B
+__OCD_1796986454909183265___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986455069792748___B
+__OCD_1796986455069792748___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986455230123826___B
+__OCD_1796986455230123826___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986455390544332___B
+__OCD_1796986455390544332___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986455550357613___B
+__OCD_1796986455550357613___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986455710442367___B
+__OCD_1796986455710442367___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986455870540505___B
+__OCD_1796986455870540505___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986456031342261___B
+__OCD_1796986456031342261___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986457403093698___B
+__OCD_1796986457403093698___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986457563905643___B
+__OCD_1796986457563905643___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986457724978751___B
+__OCD_1796986457724978751___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986457885522581___B
+__OCD_1796986457885522581___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986458046938396___B
+__OCD_1796986458046938396___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986458208098809___B
+__OCD_1796986458208098809___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986458368116786___B
+__OCD_1796986458368116786___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986458528800559___B
+__OCD_1796986458528800559___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986458688550681___B
+__OCD_1796986458688550681___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986458849504434___B
+__OCD_1796986458849504434___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986459010156538___B
+__OCD_1796986459010156538___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986459170727117___B
+__OCD_1796986459170727117___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986459330840154___B
+__OCD_1796986459330840154___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986459491511754___B
+__OCD_1796986459491511754___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986459651805512___B
+__OCD_1796986459651805512___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986461026698086___B
+__OCD_1796986461026698086___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986461186516336___B
+__OCD_1796986461186516336___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986461347186995___B
+__OCD_1796986461347186995___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986461508666340___B
+__OCD_1796986461508666340___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986461668713322___B
+__OCD_1796986461668713322___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986461830039247___B
+__OCD_1796986461830039247___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986461991683713___B
+__OCD_1796986461991683713___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986462151296476___B
+__OCD_1796986462151296476___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986462311491517___B
+__OCD_1796986462311491517___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986462472440391___B
+__OCD_1796986462472440391___E
+Error: error during read: Connection reset by peer
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986462632287535___B
+__OCD_1796986462632287535___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986462792526660___B
+__OCD_1796986462792526660___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986462952700231___B
+__OCD_1796986462952700231___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986463113692917___B
+__OCD_1796986463113692917___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986463273433210___B
+__OCD_1796986463273433210___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986483705370992___B
+__OCD_1796986483705370992___E
+__OCD_1796986483706499992___B
+__OCD_1796986483706499992___E
+__OCD_1796986483708806785___B
+__OCD_1796986483708806785___E
+__OCD_1796986483710109002___B
+__OCD_1796986483710109002___E
+__OCD_1796986483712310206___B
+__OCD_1796986483712310206___E
+__OCD_1796986483713808693___B
+__OCD_1796986483713808693___E
+__OCD_1796986483885402634___B
+__OCD_1796986483885402634___E
+__OCD_1796986483886745999___B
+__OCD_1796986483886745999___E
+__OCD_1796986483889112144___B
+__OCD_1796986483889112144___E
+__OCD_1796986484190338385___B
+__OCD_1796986484190338385___E
+__OCD_1796986484192140034___B
+__OCD_1796986484192140034___E
+__OCD_1796986484194180154___B
+__OCD_1796986484194180154___E
+__OCD_1796986484195244001___B
+__OCD_1796986484195244001___E
+__OCD_1796986484197161109___B
+__OCD_1796986484197161109___E
+__OCD_1796986484198231900___B
+__OCD_1796986484198231900___E
+__OCD_1796986484369387423___B
+__OCD_1796986484369387423___E
+__OCD_1796986484371061932___B
+__OCD_1796986484371061932___E
+__OCD_1796986484373146476___B
+__OCD_1796986484373146476___E
+__OCD_1796986484624629153___B
+__OCD_1796986484624629153___E
+__OCD_1796986484626643775___B
+__OCD_1796986484626643775___E
+__OCD_1796986484747925588___B
+__OCD_1796986484747925588___E
+Error: error during read: Connection reset by peer
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986486305914157___B
+__OCD_1796986486305914157___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986486515475891___B
+__OCD_1796986486515475891___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986486726100821___B
+__OCD_1796986486726100821___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986486936157289___B
+__OCD_1796986486936157289___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986487145952493___B
+__OCD_1796986487145952493___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986487355743650___B
+__OCD_1796986487355743650___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986487566184584___B
+__OCD_1796986487566184584___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986487776413867___B
+__OCD_1796986487776413867___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986487986680261___B
+__OCD_1796986487986680261___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986488197946241___B
+__OCD_1796986488197946241___E
+Error: error during read: Connection reset by peer
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986488408154806___B
+__OCD_1796986488408154806___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986488619062430___B
+__OCD_1796986488619062430___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986488828757996___B
+__OCD_1796986488828757996___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986489039316501___B
+__OCD_1796986489039316501___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986489249357710___B
+__OCD_1796986489249357710___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986489459965618___B
+__OCD_1796986489459965618___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986489670685237___B
+__OCD_1796986489670685237___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986489881115440___B
+__OCD_1796986489881115440___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986490091316681___B
+__OCD_1796986490091316681___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986490302148261___B
+__OCD_1796986490302148261___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986490511409909___B
+__OCD_1796986490511409909___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986490721933298___B
+__OCD_1796986490721933298___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986490931819003___B
+__OCD_1796986490931819003___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986491142157553___B
+__OCD_1796986491142157553___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986491352543092___B
+__OCD_1796986491352543092___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986491561617707___B
+__OCD_1796986491561617707___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986491771653516___B
+__OCD_1796986491771653516___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986491982142850___B
+__OCD_1796986491982142850___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986492192489004___B
+__OCD_1796986492192489004___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986510718525701___B
+__OCD_1796986510718525701___E
+__OCD_1796986510720078000___B
+__OCD_1796986510720078000___E
+__OCD_1796986510722264767___B
+__OCD_1796986510722264767___E
+__OCD_1796986510723353621___B
+__OCD_1796986510723353621___E
+__OCD_1796986510725700450___B
+__OCD_1796986510725700450___E
+__OCD_1796986510977366312___B
+__OCD_1796986510977366312___E
+__OCD_1796986510978946464___B
+__OCD_1796986510978946464___E
+__OCD_1796986511150445516___B
+__OCD_1796986511150445516___E
+__OCD_1796986511152108744___B
+__OCD_1796986511152108744___E
+__OCD_1796986511273384296___B
+__OCD_1796986511273384296___E
+Error: error during read: Connection reset by peer
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986512831605263___B
+__OCD_1796986512831605263___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986513041819548___B
+__OCD_1796986513041819548___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986513251928425___B
+__OCD_1796986513251928425___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986513461658567___B
+__OCD_1796986513461658567___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986513671380934___B
+__OCD_1796986513671380934___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986513882081547___B
+__OCD_1796986513882081547___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986514092696899___B
+__OCD_1796986514092696899___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986514303378967___B
+__OCD_1796986514303378967___E
+Error: error during read: Connection reset by peer
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986514514651590___B
+__OCD_1796986514514651590___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986514725043080___B
+__OCD_1796986514725043080___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986514935215987___B
+__OCD_1796986514935215987___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986515145817724___B
+__OCD_1796986515145817724___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986515355704261___B
+__OCD_1796986515355704261___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986515565727726___B
+__OCD_1796986515565727726___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986515776364409___B
+__OCD_1796986515776364409___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986515986914237___B
+__OCD_1796986515986914237___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986516197134885___B
+__OCD_1796986516197134885___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986516408113663___B
+__OCD_1796986516408113663___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986516618297731___B
+__OCD_1796986516618297731___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986516828461081___B
+__OCD_1796986516828461081___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986517038998826___B
+__OCD_1796986517038998826___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986517250456097___B
+__OCD_1796986517250456097___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986517460803013___B
+__OCD_1796986517460803013___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986517671079426___B
+__OCD_1796986517671079426___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986517882106535___B
+__OCD_1796986517882106535___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986518092796508___B
+__OCD_1796986518092796508___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986518302603505___B
+__OCD_1796986518302603505___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986518513499937___B
+__OCD_1796986518513499937___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986518723105655___B
+__OCD_1796986518723105655___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986540048777084___B
+__OCD_1796986540048777084___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986540103946717___B
+__OCD_1796986540103946717___E
+__OCD_1796986540105772572___B
+__OCD_1796986540105772572___E
+__OCD_1796986540108619073___B
+__OCD_1796986540108619073___E
+__OCD_1796986540110233620___B
+__OCD_1796986540110233620___E
+__OCD_1796986540112284480___B
+__OCD_1796986540112284480___E
+__OCD_1796986540383434759___B
+__OCD_1796986540383434759___E
+__OCD_1796986540385369910___B
+__OCD_1796986540385369910___E
+__OCD_1796986540506651153___B
+__OCD_1796986540506651153___E
+Error: error during read: Connection reset by peer
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986541009961648___B
+__OCD_1796986541009961648___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986542120062151___B
+__OCD_1796986542120062151___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986542329701522___B
+__OCD_1796986542329701522___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986542539722933___B
+__OCD_1796986542539722933___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986542750374263___B
+__OCD_1796986542750374263___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986542961215842___B
+__OCD_1796986542961215842___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986543171704736___B
+__OCD_1796986543171704736___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986543382312604___B
+__OCD_1796986543382312604___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986543593476722___B
+__OCD_1796986543593476722___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986543803635924___B
+__OCD_1796986543803635924___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986544014181995___B
+__OCD_1796986544014181995___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986544224790064___B
+__OCD_1796986544224790064___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986544434353190___B
+__OCD_1796986544434353190___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986544644404729___B
+__OCD_1796986544644404729___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986544854772223___B
+__OCD_1796986544854772223___E
+Error: error during read: Connection reset by peer
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986545064750223___B
+__OCD_1796986545064750223___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986545275098311___B
+__OCD_1796986545275098311___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986545485679819___B
+__OCD_1796986545485679819___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986545696282568___B
+__OCD_1796986545696282568___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986545907294228___B
+__OCD_1796986545907294228___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986546117276445___B
+__OCD_1796986546117276445___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986546327482836___B
+__OCD_1796986546327482836___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986546536951454___B
+__OCD_1796986546536951454___E
+Error: error during read: Connection reset by peer
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986546747986939___B
+__OCD_1796986546747986939___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986546958540525___B
+__OCD_1796986546958540525___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986547168808702___B
+__OCD_1796986547168808702___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986547379328264___B
+__OCD_1796986547379328264___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986547589573417___B
+__OCD_1796986547589573417___E
+Error: error during read: Connection reset by peer
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986547799946813___B
+__OCD_1796986547799946813___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986548010257079___B
+__OCD_1796986548010257079___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986549180567816___B
+__OCD_1796986549180567816___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986549235900106___B
+__OCD_1796986549235900106___E
+__OCD_1796986549237522377___B
+__OCD_1796986549237522377___E
+__OCD_1796986549239659500___B
+__OCD_1796986549239659500___E
+__OCD_1796986549240862310___B
+__OCD_1796986549240862310___E
+__OCD_1796986549243282286___B
+__OCD_1796986549243282286___E
+__OCD_1796986549514532764___B
+__OCD_1796986549514532764___E
+__OCD_1796986549516534581___B
+__OCD_1796986549516534581___E
+__OCD_1796986549638000623___B
+__OCD_1796986549638000623___E
+Error: error during read: Connection reset by peer
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986550140357769___B
+__OCD_1796986550140357769___E
+Error: error during read: Connection reset by peer
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986574814069228___B
+__OCD_1796986574814069228___E
+Error: error during read: Connection reset by peer
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986576976198435___B
+__OCD_1796986576976198435___E
+__OCD_1796986577935302564___B
+__OCD_1796986577935302564___E
+__OCD_1796986578894141923___B
+__OCD_1796986578894141923___E
+__OCD_1796986579853250831___B
+__OCD_1796986579853250831___E
+__OCD_1796986580811963231___B
+__OCD_1796986580811963231___E
+__OCD_1796986581771094521___B
+__OCD_1796986581771094521___E
+Error: error during read: Connection reset by peer
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986623374034066___B
+__OCD_1796986623374034066___E
+__OCD_1796986624333150559___B
+__OCD_1796986624333150559___E
+__OCD_1796986625292484611___B
+__OCD_1796986625292484611___E
+__OCD_1796986626251967886___B
+__OCD_1796986626251967886___E
+__OCD_1796986627211453715___B
+__OCD_1796986627211453715___E
+__OCD_1796986628169870467___B
+__OCD_1796986628169870467___E
+__OCD_1796986629129198077___B
+__OCD_1796986629129198077___E
+__OCD_1796986630087834814___B
+__OCD_1796986630087834814___E
+__OCD_1796986631046199077___B
+__OCD_1796986631046199077___E
+__OCD_1796986632004753919___B
+__OCD_1796986632004753919___E
+__OCD_1796986632964152824___B
+__OCD_1796986632964152824___E
+__OCD_1796986633922618889___B
+__OCD_1796986633922618889___E
+__OCD_1796986634881547667___B
+__OCD_1796986634881547667___E
+__OCD_1796986635840085888___B
+__OCD_1796986635840085888___E
+__OCD_1796986636800499378___B
+__OCD_1796986636800499378___E
+__OCD_1796986637760596911___B
+__OCD_1796986637760596911___E
+__OCD_1796986638732319511___B
+__OCD_1796986638732319511___E
+__OCD_1796986639691113244___B
+__OCD_1796986639691113244___E
+__OCD_1796986640649854468___B
+__OCD_1796986640649854468___E
+__OCD_1796986641608286228___B
+__OCD_1796986641608286228___E
+__OCD_1796986642567027342___B
+__OCD_1796986642567027342___E
+__OCD_1796986643525467538___B
+__OCD_1796986643525467538___E
+__OCD_1796986644484272563___B
+__OCD_1796986644484272563___E
+__OCD_1796986645442827275___B
+__OCD_1796986645442827275___E
+__OCD_1796986646401834611___B
+__OCD_1796986646401834611___E
+__OCD_1796986647361549222___B
+__OCD_1796986647361549222___E
+__OCD_1796986648319917903___B
+__OCD_1796986648319917903___E
+__OCD_1796986649279261143___B
+__OCD_1796986649279261143___E
+__OCD_1796986650237951682___B
+__OCD_1796986650237951682___E
+__OCD_1796986651196945021___B
+__OCD_1796986651196945021___E
+__OCD_1796986652155475067___B
+__OCD_1796986652155475067___E
+__OCD_1796986653114585909___B
+__OCD_1796986653114585909___E
+__OCD_1796986654073632008___B
+__OCD_1796986654073632008___E
+__OCD_1796986655032488299___B
+__OCD_1796986655032488299___E
+__OCD_1796986655991284557___B
+__OCD_1796986655991284557___E
+__OCD_1796986656949831605___B
+__OCD_1796986656949831605___E
+__OCD_1796986657908672076___B
+__OCD_1796986657908672076___E
+__OCD_1796986658867425774___B
+__OCD_1796986658867425774___E
+__OCD_1796986659826438450___B
+__OCD_1796986659826438450___E
+__OCD_1796986660785791088___B
+__OCD_1796986660785791088___E
+__OCD_1796986661744719766___B
+__OCD_1796986661744719766___E
+__OCD_1796986662703621934___B
+__OCD_1796986662703621934___E
+__OCD_1796986663663229082___B
+__OCD_1796986663663229082___E
+__OCD_1796986664621459261___B
+__OCD_1796986664621459261___E
+__OCD_1796986665581052133___B
+__OCD_1796986665581052133___E
+__OCD_1796986666540309320___B
+__OCD_1796986666540309320___E
+__OCD_1796986667499263466___B
+__OCD_1796986667499263466___E
+__OCD_1796986668458347307___B
+__OCD_1796986668458347307___E
+__OCD_1796986669417378368___B
+__OCD_1796986669417378368___E
+__OCD_1796986670376276498___B
+__OCD_1796986670376276498___E
+__OCD_1796986671334833945___B
+__OCD_1796986671334833945___E
+__OCD_1796986672293925971___B
+__OCD_1796986672293925971___E
+__OCD_1796986673253982117___B
+__OCD_1796986673253982117___E
+__OCD_1796986674212853586___B
+__OCD_1796986674212853586___E
+__OCD_1796986675171347394___B
+__OCD_1796986675171347394___E
+__OCD_1796986676130025469___B
+__OCD_1796986676130025469___E
+__OCD_1796986677089075105___B
+__OCD_1796986677089075105___E
+__OCD_1796986678048601791___B
+__OCD_1796986678048601791___E
+__OCD_1796986679007505912___B
+__OCD_1796986679007505912___E
+__OCD_1796986679966589322___B
+__OCD_1796986679966589322___E
+__OCD_1796986680925326018___B
+__OCD_1796986680925326018___E
+__OCD_1796986681884089304___B
+__OCD_1796986681884089304___E
+__OCD_1796986682842601365___B
+__OCD_1796986682842601365___E
+Error: error during read: Connection reset by peer
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986821440853560___B
+__OCD_1796986821440853560___E
+__OCD_1796986821442267909___B
+__OCD_1796986821442267909___E
+__OCD_1796986821443398412___B
+__OCD_1796986821443398412___E
+Error: error during read: Connection reset by peer
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986829934839331___B
+__OCD_1796986829934839331___E
+__OCD_1796986829936705142___B
+__OCD_1796986829936705142___E
+__OCD_1796986829937845233___B
+__OCD_1796986829937845233___E
+__OCD_1796986829939078550___B
+__OCD_1796986829939078550___E
+__OCD_1796986829940247105___B
+__OCD_1796986829940247105___E
+__OCD_1796986829941383760___B
+__OCD_1796986829941383760___E
+Error: error during read: Connection reset by peer
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986841829966062___B
+__OCD_1796986841829966062___E
+__OCD_1796986841831730922___B
+__OCD_1796986841831730922___E
+__OCD_1796986841833203310___B
+__OCD_1796986841833203310___E
+__OCD_1796986841834696618___B
+__OCD_1796986841834696618___E
+__OCD_1796986841835917372___B
+__OCD_1796986841835917372___E
+__OCD_1796986841837124139___B
+__OCD_1796986841837124139___E
+__OCD_1796986841838253079___B
+__OCD_1796986841838253079___E
+__OCD_1796986841839425962___B
+__OCD_1796986841839425962___E
+__OCD_1796986841840593646___B
+__OCD_1796986841840593646___E
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4445
+__OCD_1796986850583279634___B
+__OCD_1796986850583279634___E
+__OCD_1796986850585138672___B
+__OCD_1796986850585138672___E
+__OCD_1796986850586325051___B
+__OCD_1796986850586325051___E
+__OCD_1796986850587449633___B
+__OCD_1796986850587449633___E
+__OCD_1796986850588625622___B
+__OCD_1796986850588625622___E
+__OCD_1796986850589828772___B
+__OCD_1796986850589828772___E
+__OCD_1796986850591206251___B
+__OCD_1796986850591206251___E
+__OCD_1796986850592407408___B
+__OCD_1796986850592407408___E
+__OCD_1796986850593617672___B
+__OCD_1796986850593617672___E
+Info : dropped 'telnet' connection
+shutdown command invoked

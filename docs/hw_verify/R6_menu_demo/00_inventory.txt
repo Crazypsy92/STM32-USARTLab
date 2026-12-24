@@ -1,0 +1,111 @@
+== OLED driver / refresh ==
+BSP/Src/oled.c:143:void OLED_Update(OLED_Device *dev) {
+BSP/Src/oled.c:158:void OLED_UpdateArea(OLED_Device *dev, int16_t X, int16_t Y, uint8_t Width, uint8_t Height) {
+BSP/Src/oled.c:305:void OLED_ShowString(OLED_Device *dev, int16_t X, int16_t Y, char *String, uint8_t FontSize) {
+BSP/Src/oled.c:480:    OLED_ShowString(dev, X, Y, String, FontSize);
+BSP/Inc/oled.h:36:void OLED_Update(OLED_Device *dev);
+BSP/Inc/oled.h:37:void OLED_UpdateArea(OLED_Device *dev, int16_t X, int16_t Y, uint8_t Width, uint8_t Height);
+BSP/Inc/oled.h:48:void OLED_ShowString(OLED_Device *dev, int16_t X, int16_t Y, char *String, uint8_t FontSize);
+BSP/Src/menu_hal.c:11:#if MENU_HAL_ENABLE_OLED
+BSP/Src/menu_hal.c:152:#if MENU_HAL_ENABLE_OLED
+BSP/Src/menu_hal.c:184:    OLED_ShowString((OLED_Device *)ctx, x, y, (char *)str, OLED_8X16);
+BSP/Src/menu_hal.c:206:    OLED_Update(dev);
+BSP/Src/menu_hal.c:246:            OLED_UpdateArea(dev, col_min, (int16_t)(p * 8), span, 8);
+BSP/Src/menu_hal.c:292:#endif /* MENU_HAL_ENABLE_OLED */
+== EC11 input entry ==
+BSP/Src/ec11_port.c:14:static int32_t s_total_count = 2;
+BSP/Src/ec11_port.c:27:        s_total_count -= (int32_t)delta;
+BSP/Src/ec11_port.c:29:        s_total_count += (int32_t)delta;
+BSP/Src/ec11_port.c:80:    s_total_count = 2;
+BSP/Src/ec11_port.c:88:    return s_total_count;
+BSP/Src/ec11_port.c:91:int32_t EC11_GetSteps(void)
+BSP/Src/ec11_port.c:96:int32_t EC11_GetDiff(void)
+BSP/Src/ec11_port.c:98:    int32_t step = EC11_GetSteps();
+BSP/Src/ec11_port.c:107:    s_total_count = 2;
+BSP/Src/app_menu_test.c:122:static int32_t get_steps(void)  { return EC11_GetSteps(); }
+BSP/Src/app_menu_test.c:557:static volatile uint8_t s_single_click = 0;
+BSP/Src/app_menu_test.c:558:static volatile uint8_t s_long_press   = 0;
+BSP/Src/app_menu_test.c:571:        s_single_click = 1;
+BSP/Src/app_menu_test.c:576:        s_long_press = 1;
+BSP/Src/app_menu_test.c:648:    snap->step       = EC11_GetSteps();
+BSP/Src/app_menu_test.c:690:    s_single_click = 0;
+BSP/Src/app_menu_test.c:691:    s_long_press   = 0;
+BSP/Src/app_menu_test.c:713:        button_ticks();
+BSP/Src/app_menu_test.c:723:         *    EC11_GetDiff() 可能一次返回多步（快速旋转时），必须按步数循环注入，
+BSP/Src/app_menu_test.c:725:        int32_t diff = EC11_GetDiff();
+BSP/Src/app_menu_test.c:738:        if (s_single_click)
+BSP/Src/app_menu_test.c:740:            s_single_click = 0;
+BSP/Src/app_menu_test.c:741:            menu_event_inject_focus(MENU_EVENT_ENTER);
+BSP/Src/app_menu_test.c:743:        if (s_long_press)
+BSP/Src/app_menu_test.c:745:            s_long_press = 0;
+BSP/Src/app_menu_test.c:746:            menu_event_inject_focus(MENU_EVENT_BACK);
+BSP/Src/app_menu_test.c:804:        if (s_single_click || s_long_press)
+BSP/Src/app_menu_test.c:806:            s_single_click = 0;
+BSP/Src/app_menu_test.c:807:            s_long_press   = 0;
+== Menu tree ==
+477:    MENU_TITLE_ITEM("Peripherals"),
+486:    MENU_TITLE_ITEM("Display"),
+537:    MENU_TITLE_ITEM("About"),
+546:static MenuItem s_items_main[] = {
+547:    MENU_TITLE_ITEM("Main Menu"),
+548:    MENU_SUBMENU_ITEM("Ring Monitor", &s_menu_ring),
+549:    MENU_SUBMENU_ITEM("Peripherals", &s_menu_periph),
+550:    MENU_SUBMENU_ITEM("Display",     &s_menu_display),
+551:    MENU_SUBMENU_ITEM("About",       &s_menu_about),
+681:    menu_init_widgets(&s_menu_main,    s_items_main);
+== Ring Monitor items ==
+static MenuItem s_items_ring[] = {
+    /* 第 0 项作为顶行摘要（单击仍可返回上级）：RING VOFA PASS */
+    MENU_DYN_ITEM("",     get_summary_text, NULL),
+    /* ---- 顶屏同屏监控：策略/模式/自检 + 波形 + 收发计数 + 演示结果 ---- */
+    MENU_DYN_ITEM("Wave", get_wave_text, on_wave_cycle),        /* 单击循环 3 档预设 */
+    MENU_DYN_ITEM("Sts",  get_stats_text, NULL),                /* U=rx_used D=rx_drop T=tx_drop */
+    MENU_DYN_ITEM("",     get_demo_items_text, NULL),           /* R:OK P:OK S:OK */
+    MENU_DYN_ITEM("Demo", get_demo_text, on_demo_action),       /* 单击启动 / 再击取消 */
+    MENU_DYN_ITEM("RX Mode", get_rx_mode_text, on_rx_mode_cycle), /* 单击循环三策略 */
+    /* ---- 操作项 ---- */
+    MENU_TOGGLE_ITEM("Echo",     &s_echo_on, on_echo_change),
+    MENU_TOGGLE_ITEM("Vofa Plot", &s_vofa_on, on_vofa_change),
+    MENU_ACTION_ITEM("Flush RX", on_flush_rx),
+    MENU_ACTION_ITEM("SelfTest", on_selftest),
+    MENU_ACTION_ITEM("Clr Stats", on_clear_stats),
+    /* ---- 环形队列状态（详细诊断） ---- */
+    MENU_VALUE_ITEM("RX Peak",  get_rx_peak,    "", NULL),
+    MENU_VALUE_ITEM("RX Total", get_rx_total,   "", NULL),
+    MENU_VALUE_ITEM("TX Used",  get_tx_used,    "", NULL),
+    MENU_VALUE_ITEM("TX Peak",  get_tx_peak,    "", NULL),
+    MENU_VALUE_ITEM("TX Total", get_tx_total,   "", NULL),
+    MENU_VALUE_ITEM("TX Sent",  get_tx_sent,    "", NULL),
+    /* ---- 自检 / 回显 ---- */
+    MENU_VALUE_ITEM("TestErr",  get_selftest_err, "", NULL),
+    MENU_VALUE_ITEM("Echoed",   get_echo_bytes,   "", NULL),
+    MENU_VALUE_ITEM("EchoOn",   get_echo_state,   "", NULL),
+    /* ---- USART/DMA 底层次数 ---- */
+    MENU_VALUE_ITEM("ORE",      get_rx_ore,  "", NULL),
+    MENU_VALUE_ITEM("FE",       get_rx_fe,   "", NULL),
+    MENU_VALUE_ITEM("IDLE",     get_idle,    "", NULL),
+    MENU_VALUE_ITEM("Wrap",     get_wrap,    "", NULL),
+    MENU_VALUE_ITEM("DMA Pos",  get_dma_pos, "", NULL),
+    MENU_VALUE_ITEM("LastRx",   get_last_rx, "", NULL),
+    /* ---- 系统信息 ---- */
+    MENU_VALUE_ITEM("UpTime", get_uptime, "s", NULL),
+    MENU_VALUE_ITEM("Steps",  get_steps,  "",  NULL),
+    MENU_END_ITEM(),
+};
+== Refresh / strategy task ==
+BSP/Src/app_menu_test.c:168:/** @brief 菜单选择 RX 策略：只写请求邮箱，真正切换由主循环 uart_strategy_task() 执行 */
+BSP/Src/app_menu_test.c:173:    uart_strategy_request((uart_buf_mode_t)next);
+BSP/Src/app_menu_test.c:307:    uart_strategy_request((uart_buf_mode_t)g_menu_demo.saved_mode);
+BSP/Src/app_menu_test.c:318:    uart_strategy_request((uart_buf_mode_t)s_demo_target);
+BSP/Src/app_menu_test.c:581:#define APP_MONITOR_MIN_REFRESH_MS (100U)
+BSP/Src/app_menu_test.c:703:void AppMenuTest_Task(void)
+BSP/Src/app_menu_test.c:771:                    (now - s_uart_mon_last_refresh) >= APP_MONITOR_MIN_REFRESH_MS)
+BSP/Inc/vofa_plot.h:4: * @details 每 VOFA_PLOT_PERIOD_MS 通过 USART1 TX 环发送一行：
+BSP/Inc/vofa_plot.h:21:#ifndef VOFA_PLOT_PERIOD_MS
+BSP/Inc/vofa_plot.h:22:#define VOFA_PLOT_PERIOD_MS   100U
+BSP/Inc/uart_strategy.h:124:/* 菜单与 SWD 都只写 g_uart_strategy_req；主循环 uart_strategy_task() 执行切换。 */
+BSP/Inc/uart_strategy.h:136:void uart_strategy_request(uart_buf_mode_t mode);
+BSP/Inc/uart_strategy.h:139:void uart_strategy_task(void);
+Core/Src/main.c:188:    uart_strategy_task();   /* 处理菜单/SWD 策略切换、Flush/Clear 请求并刷新快照 */
+Core/Src/main.c:190:    UartCmd_Task();         /* 串口指令解析：Echo=OFF 时消费 RX 并执行控制指令 */
+Core/Src/main.c:192:    AppMenuTest_Task();     /* 菜单任务：事件分发、菜单绘制、OLED 刷新 */

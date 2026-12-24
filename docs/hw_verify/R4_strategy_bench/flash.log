@@ -1,0 +1,25 @@
+gdb-multiarch load build/Debug/Circular_Queue.elf via 127.0.0.1:3333
+82385a5f23b40f9b2a8481c50b3be60bb214216643c5fa27c1cd4f4d7a5eb874  build/Debug/Circular_Queue.elf
+1a659ff0d70fdda97ef5b13a31f1c0720bfcbafd5e43a52d47ba9dd2c4f3a762  build/Debug/Circular_Queue.bin
+   text	   data	    bss	    dec	    hex	filename
+  42008	   1752	   9712	  53472	   d0e0	build/Debug/Circular_Queue.elf
+0x0800856e in ring_get_stats (out=0x20004f68) at /home/mythepsy92/program/Cube_MX/Cmake/STM32F103C8T6/Agreement/Usart/Circular_Queue/BSP/Src/uart_strategy_ring.c:148
+148	    out->rx_dma_wrap     = hMyUart.Stats.rx_dma_wrap;
+[stm32f1x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x08002a00 msp: 0x20005000
+Loading section .isr_vector, size 0x10c lma 0x8000000
+Loading section .text, size 0x96cc lma 0x800010c
+Loading section .rodata, size 0xc30 lma 0x80097d8
+Loading section .ARM, size 0x8 lma 0x800a408
+Loading section .init_array, size 0x4 lma 0x800a410
+Loading section .fini_array, size 0x4 lma 0x800a414
+Loading section .data, size 0x6d8 lma 0x800a418
+Start address 0x08002a00, load size 43760
+Transfer rate: 17 KB/sec, 4862 bytes/write.
+Section .isr_vector, range 0x8000000 -- 0x800010c: matched.
+Section .text, range 0x800010c -- 0x80097d8: matched.
+Section .rodata, range 0x80097d8 -- 0x800a408: matched.
+Section .ARM, range 0x800a408 -- 0x800a410: matched.
+Section .init_array, range 0x800a410 -- 0x800a414: matched.
+Section .fini_array, range 0x800a414 -- 0x800a418: matched.
+[Inferior 1 (Remote target) detached]

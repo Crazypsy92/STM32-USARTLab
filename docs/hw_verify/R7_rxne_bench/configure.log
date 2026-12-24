@@ -1,0 +1,5 @@
+Build type: Debug
+-- OLED IIC backend: SOFT (GPIO bit-bang, PB10/PB11)
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/mythepsy92/program/Cube_MX/Cmake/STM32F103C8T6/Agreement/Usart/Circular_Queue/build/Debug

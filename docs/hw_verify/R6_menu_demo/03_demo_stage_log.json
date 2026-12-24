@@ -1,0 +1,464 @@
+[
+  {
+    "t": 0.0,
+    "demo": {
+      "active": 1,
+      "result": 1,
+      "stage": 1,
+      "done_mask": 1,
+      "fail_mask": 0,
+      "cancelled": 0,
+      "saved_mode": 0,
+      "runs": 2,
+      "passes": 0,
+      "fails": 0,
+      "cancels": 1
+    },
+    "mode": 0,
+    "wave": {
+      "period_ms": 1000,
+      "amp": 1024
+    }
+  },
+  {
+    "t": 0.323,
+    "demo": {
+      "active": 1,
+      "result": 1,
+      "stage": 1,
+      "done_mask": 1,
+      "fail_mask": 0,
+      "cancelled": 0,
+      "saved_mode": 0,
+      "runs": 2,
+      "passes": 0,
+      "fails": 0,
+      "cancels": 1
+    },
+    "mode": 0,
+    "wave": {
+      "period_ms": 1000,
+      "amp": 1024
+    }
+  },
+  {
+    "t": 0.645,
+    "demo": {
+      "active": 1,
+      "result": 1,
+      "stage": 1,
+      "done_mask": 1,
+      "fail_mask": 0,
+      "cancelled": 0,
+      "saved_mode": 0,
+      "runs": 2,
+      "passes": 0,
+      "fails": 0,
+      "cancels": 1
+    },
+    "mode": 0,
+    "wave": {
+      "period_ms": 1000,
+      "amp": 1024
+    }
+  },
+  {
+    "t": 0.968,
+    "demo": {
+      "active": 1,
+      "result": 1,
+      "stage": 1,
+      "done_mask": 1,
+      "fail_mask": 0,
+      "cancelled": 0,
+      "saved_mode": 0,
+      "runs": 2,
+      "passes": 0,
+      "fails": 0,
+      "cancels": 1
+    },
+    "mode": 0,
+    "wave": {
+      "period_ms": 1000,
+      "amp": 1024
+    }
+  },
+  {
+    "t": 1.29,
+    "demo": {
+      "active": 1,
+      "result": 1,
+      "stage": 1,
+      "done_mask": 1,
+      "fail_mask": 0,
+      "cancelled": 0,
+      "saved_mode": 0,
+      "runs": 2,
+      "passes": 0,
+      "fails": 0,
+      "cancels": 1
+    },
+    "mode": 0,
+    "wave": {
+      "period_ms": 1000,
+      "amp": 1024
+    }
+  },
+  {
+    "t": 1.613,
+    "demo": {
+      "active": 1,
+      "result": 1,
+      "stage": 1,
+      "done_mask": 1,
+      "fail_mask": 0,
+      "cancelled": 0,
+      "saved_mode": 0,
+      "runs": 2,
+      "passes": 0,
+      "fails": 0,
+      "cancels": 1
+    },
+    "mode": 0,
+    "wave": {
+      "period_ms": 1000,
+      "amp": 1024
+    }
+  },
+  {
+    "t": 1.935,
+    "demo": {
+      "active": 1,
+      "result": 1,
+      "stage": 1,
+      "done_mask": 1,
+      "fail_mask": 0,
+      "cancelled": 0,
+      "saved_mode": 0,
+      "runs": 2,
+      "passes": 0,
+      "fails": 0,
+      "cancels": 1
+    },
+    "mode": 0,
+    "wave": {
+      "period_ms": 1000,
+      "amp": 1024
+    }
+  },
+  {
+    "t": 2.258,
+    "demo": {
+      "active": 1,
+      "result": 1,
+      "stage": 1,
+      "done_mask": 1,
+      "fail_mask": 0,
+      "cancelled": 0,
+      "saved_mode": 0,
+      "runs": 2,
+      "passes": 0,
+      "fails": 0,
+      "cancels": 1
+    },
+    "mode": 1,
+    "wave": {
+      "period_ms": 500,
+      "amp": 700
+    }
+  },
+  {
+    "t": 2.581,
+    "demo": {
+      "active": 1,
+      "result": 1,
+      "stage": 2,
+      "done_mask": 3,
+      "fail_mask": 0,
+      "cancelled": 0,
+      "saved_mode": 0,
+      "runs": 2,
+      "passes": 0,
+      "fails": 0,
+      "cancels": 1
+    },
+    "mode": 1,
+    "wave": {
+      "period_ms": 500,
+      "amp": 700
+    }
+  },
+  {
+    "t": 3.648,
+    "demo": {
+      "active": 1,
+      "result": 1,
+      "stage": 2,
+      "done_mask": 3,
+      "fail_mask": 0,
+      "cancelled": 0,
+      "saved_mode": 0,
+      "runs": 2,
+      "passes": 0,
+      "fails": 0,
+      "cancels": 1
+    },
+    "mode": 1,
+    "wave": {
+      "period_ms": 500,
+      "amp": 700
+    }
+  },
+  {
+    "t": 3.971,
+    "demo": {
+      "active": 1,
+      "result": 1,
+      "stage": 2,
+      "done_mask": 3,
+      "fail_mask": 0,
+      "cancelled": 0,
+      "saved_mode": 0,
+      "runs": 2,
+      "passes": 0,
+      "fails": 0,
+      "cancels": 1
+    },
+    "mode": 1,
+    "wave": {
+      "period_ms": 500,
+      "amp": 700
+    }
+  },
+  {
+    "t": 4.293,
+    "demo": {
+      "active": 1,
+      "result": 1,
+      "stage": 2,
+      "done_mask": 3,
+      "fail_mask": 0,
+      "cancelled": 0,
+      "saved_mode": 0,
+      "runs": 2,
+      "passes": 0,
+      "fails": 0,
+      "cancels": 1
+    },
+    "mode": 1,
+    "wave": {
+      "period_ms": 500,
+      "amp": 700
+    }
+  },
+  {
+    "t": 4.616,
+    "demo": {
+      "active": 1,
+      "result": 1,
+      "stage": 2,
+      "done_mask": 3,
+      "fail_mask": 0,
+      "cancelled": 0,
+      "saved_mode": 0,
+      "runs": 2,
+      "passes": 0,
+      "fails": 0,
+      "cancels": 1
+    },
+    "mode": 1,
+    "wave": {
+      "period_ms": 1000,
+      "amp": 400
+    }
+  },
+  {
+    "t": 4.939,
+    "demo": {
+      "active": 1,
+      "result": 1,
+      "stage": 3,
+      "done_mask": 7,
+      "fail_mask": 0,
+      "cancelled": 0,
+      "saved_mode": 0,
+      "runs": 2,
+      "passes": 0,
+      "fails": 0,
+      "cancels": 1
+    },
+    "mode": 2,
+    "wave": {
+      "period_ms": 1000,
+      "amp": 400
+    }
+  },
+  {
+    "t": 5.262,
+    "demo": {
+      "active": 1,
+      "result": 1,
+      "stage": 3,
+      "done_mask": 7,
+      "fail_mask": 0,
+      "cancelled": 0,
+      "saved_mode": 0,
+      "runs": 2,
+      "passes": 0,
+      "fails": 0,
+      "cancels": 1
+    },
+    "mode": 2,
+    "wave": {
+      "period_ms": 1000,
+      "amp": 400
+    }
+  },
+  {
+    "t": 5.584,
+    "demo": {
+      "active": 1,
+      "result": 1,
+      "stage": 3,
+      "done_mask": 7,
+      "fail_mask": 0,
+      "cancelled": 0,
+      "saved_mode": 0,
+      "runs": 2,
+      "passes": 0,
+      "fails": 0,
+      "cancels": 1
+    },
+    "mode": 2,
+    "wave": {
+      "period_ms": 1000,
+      "amp": 400
+    }
+  },
+  {
+    "t": 5.907,
+    "demo": {
+      "active": 1,
+      "result": 1,
+      "stage": 3,
+      "done_mask": 7,
+      "fail_mask": 0,
+      "cancelled": 0,
+      "saved_mode": 0,
+      "runs": 2,
+      "passes": 0,
+      "fails": 0,
+      "cancels": 1
+    },
+    "mode": 2,
+    "wave": {
+      "period_ms": 1000,
+      "amp": 400
+    }
+  },
+  {
+    "t": 6.23,
+    "demo": {
+      "active": 1,
+      "result": 1,
+      "stage": 3,
+      "done_mask": 7,
+      "fail_mask": 0,
+      "cancelled": 0,
+      "saved_mode": 0,
+      "runs": 2,
+      "passes": 0,
+      "fails": 0,
+      "cancels": 1
+    },
+    "mode": 2,
+    "wave": {
+      "period_ms": 1000,
+      "amp": 400
+    }
+  },
+  {
+    "t": 6.552,
+    "demo": {
+      "active": 1,
+      "result": 1,
+      "stage": 3,
+      "done_mask": 7,
+      "fail_mask": 0,
+      "cancelled": 0,
+      "saved_mode": 0,
+      "runs": 2,
+      "passes": 0,
+      "fails": 0,
+      "cancels": 1
+    },
+    "mode": 2,
+    "wave": {
+      "period_ms": 1000,
+      "amp": 400
+    }
+  },
+  {
+    "t": 6.874,
+    "demo": {
+      "active": 1,
+      "result": 1,
+      "stage": 3,
+      "done_mask": 7,
+      "fail_mask": 0,
+      "cancelled": 0,
+      "saved_mode": 0,
+      "runs": 2,
+      "passes": 0,
+      "fails": 0,
+      "cancels": 1
+    },
+    "mode": 2,
+    "wave": {
+      "period_ms": 1000,
+      "amp": 400
+    }
+  },
+  {
+    "t": 7.197,
+    "demo": {
+      "active": 1,
+      "result": 1,
+      "stage": 3,
+      "done_mask": 7,
+      "fail_mask": 0,
+      "cancelled": 0,
+      "saved_mode": 0,
+      "runs": 2,
+      "passes": 0,
+      "fails": 0,
+      "cancels": 1
+    },
+    "mode": 0,
+    "wave": {
+      "period_ms": 4000,
+      "amp": 1024
+    }
+  },
+  {
+    "t": 7.519,
+    "demo": {
+      "active": 0,
+      "result": 2,
+      "stage": 0,
+      "done_mask": 7,
+      "fail_mask": 0,
+      "cancelled": 0,
+      "saved_mode": 0,
+      "runs": 2,
+      "passes": 1,
+      "fails": 0,
+      "cancels": 1
+    },
+    "mode": 0,
+    "wave": {
+      "period_ms": 4000,
+      "amp": 1024
+    }
+  }
+]

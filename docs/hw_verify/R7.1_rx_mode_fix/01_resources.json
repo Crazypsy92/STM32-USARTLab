@@ -1,0 +1,29 @@
+{
+  "before_r6": {
+    "flash_bytes": 49200,
+    "ram_bytes": 9664,
+    "bin_sha256": "da0ba7f50047d5bbcac54591adf8c719dbd838818580ce01c6abd917a3be8b37",
+    "elf_sha256": "1c7513152d9b0b1bb0ac4460e2f4c181ba6290f719ae9246927f7a0640052fdf"
+  },
+  "after_r7": {
+    "text": 49056,
+    "data": 1760,
+    "bss": 7920,
+    "flash_bytes": 50816,
+    "ram_bytes": 9680,
+    "flash_pct_64k": 77.54,
+    "ram_pct_20k": 47.27,
+    "bin_bytes": 50816,
+    "bin_sha256": "83a33d5a13fab56ef74569786f1f724a61d491b51173f337817cfd0680e0fb55",
+    "elf_sha256": "1efc0ae87d804b6de70259832a792c11e7500f88a6dbd6bc9f97ad4ba2420858"
+  },
+  "flash_delta_bytes": 1616,
+  "ram_delta_bytes": 16,
+  "flash_limit_64k": 65536,
+  "flash_limit_80pct_soft": 52428,
+  "ram_limit_80pct": 16384,
+  "flash_strict_64k_ok": true,
+  "flash_within_80pct_ok": true,
+  "ram_within_80pct_ok": true,
+  "pass": true
+}

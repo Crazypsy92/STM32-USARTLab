@@ -1,0 +1,37 @@
+== reverse-coupling scan: BSP CAN stack must not reference OLED/EC11/menu/app_can_test ==
+BSP/Src/can_bxcan.c:250:     * 必须返回明确错误码并保持 FAULT，由上层（OLED/BSP）显式暴露。 */
+BSP/Src/can_tp.c:109:    /* 主循环可能被 OLED 刷新阻塞，上一包的超时来不及由 Task 计数；
+BSP/Inc/can_tp.h:47: * @note 计数器集中在全局 `g_can_tp_stats`，便于 SWD 非停机采样与 OLED 显示。
+BSP/Inc/can_tp.h:142:/** @brief TP 全局计数器，SWD/OLED 观察入口。 */
+
+== includes of the same files ==
+BSP/Src/can_bxcan.c:6:#include "can_bxcan.h"
+BSP/Src/can_bxcan.c:7:#include "delay.h"
+BSP/Src/can_bxcan.c:8:#include <stddef.h>
+BSP/Src/can_bxcan.c:9:#include <string.h>
+BSP/Inc/can_bxcan.h:10:#include <stdint.h>
+BSP/Inc/can_bxcan.h:11:#include "stm32f1xx.h"
+BSP/Inc/can_bxcan.h:12:#include "can_frame.h"
+BSP/Src/bsp_can.c:8:#include <stddef.h>
+BSP/Src/bsp_can.c:9:#include <string.h>
+BSP/Src/bsp_can.c:11:#include "bsp_can.h"
+BSP/Src/bsp_can.c:12:#include "can_bxcan.h"
+BSP/Src/bsp_can.c:13:#include "delay.h"
+BSP/Src/bsp_can.c:14:#include "sys_guard.h"
+BSP/Src/bsp_can.c:15:#include "stm32f1xx_ll_bus.h"
+BSP/Src/bsp_can.c:16:#include "stm32f1xx_ll_gpio.h"
+BSP/Inc/bsp_can.h:11:#include <stdint.h>
+BSP/Inc/bsp_can.h:12:#include "can_frame.h"
+BSP/Src/can_proto.c:5:#include "can_proto.h"
+BSP/Src/can_proto.c:6:#include <stddef.h>
+BSP/Src/can_proto.c:7:#include <string.h>
+BSP/Inc/can_proto.h:33:#include <stdint.h>
+BSP/Inc/can_proto.h:34:#include "can_frame.h"
+BSP/Src/can_tp.c:7:#include "can_tp.h"
+BSP/Src/can_tp.c:8:#include "bsp_can.h"
+BSP/Src/can_tp.c:9:#include "can_proto.h"
+BSP/Src/can_tp.c:11:#include <stddef.h>
+BSP/Src/can_tp.c:12:#include <string.h>
+BSP/Inc/can_tp.h:53:#include <stdint.h>
+BSP/Inc/can_tp.h:54:#include "can_frame.h"
+BSP/Inc/can_frame.h:9:#include <stdint.h>

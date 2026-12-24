@@ -1,0 +1,16 @@
+=== R2 link diagnosis (PC -> PA10), captured 2026-12-21 22:58:03 ===
+GPIOA_CRH      0x40010804 = 0x888444B4
+GPIOA_IDR      0x40010808 = 0x0000DFC0
+USART1_SR      0x40013800 = 0x000000C0
+USART1_BRR     0x40013808 = 0x00000271
+USART1_CR1     0x4001380C = 0x0000201C
+DMA1_CH5_CCR   0x40020058 = 0x000010AF
+DMA1_CH5_CNDTR 0x4002005C = 0x00000040
+RCC_APB2ENR    0x40021018 = 0x0000403D
+PA10 CNF/MODE (GPIOA_CRH[11:8]) = 0x4
+USART1 UE=1 RE=1 TE=1 IDLEIE=1
+BEFORE 200B send: rx_total=0 rx_drop=0 ore=0 fe=0 idle=0
+os.write returned 200 bytes (payload len 200)
+AFTER  200B send: rx_total=0 rx_drop=0 ore=0 fe=0 idle=0
+serial Rx sample (VOFA frames prove MCU alive): b'4,0,0,0\n47,0,0,0\n98,0,0,0\n149,0,0,0\n200,0,0,0\n251,0,0,0\n303,0,0,0\n354,0,0,0\n405,'
+CONCLUSION: firmware config correct; PC->PA10 delivers no bytes.

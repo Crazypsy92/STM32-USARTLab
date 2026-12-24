@@ -1,0 +1,39 @@
+[23:38:29] symbols: {'g_uart_strategy_mode': '0x20001974', 'g_uart_strategy_req': '0x200006d4', 'g_uart_strategy_cmd': '0x20001975', 'g_uart_strategy_ack': '0x20001976', 'g_uart_strategy_switch_count': '0x20001978', 'g_uart_strategy_last_result': '0x2000197c', 'g_uart_bench': '0x20001980', 'g_usart_test': '0x200025f8', 'g_vofa_plot_enabled': '0x200006d5', 'g_sys_reset_cause': '0x200026bc', 'g_sys_clock_degraded': '0x200026bd'}
+[23:38:32] link probe: {'sent': 200, 'rx_total_delta': 200, 'rx_dropped_delta': 0, 'sr_error_bits': 0, 'alive': True}
+[23:38:33] === test 1: per-strategy basic echo + critical packets ===
+[23:38:33] mode=Ring baud=115200
+[23:38:37]   basic Ring      @115200: sent=4096 got=4096 exact=True 11509.1 B/s (99.9%) drop=0 txdrop=0 fe=0 ne=16 ore=0 pe=0 sr_err=0 pass=True
+[23:38:39]   critical Ring      @115200: bytes=7202 packets=12 exact=True wrong=0 lost=0 idle+=5 wrap+=112 drop=0 fe=0 ne=27 pass=True
+[23:38:39] mode=Ring baud=460800
+[23:38:43]   basic Ring      @460800: sent=4096 got=4096 exact=True 45837.4 B/s (99.5%) drop=0 txdrop=0 fe=0 ne=0 ore=0 pe=0 sr_err=0 pass=True
+[23:38:45]   critical Ring      @460800: bytes=7202 packets=12 exact=True wrong=0 lost=0 idle+=12 wrap+=113 drop=0 fe=0 ne=0 pass=True
+[23:38:45] mode=PingPong baud=115200
+[23:38:49]   basic PingPong  @115200: sent=4096 got=4096 exact=True 11509.7 B/s (99.9%) drop=0 txdrop=0 fe=0 ne=18 ore=0 pe=0 sr_err=0 pass=True
+[23:38:51]   critical PingPong  @115200: bytes=7202 packets=12 exact=True wrong=0 lost=0 idle+=5 wrap+=7 drop=0 fe=0 ne=37 pass=True
+[23:38:51] mode=PingPong baud=460800
+[23:38:55]   basic PingPong  @460800: sent=4096 got=4096 exact=True 45807.0 B/s (99.4%) drop=0 txdrop=0 fe=0 ne=0 ore=0 pe=0 sr_err=0 pass=True
+[23:38:57]   critical PingPong  @460800: bytes=7202 packets=12 exact=True wrong=0 lost=0 idle+=12 wrap+=7 drop=0 fe=0 ne=0 pass=True
+[23:38:57] mode=SimDouble baud=115200
+[23:39:02]   basic SimDouble @115200: sent=4096 got=4096 exact=True 10235.1 B/s (88.8%) drop=0 txdrop=0 fe=0 ne=5 ore=0 pe=0 sr_err=0 pass=True
+[23:39:03]   critical SimDouble @115200: bytes=7202 packets=12 exact=True wrong=0 lost=0 idle+=6 wrap+=0 drop=0 fe=0 ne=25 pass=True
+[23:39:04] mode=SimDouble baud=460800
+[23:39:08]   basic SimDouble @460800: sent=4096 got=4096 exact=True 40788.5 B/s (88.5%) drop=0 txdrop=0 fe=0 ne=0 ore=0 pe=0 sr_err=0 pass=True
+[23:39:09]   critical SimDouble @460800: bytes=7202 packets=12 exact=True wrong=0 lost=0 idle+=12 wrap+=0 drop=0 fe=0 ne=15 pass=True
+[23:39:09] === test 2: overflow + Flush RX + clean recovery ===
+[23:39:09] overflow mode=Ring
+[23:39:16]   overflow Ring      @460800: sent=4096 rx_total+=1024 rx_drop+=3072 avail=1024/1024 accounted=4096 flush_avail=0 recovery_exact=True pass=True
+[23:39:16] overflow mode=PingPong
+[23:39:22]   overflow PingPong  @460800: sent=4096 rx_total+=1024 rx_drop+=3072 avail=1024/1024 accounted=4096 flush_avail=0 recovery_exact=True pass=True
+[23:39:22] overflow mode=SimDouble
+[23:39:29]   overflow SimDouble @460800: sent=4096 rx_total+=512 rx_drop+=3584 avail=512/1024 accounted=4096 flush_avail=0 recovery_exact=True pass=True
+[23:39:29] === test 3: runtime hot switch stress @460800 ===
+[23:39:34]   hot-switch r1 -> PingPong : switch=371.6 ms, sent=2048 got=2048 exact=True wrong=0 drop=0 fe=0 ne=0 ore=0 pe=0 sr_err=0 dma_en=1 reset=12 pass=True
+[23:39:36]   hot-switch r1 -> SimDouble: switch=371.6 ms, sent=2048 got=2048 exact=True wrong=0 drop=0 fe=0 ne=0 ore=0 pe=0 sr_err=0 dma_en=1 reset=12 pass=True
+[23:39:38]   hot-switch r1 -> Ring     : switch=371.7 ms, sent=2048 got=2048 exact=True wrong=0 drop=0 fe=0 ne=0 ore=0 pe=0 sr_err=0 dma_en=1 reset=12 pass=True
+[23:39:40]   hot-switch r2 -> PingPong : switch=371.9 ms, sent=2048 got=2048 exact=True wrong=0 drop=0 fe=0 ne=0 ore=0 pe=0 sr_err=0 dma_en=1 reset=12 pass=True
+[23:39:41]   hot-switch r2 -> SimDouble: switch=371.5 ms, sent=2048 got=2048 exact=True wrong=0 drop=0 fe=0 ne=0 ore=0 pe=0 sr_err=0 dma_en=1 reset=12 pass=True
+[23:39:43]   hot-switch r2 -> Ring     : switch=371.6 ms, sent=2048 got=2048 exact=True wrong=0 drop=0 fe=0 ne=0 ore=0 pe=0 sr_err=0 dma_en=1 reset=12 pass=True
+[23:39:45]   hot-switch r3 -> PingPong : switch=371.6 ms, sent=2048 got=2048 exact=True wrong=0 drop=0 fe=0 ne=0 ore=0 pe=0 sr_err=0 dma_en=1 reset=12 pass=True
+[23:39:47]   hot-switch r3 -> SimDouble: switch=371.7 ms, sent=2048 got=2048 exact=True wrong=0 drop=0 fe=0 ne=0 ore=0 pe=0 sr_err=0 dma_en=1 reset=12 pass=True
+[23:39:49]   hot-switch r3 -> Ring     : switch=371.8 ms, sent=2048 got=2048 exact=True wrong=0 drop=0 fe=0 ne=215 ore=0 pe=0 sr_err=0 dma_en=1 reset=12 pass=True
+[23:39:53] baseline restored: {'mode': 'Ring', 'active_mode': 0, 'req_mode': 255, 'brr': 625, 'echo_enabled': 0, 'vofa_enabled': 1, 'vofa_lines_in_1_25s': 12, 'sr_error_bits': 0, 'dma_ch5_enabled': 1, 'reset_cause': 12, 'clock_degraded': 0, 'bench': {'rx_total': 2048, 'rx_dropped': 0, 'tx_total': 18578, 'tx_dropped': 0, 'tx_sent': 18578, 'rx_ore': 0, 'rx_fe': 0, 'rx_ne': 215, 'rx_pe': 0, 'rx_idle_events': 1, 'rx_dma_wrap': 32, 'rx_dma_err': 0, 'switch_count': 16, 'switch_last_result': 1, 'rx_available': 0, 'rx_capacity': 1024, 'rx_peak': 6, 'tx_peak': 476, 'last_rx_byte': 210, 'active_mode': 0, 'req_mode': 255, 'cmd_ack': 47, 'reserved': 0}, 'pass': True}

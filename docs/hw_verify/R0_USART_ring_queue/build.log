@@ -1,0 +1,41 @@
+[1/2] Cleaning additional files...
+[2/2] Cleaning all built files...
+Cleaning... 35 files.
+[1/35] Building ASM object CMakeFiles/Circular_Queue.dir/startup_stm32f103xb.s.obj
+[2/35] Building C object CMakeFiles/Circular_Queue.dir/BSP/Src/oled_data.c.obj
+[3/35] Building C object CMakeFiles/Circular_Queue.dir/Core/Src/sysmem.c.obj
+[4/35] Building C object CMakeFiles/Circular_Queue.dir/Core/Src/syscalls.c.obj
+[5/35] Building C object CMakeFiles/Circular_Queue.dir/Core/Src/dma.c.obj
+[6/35] Building C object CMakeFiles/Circular_Queue.dir/BSP/Src/multi_button.c.obj
+[7/35] Building C object CMakeFiles/Circular_Queue.dir/BSP/Src/oled.c.obj
+[8/35] Building C object CMakeFiles/Circular_Queue.dir/Core/Src/usart.c.obj
+[9/35] Building C object CMakeFiles/Circular_Queue.dir/BSP/Src/oled_port.c.obj
+[10/35] Building C object CMakeFiles/Circular_Queue.dir/BSP/Src/key_port.c.obj
+[11/35] Building C object CMakeFiles/Circular_Queue.dir/Core/Src/gpio.c.obj
+[12/35] Building C object CMakeFiles/Circular_Queue.dir/BSP/Src/free_menu.c.obj
+[13/35] Building C object CMakeFiles/Circular_Queue.dir/BSP/Src/menu_hal.c.obj
+[14/35] Building C object CMakeFiles/Circular_Queue.dir/BSP/Src/delay.c.obj
+[15/35] Building C object CMakeFiles/Circular_Queue.dir/BSP/Src/ring_buffer.c.obj
+[16/35] Building C object CMakeFiles/Circular_Queue.dir/Core/Src/main.c.obj
+[17/35] Building C object CMakeFiles/Circular_Queue.dir/BSP/Src/i2c_interface.c.obj
+[18/35] Building C object CMakeFiles/Circular_Queue.dir/Core/Src/stm32f1xx_it.c.obj
+[19/35] Building C object CMakeFiles/Circular_Queue.dir/BSP/Src/ec11_port.c.obj
+[20/35] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
+[21/35] Building C object CMakeFiles/Circular_Queue.dir/BSP/Src/sys_guard.c.obj
+[22/35] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_exti.c.obj
+[23/35] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_gpio.c.obj
+[24/35] Building C object CMakeFiles/Circular_Queue.dir/BSP/Src/app_menu_test.c.obj
+[25/35] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_pwr.c.obj
+[26/35] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_i2c.c.obj
+[27/35] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_dma.c.obj
+[28/35] Building C object CMakeFiles/Circular_Queue.dir/BSP/Src/Usart_async.c.obj
+[29/35] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_usart.c.obj
+[30/35] Building C object CMakeFiles/Circular_Queue.dir/BSP/Src/app_usart_test.c.obj
+[31/35] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_utils.c.obj
+[32/35] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_rcc.c.obj
+[33/35] Building C object CMakeFiles/Circular_Queue.dir/BSP/Src/My_Usart.c.obj
+[34/35] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_tim.c.obj
+[35/35] Linking C executable Circular_Queue.elf; Generating Circular_Queue.bin
+Memory region         Used Size  Region Size  %age Used
+             RAM:        8112 B        20 KB     39.61%
+           FLASH:       38424 B        64 KB     58.63%

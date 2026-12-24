@@ -1,0 +1,48 @@
+[00:09:54] symbols: {'g_menu_demo': '0x200011d8', 'hmenu': '0x20000d84', 's_menu_main': '0x20001200', 's_menu_ring': '0x2000123c', 's_total_count': '0x20000054', 's_single_click': '0x20001290', 's_long_press': '0x20001291', 'g_uart_strategy_mode': '0x20001db8', 'g_uart_strategy_req': '0x200006d4', 'g_uart_strategy_cmd': '0x20001db9', 'g_uart_strategy_ack': '0x20001dba', 'g_uart_strategy_last_result': '0x20001dc0', 'g_uart_strategy_switch_count': '0x20001dbc', 'g_uart_bench': '0x20001dc4', 'g_usart_test': '0x20001ef8', 'g_vofa_plot_enabled': '0x200006d6', 's_vofa_wave_period_ms': '0x200006d8', 's_vofa_wave_amp': '0x200006dc', 'g_sys_reset_cause': '0x20001fbc', 'g_sys_clock_degraded': '0x20001fbd', 'g_uart_cmd_enabled': '0x200006d5', 'hMyUart': '0x2000134c'}
+[00:09:54] resources: Flash 49200 -> 50664 (+1464 B, 77.31% of 64 KiB, <64K=PASS, <80%=PASS); RAM 9664 -> 9672 (+8 B, 47.23%)
+[00:09:55] initial baseline (SWD): mode=Ring reset_cause=0x0C parser=1
+[00:09:57] serial entry mode=rxne: reply='#ok mode=rxne' mode=RxneIdle back=True hw_rxne(dmar=0 rxneie=1 dma_en=0) hw_ring(dmar=1 rxneie=0 dma_en=1) pass=True
+[00:10:00] echo Ring      @115200: sent=4096 got=4096 exact=True 11508.8 B/s (99.9%) rx_drop=0 tx_drop=0 ore=0 fe=0 ne=16 pe=0 idle+=1 wrap+=64 isr=0 dmar=1 rxneie=0 dma_en=1 pass=True
+[00:10:03] echo Ring      @460800: sent=4096 got=4096 exact=True 45639.3 B/s (99.0%) rx_drop=0 tx_drop=0 ore=0 fe=0 ne=0 pe=0 idle+=2 wrap+=64 isr=0 dmar=1 rxneie=0 dma_en=1 pass=True
+[00:10:06] echo PingPong  @115200: sent=4096 got=4096 exact=True 11509.7 B/s (99.9%) rx_drop=0 tx_drop=0 ore=0 fe=0 ne=11 pe=0 idle+=1 wrap+=4 isr=0 dmar=1 rxneie=0 dma_en=1 pass=True
+[00:10:08] echo PingPong  @460800: sent=4096 got=4096 exact=True 45810.8 B/s (99.4%) rx_drop=0 tx_drop=0 ore=0 fe=0 ne=0 pe=0 idle+=1 wrap+=4 isr=0 dmar=1 rxneie=0 dma_en=1 pass=True
+[00:10:11] echo SimDouble @115200: sent=4096 got=4096 exact=True 10233.9 B/s (88.8%) rx_drop=0 tx_drop=0 ore=0 fe=0 ne=4 pe=0 idle+=1 wrap+=0 isr=0 dmar=1 rxneie=0 dma_en=1 pass=True
+[00:10:13] echo SimDouble @460800: sent=4096 got=4096 exact=True 40706.5 B/s (88.3%) rx_drop=0 tx_drop=0 ore=0 fe=0 ne=22 pe=0 idle+=1 wrap+=0 isr=0 dmar=1 rxneie=0 dma_en=1 pass=True
+[00:10:16] echo RxneIdle  @115200: sent=4096 got=4096 exact=True 11509.6 B/s (99.9%) rx_drop=0 tx_drop=0 ore=0 fe=0 ne=18 pe=0 idle+=1 wrap+=0 isr=4096 dmar=0 rxneie=1 dma_en=0 pass=True
+[00:10:19] echo RxneIdle  @460800: sent=4096 got=4096 exact=True 45556.9 B/s (98.9%) rx_drop=0 tx_drop=0 ore=0 fe=0 ne=0 pe=0 idle+=1 wrap+=0 isr=4096 dmar=0 rxneie=1 dma_en=0 pass=True
+[00:10:19] four-strategy echo pass=True
+[00:10:21] critical RxneIdle @115200 len=1: got=1 exact=True idle+=1 isr=1 ore=0 fe=0 ne=0 rx_drop=0 pass=True
+[00:10:22] critical RxneIdle @115200 len=17: got=17 exact=True idle+=1 isr=17 ore=0 fe=0 ne=0 rx_drop=0 pass=True
+[00:10:23] critical RxneIdle @115200 len=511: got=511 exact=True idle+=1 isr=511 ore=0 fe=0 ne=4 rx_drop=0 pass=True
+[00:10:23] critical RxneIdle @115200 len=1023: got=1023 exact=True idle+=1 isr=1023 ore=0 fe=0 ne=0 rx_drop=0 pass=True
+[00:10:24] critical RxneIdle @115200 len=1024: got=1024 exact=True idle+=1 isr=1024 ore=0 fe=0 ne=0 rx_drop=0 pass=True
+[00:10:25] critical RxneIdle @115200 len=1025: got=1025 exact=True idle+=1 isr=1025 ore=0 fe=0 ne=8 rx_drop=0 pass=True
+[00:10:27] critical RxneIdle @460800 len=1: got=1 exact=True idle+=1 isr=1 ore=0 fe=0 ne=0 rx_drop=0 pass=True
+[00:10:27] critical RxneIdle @460800 len=17: got=17 exact=True idle+=1 isr=17 ore=0 fe=0 ne=0 rx_drop=0 pass=True
+[00:10:28] critical RxneIdle @460800 len=511: got=511 exact=True idle+=1 isr=511 ore=0 fe=0 ne=0 rx_drop=0 pass=True
+[00:10:29] critical RxneIdle @460800 len=1023: got=1023 exact=True idle+=1 isr=1023 ore=0 fe=0 ne=0 rx_drop=0 pass=True
+[00:10:29] critical RxneIdle @460800 len=1024: got=1024 exact=True idle+=1 isr=1024 ore=0 fe=0 ne=0 rx_drop=0 pass=True
+[00:10:30] critical RxneIdle @460800 len=1025: got=1025 exact=True idle+=2 isr=1025 ore=0 fe=0 ne=0 rx_drop=0 pass=True
+[00:10:30] RxneIdle basic+critical pass=True (throughput {'115200': 11509.6, '460800': 45556.9}, scaling=3.96, rx_ore_any=False)
+[00:10:34] overflow RxneIdle @115200: sent=4096 rx_total+=1024 rx_drop+=3072 accounted=4096 isr=4096 idle+=1 ore=0 flush_avail=0 recovery_exact=True wrong=0 pass=True
+[00:10:38] overflow RxneIdle @460800: sent=4096 rx_total+=1024 rx_drop+=3072 accounted=4096 isr=4096 idle+=1 ore=0 flush_avail=0 recovery_exact=True wrong=0 pass=True
+[00:10:38] overflow/recovery pass=True
+[00:10:41] hot-switch r1 -> PingPong : switch=211.7 ms residual_zero=True sent=2048 got=2048 exact=True wrong=0 drop=0 ore=0 fe=0 ne=0 isr=0 dmar=1 rxneie=0 dma_en=1 reset=12 pass=True
+[00:10:42] hot-switch r1 -> SimDouble: switch=211.8 ms residual_zero=True sent=2048 got=2048 exact=True wrong=0 drop=0 ore=0 fe=0 ne=0 isr=0 dmar=1 rxneie=0 dma_en=1 reset=12 pass=True
+[00:10:44] hot-switch r1 -> RxneIdle : switch=211.6 ms residual_zero=True sent=2048 got=2048 exact=True wrong=0 drop=0 ore=0 fe=0 ne=0 isr=2048 dmar=0 rxneie=1 dma_en=0 reset=12 pass=True
+[00:10:45] hot-switch r1 -> Ring     : switch=211.5 ms residual_zero=True sent=2048 got=2048 exact=True wrong=0 drop=0 ore=0 fe=0 ne=0 isr=0 dmar=1 rxneie=0 dma_en=1 reset=12 pass=True
+[00:10:46] hot-switch r2 -> PingPong : switch=212.0 ms residual_zero=True sent=2048 got=2048 exact=True wrong=0 drop=0 ore=0 fe=0 ne=0 isr=0 dmar=1 rxneie=0 dma_en=1 reset=12 pass=True
+[00:10:48] hot-switch r2 -> SimDouble: switch=211.4 ms residual_zero=True sent=2048 got=2048 exact=True wrong=0 drop=0 ore=0 fe=0 ne=0 isr=0 dmar=1 rxneie=0 dma_en=1 reset=12 pass=True
+[00:10:49] hot-switch r2 -> RxneIdle : switch=211.7 ms residual_zero=True sent=2048 got=2048 exact=True wrong=0 drop=0 ore=0 fe=0 ne=0 isr=2048 dmar=0 rxneie=1 dma_en=0 reset=12 pass=True
+[00:10:50] hot-switch r2 -> Ring     : switch=211.7 ms residual_zero=True sent=2048 got=2048 exact=True wrong=0 drop=0 ore=0 fe=0 ne=47 isr=0 dmar=1 rxneie=0 dma_en=1 reset=12 pass=True
+[00:10:51] hot-switch r3 -> PingPong : switch=211.7 ms residual_zero=True sent=2048 got=2048 exact=True wrong=0 drop=0 ore=0 fe=0 ne=0 isr=0 dmar=1 rxneie=0 dma_en=1 reset=12 pass=True
+[00:10:53] hot-switch r3 -> SimDouble: switch=211.5 ms residual_zero=True sent=2048 got=2048 exact=True wrong=0 drop=0 ore=0 fe=0 ne=0 isr=0 dmar=1 rxneie=0 dma_en=1 reset=12 pass=True
+[00:10:54] hot-switch r3 -> RxneIdle : switch=211.7 ms residual_zero=True sent=2048 got=2048 exact=True wrong=0 drop=0 ore=0 fe=0 ne=0 isr=2048 dmar=0 rxneie=1 dma_en=0 reset=12 pass=True
+[00:10:55] hot-switch r3 -> Ring     : switch=211.8 ms residual_zero=True sent=2048 got=2048 exact=True wrong=0 drop=0 ore=0 fe=0 ne=0 isr=0 dmar=1 rxneie=0 dma_en=1 reset=12 pass=True
+[00:11:08] Demo stage 1 Ring: window=[0.0, 2.094] swd_obs=10 done_seen=True serial(period=1.0011 max=999 shape=triangle hi_frac=0.095) pass=True
+[00:11:08] Demo stage 2 PingPong: window=[2.326, 4.42] swd_obs=10 done_seen=True serial(period=0.5 max=700 shape=square hi_frac=0.4) pass=True
+[00:11:08] Demo stage 3 SimDouble: window=[4.885, 6.749] swd_obs=9 done_seen=True serial(period=1.0 max=395 shape=sawtooth hi_frac=0.211) pass=True
+[00:11:08] Demo stage 4 RxneIdle: window=[7.213, 9.308] swd_obs=10 done_seen=True serial(period=0.9999 max=600 shape=pulse hi_frac=0.238) pass=True
+[00:11:08] Demo run: duration=9.93s frames=99 stages=[1, 2, 3, 4, 0] final={'active': 0, 'result': 2, 'stage': 0, 'done_mask': 15, 'fail_mask': 0, 'cancelled': 0, 'saved_mode': 0, 'runs': 1, 'passes': 1, 'fails': 0, 'cancels': 0} pass=True
+[00:11:13] baseline restored: mode=Ring brr=0x271 echo=0 vofa=1 wave={'period_ms': 4000, 'amp': 1024} frames=13 reset=True hw(dmar=1 rxneie=0 dma_en=1) pass=True
+[00:11:14] final_state: mode=Ring brr=0x271 echo=0 vofa=1 wave={'period_ms': 4000, 'amp': 1024} parser=1

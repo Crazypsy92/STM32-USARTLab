@@ -1,0 +1,2 @@
+B crash_active = 0
+B reset_cause  = 0x9 (0x01=IWDG)

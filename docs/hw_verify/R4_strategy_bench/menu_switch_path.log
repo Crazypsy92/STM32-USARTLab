@@ -1,0 +1,7 @@
+symbols {'hmenu': '0x20000d7c', 's_menu_main': '0x200011d4', 's_menu_ring': '0x20001210', 's_total_count': '0x20000054', 's_single_click': '0x20001264', 's_long_press': '0x20001265', 'g_uart_bench': '0x20001980'}
+entered Ring Monitor, item_index 1
+before menu switch: active_mode 0 switch_count 16
+after selecting PingPong via menu: active_mode 1 switch_count 17
+after selecting Ring via menu: active_mode 0 switch_count 18
+final: brr=0x271 echo=0 vofa=1
+menu_switch_path_board_test: PASS

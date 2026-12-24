@@ -1,0 +1,8 @@
+before 3 3 (536876020, 2) (536876020, 2)
+tp modes 4 4
+start A tx 132 B rx 132 A drop 0 B to 0
+monitor_action(41) -> (536876020, 41) state (536876020, 41)
+after menu TpDrop: A drop 1 A fail 1 B to 1 B crc 0
+monitor_action(42) -> (536876020, 42) state (536876020, 42)
+after menu TpCor: A cor 1 A fail 2 B crc 1 B to 1
+run A tx 649 run_done 0 B rx 650

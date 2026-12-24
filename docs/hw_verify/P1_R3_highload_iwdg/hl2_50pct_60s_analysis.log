@@ -1,0 +1,9 @@
+== HL-2 ~50% 60s ==
+window A=64.82s B=64.82s  A.tx +71310  B.tx +71308  measured=2200.1 frames/s
+estimated bus load: 49.3% @112bit/frame, 52.8% @120bit/frame (500 kbit/s base)
+A->B: requests 1100.1/s, B valid requests 1100.0/s, loss=0.001%
+B->A: replies ~1100.0/s, A matched ACKs 1100.1/s, loss=0.000%
+[A] ack +71310 rx +71309 BOFF +0 CrcErr +0 HbTO +0 SeqGap +0 SeqDup +0 TxDrop +0 FOVR +0 RxDrop +0 RTT miss +0 samples +71309  TEC=0 REC=0 Link=0 HbTO=0 LOST +0 RECOV +0  RTTmin=534us max=945us last=559us
+[B] ack +0 rx +71308 BOFF +0 CrcErr +0 HbTO +0 SeqGap +0 SeqDup +0 TxDrop +0 FOVR +0 RxDrop +0 RTT miss +0 samples +0  TEC=0 REC=0 Link=0 HbTO=0 LOST +0 RECOV +0  RTTmin=4294967295us max=0us last=0us
+checks: 0 BOFF=PASS, 0 CrcErr=PASS, 0 HbTO=PASS, 0 SeqDup=PASS
+result: PASS (drops exposed above; see TxDrop/FOVR/SeqGap)

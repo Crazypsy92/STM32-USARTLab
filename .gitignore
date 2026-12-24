@@ -1,0 +1,36 @@
+# 构建目录与 CMake/Ninja 产物（固件由本地 clean build 重新生成，不提交二进制）
+build/
+cmake-build-*/
+compile_commands.json
+.ninja_deps
+.ninja_log
+
+# 编译/链接中间产物
+*.o
+*.obj
+*.d
+*.a
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+*.su
+*.s19
+*.srec
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 编辑器 / 系统临时文件
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# 例外：保留 docs/hw_verify 下历史板级证据中的固件基线产物
+!docs/hw_verify/P0_R2_driver_and_txfp/baseline_artifacts/can_menu.elf
+!docs/hw_verify/P0_R2_driver_and_txfp/baseline_artifacts/can_menu.bin

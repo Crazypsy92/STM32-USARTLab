@@ -1,0 +1,6 @@
+INJECT {'n': 1, 't': 3.971, 'tx_ok_before': 145, 'rx_ok_before': 149, 'consumed_t': 3.979, 'tx_ok_after_consume': 152, 'rx_crc_after': 1, 'tx_fail_after': 1}
+INJECT {'n': 2, 't': 4.442, 'tx_ok_before': 359, 'rx_ok_before': 360, 'consumed_t': 4.449, 'tx_ok_after_consume': 361, 'rx_crc_after': 2, 'tx_fail_after': 2}
+INJECT {'n': 3, 't': 4.91, 'tx_ok_before': 568, 'rx_ok_before': 572, 'consumed_t': 4.919, 'tx_ok_after_consume': 575, 'rx_crc_after': 3, 'tx_fail_after': 3}
+mode=tp3 samples=40 file=docs/hw_verify/e8_tp3_corrupt.csv
+A: {'test_mode': 4, 'tp_tx_ok': 1000, 'tp_tx_fail': 3, 'tp_crc_err_count': 0, 'tp_seq_err_count': 0, 'tp_timeout_count': 0, 'tp_tx_timeout_count': 0, 'tp_abort_count': 0, 'tp_drop_cf_count': 0, 'tp_corrupt_count': 3, 'tp_elapsed_ms': 2234, 'tp_run_done': 1, 'hb_timeout': 0, 'tec': 0, 'rec': 0, 'link_state': 0}
+B: {'test_mode': 4, 'tp_rx_ok': 1000, 'tp_tx_fail': 0, 'tp_crc_err_count': 3, 'tp_seq_err_count': 0, 'tp_timeout_count': 0, 'tp_tx_timeout_count': 0, 'tp_abort_count': 3, 'tp_drop_cf_count': 0, 'tp_corrupt_count': 0, 'tp_elapsed_ms': 0, 'tp_run_done': 0, 'hb_timeout': 0, 'tec': 0, 'rec': 0, 'link_state': 0}

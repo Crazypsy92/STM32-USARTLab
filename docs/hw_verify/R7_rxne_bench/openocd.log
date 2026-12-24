@@ -1,0 +1,51 @@
+Open On-Chip Debugger 0.12.0
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+adapter speed: 1000 kHz
+
+Info : auto-selecting first available session transport "hla_swd". To override use 'transport select <transport>'.
+Info : The selected transport took over low-level target control. The results might differ compared to plain JTAG/SWD
+Info : Listening on port 6666 for tcl connections
+Info : Listening on port 4444 for telnet connections
+Info : clock speed 1000 kHz
+Info : STLINK V2J24S4 (API v2) VID:PID 0483:3748
+Info : Target voltage: 3.158220
+Info : [stm32f1x.cpu] Cortex-M3 r1p1 processor detected
+Info : [stm32f1x.cpu] target has 6 breakpoints, 4 watchpoints
+Info : starting gdb server for stm32f1x.cpu on 3333
+Info : Listening on port 3333 for gdb connections
+Info : accepting 'telnet' connection on tcp/4444
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+[stm32f1x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x08002c3c msp: 0x20005000
+** Programming Started **
+Info : device id = 0x00006410
+Info : flash size = 128 KiB
+Warn : Adding extra erase range, 0x0800c680 .. 0x0800c7ff
+** Programming Finished **
+** Verify Started **
+** Verified OK **
+** Resetting Target **
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+Info : dropped 'telnet' connection

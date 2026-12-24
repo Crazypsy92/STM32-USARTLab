@@ -1,0 +1,39 @@
+[1/2] Cleaning additional files...
+[2/2] Cleaning all built files...
+Cleaning... 33 files.
+[1/33] Building ASM object CMakeFiles/can_menu.dir/startup_stm32f103xb.s.obj
+[2/33] Building C object CMakeFiles/can_menu.dir/BSP/Src/oled_data.c.obj
+[3/33] Building C object CMakeFiles/can_menu.dir/Core/Src/sysmem.c.obj
+[4/33] Building C object CMakeFiles/can_menu.dir/Core/Src/syscalls.c.obj
+[5/33] Building C object CMakeFiles/can_menu.dir/BSP/Src/multi_button.c.obj
+[6/33] Building C object CMakeFiles/can_menu.dir/BSP/Src/oled.c.obj
+[7/33] Building C object CMakeFiles/can_menu.dir/BSP/Src/delay.c.obj
+[8/33] Building C object CMakeFiles/can_menu.dir/Core/Src/stm32f1xx_it.c.obj
+[9/33] Building C object CMakeFiles/can_menu.dir/BSP/Src/free_menu.c.obj
+[10/33] Building C object CMakeFiles/can_menu.dir/BSP/Src/menu_hal.c.obj
+[11/33] Building C object CMakeFiles/can_menu.dir/Core/Src/gpio.c.obj
+[12/33] Building C object CMakeFiles/can_menu.dir/BSP/Src/oled_port.c.obj
+[13/33] Building C object CMakeFiles/can_menu.dir/BSP/Src/can_proto.c.obj
+[14/33] Building C object CMakeFiles/can_menu.dir/BSP/Src/ec11_port.c.obj
+[15/33] Building C object CMakeFiles/can_menu.dir/BSP/Src/key_port.c.obj
+[16/33] Building C object CMakeFiles/can_menu.dir/BSP/Src/i2c_interface.c.obj
+[17/33] Building C object CMakeFiles/can_menu.dir/Core/Src/main.c.obj
+[18/33] Building C object CMakeFiles/can_menu.dir/BSP/Src/app_menu_test.c.obj
+[19/33] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
+[20/33] Building C object CMakeFiles/can_menu.dir/BSP/Src/sys_guard.c.obj
+[21/33] Building C object CMakeFiles/can_menu.dir/BSP/Src/can_bxcan.c.obj
+[22/33] Building C object CMakeFiles/can_menu.dir/BSP/Src/can_tp.c.obj
+[23/33] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_gpio.c.obj
+[24/33] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_pwr.c.obj
+[25/33] Building C object CMakeFiles/can_menu.dir/BSP/Src/bsp_can.c.obj
+[26/33] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_exti.c.obj
+[27/33] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_utils.c.obj
+[28/33] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_rcc.c.obj
+[29/33] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_dma.c.obj
+[30/33] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_tim.c.obj
+[31/33] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_i2c.c.obj
+[32/33] Building C object CMakeFiles/can_menu.dir/BSP/Src/app_can_test.c.obj
+[33/33] Linking C executable can_menu.elf; Generating can_menu.bin
+Memory region         Used Size  Region Size  %age Used
+             RAM:        8864 B        20 KB     43.28%
+           FLASH:       43916 B        64 KB     67.01%

@@ -1,0 +1,3 @@
+mode=tp1 samples=44 file=docs/hw_verify/e8_tp1_1000x32.csv
+A: {'test_mode': 4, 'tp_tx_ok': 1000, 'tp_tx_fail': 0, 'tp_crc_err_count': 0, 'tp_seq_err_count': 0, 'tp_timeout_count': 0, 'tp_tx_timeout_count': 0, 'tp_abort_count': 0, 'tp_drop_cf_count': 0, 'tp_corrupt_count': 0, 'tp_elapsed_ms': 2411, 'tp_run_done': 1, 'hb_timeout': 0, 'tec': 0, 'rec': 0, 'link_state': 0}
+B: {'test_mode': 4, 'tp_rx_ok': 1000, 'tp_tx_fail': 0, 'tp_crc_err_count': 0, 'tp_seq_err_count': 0, 'tp_timeout_count': 0, 'tp_tx_timeout_count': 0, 'tp_abort_count': 0, 'tp_drop_cf_count': 0, 'tp_corrupt_count': 0, 'tp_elapsed_ms': 0, 'tp_run_done': 0, 'hb_timeout': 0, 'tec': 0, 'rec': 0, 'link_state': 0}

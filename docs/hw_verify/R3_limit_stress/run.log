@@ -1,0 +1,38 @@
+[22:02:56] symbols: {'hMyUart': '0x200012ac', 'g_usart_test': '0x2000194c', 'g_vofa_plot_enabled': '0x200006b8', 'hmenu': '0x20000d60', 's_menu_main': '0x200011b4', 's_menu_ring': '0x200011f0', 's_total_count': '0x20000054', 's_single_click': '0x20001244', 's_long_press': '0x20001245', 'g_sys_reset_cause': '0x20001a10', 'g_sys_clock_degraded': '0x20001a11'}
+[22:02:58] link probe: {'sent': 200, 'rx_total_before': 0, 'rx_total_after': 200, 'rx_total_delta': 200, 'rx_fe_delta': 0, 'alive': True}
+[22:02:58] === test 1: error recovery ===
+[22:03:04] recovery 1a: overflow -> Flush RX -> Echo 2048 B
+[22:03:10] recovery 1b: wrong PC baud 9600 garbage -> restore 115200 probe
+[22:03:23] recovery 1c: ORE injection via CR3.DMAR gating -> restore -> probe/echo
+[22:03:37] === test 2: baud ladder ===
+[22:03:37] baud ladder: 115200
+[22:03:48]   pure_echo 115200: sent=11520 got=11520 exact=True 11516.7 B/s (100.0%) drop=0 txdrop=0 fe=0 ne=0 ore=0 pe=0
+[22:03:56]   vofa_burst 115200: sent=19456 rx_total+=1024 rx_drop+=18432 fe=0 ne=0 ore=0 pe=0 vofa_lines=19 (10.4 Hz)
+[22:04:04]   echo_vofa_burst 115200: sent=18432 stripped=18432 exact=True wrong=0 drop=0 txdrop=0 fe=0 ne=9 ore=0 vofa_lines=18 (10.8 Hz)
+[22:04:04] baud ladder: 230400
+[22:04:15]   pure_echo 230400: sent=23040 got=23040 exact=True 23070.6 B/s (100.1%) drop=0 txdrop=0 fe=0 ne=0 ore=0 pe=0
+[22:04:23]   vofa_burst 230400: sent=36864 rx_total+=1024 rx_drop+=35840 fe=0 ne=0 ore=0 pe=0 vofa_lines=19 (10.9 Hz)
+[22:04:31]   echo_vofa_burst 230400: sent=35840 stripped=35840 exact=True wrong=0 drop=0 txdrop=0 fe=0 ne=0 ore=0 vofa_lines=17 (10.5 Hz)
+[22:04:31] baud ladder: 460800
+[22:04:42]   pure_echo 460800: sent=46080 got=46080 exact=True 45978.8 B/s (99.8%) drop=0 txdrop=0 fe=0 ne=0 ore=0 pe=0
+[22:04:50]   vofa_burst 460800: sent=70656 rx_total+=1024 rx_drop+=69632 fe=0 ne=0 ore=0 pe=0 vofa_lines=18 (10.7 Hz)
+[22:04:57]   echo_vofa_burst 460800: sent=70144 stripped=70144 exact=True wrong=0 drop=0 txdrop=0 fe=0 ne=0 ore=0 vofa_lines=17 (10.7 Hz)
+[22:04:57] baud ladder: 921600
+[22:05:09]   pure_echo 921600: sent=92160 got=92160 exact=True 81664.3 B/s (88.6%) drop=0 txdrop=0 fe=0 ne=0 ore=0 pe=0
+[22:05:16]   vofa_burst 921600: sent=126976 rx_total+=1024 rx_drop+=125952 fe=0 ne=13 ore=0 pe=0 vofa_lines=18 (10.8 Hz)
+[22:05:24]   echo_vofa_burst 921600: sent=122880 stripped=122880 exact=True wrong=0 drop=0 txdrop=0 fe=0 ne=46 ore=0 vofa_lines=17 (10.8 Hz)
+[22:05:27] === test 3: critical packet lengths @ 921600 ===
+[22:05:38] critical_packets @921600: bytes=21606 packets=36 exact=True wrong=0 lost=0 fe=0 ne=0 ore=0 pe=0 drop=0 txdrop=0 idle+=36 wrap+=337
+[22:05:38] === test 4: soak @ 921600 for 90 s ===
+[22:05:48] soak start @921600 for 90 s
+[22:05:59] soak t=10.0s sent=819200 recv=817056 rx_drop+=0 tx_drop+=0 fe=0 ne=0 ore=0 pe=0
+[22:06:09] soak t=20.0s sent=1634304 recv=1633536 rx_drop+=0 tx_drop+=0 fe=0 ne=0 ore=0 pe=0
+[22:06:19] soak t=30.0s sent=2451456 recv=2450112 rx_drop+=0 tx_drop+=0 fe=0 ne=0 ore=0 pe=0
+[22:06:29] soak t=40.0s sent=3268608 recv=3266944 rx_drop+=0 tx_drop+=0 fe=0 ne=0 ore=0 pe=0
+[22:06:39] soak t=50.0s sent=4083712 recv=4082880 rx_drop+=0 tx_drop+=0 fe=0 ne=0 ore=0 pe=0
+[22:06:49] soak t=60.0s sent=4900864 recv=4900160 rx_drop+=0 tx_drop+=0 fe=0 ne=0 ore=0 pe=0
+[22:06:59] soak t=70.0s sent=5718016 recv=5716672 rx_drop+=0 tx_drop+=0 fe=0 ne=0 ore=0 pe=0
+[22:07:09] soak t=80.0s sent=6535168 recv=6533216 rx_drop+=0 tx_drop+=0 fe=0 ne=0 ore=0 pe=0
+[22:07:19] soak t=90.0s sent=7350272 recv=7349440 rx_drop+=0 tx_drop+=0 fe=0 ne=0 ore=0 pe=0
+[22:07:19] soak done @921600: duration=90.5s sent=7391232 recv=7391232 exact=True wrong=0 lost=0 rx_drop+=0 tx_drop+=0 fe=0 ne=0 ore=0 pe=0 pointer_ok=True avg=81558.4 B/s
+[22:07:21] baseline restored: {'brr': 625, 'echo_enabled': 0, 'vofa_enabled': 1, 'stats': {'rx_total': 0, 'rx_dropped': 0, 'tx_total': 134, 'tx_dropped': 0, 'tx_sent': 134, 'rx_ore': 0, 'rx_fe': 0, 'rx_ne': 0, 'rx_pe': 0, 'rx_idle_events': 0, 'rx_dma_wrap': 0, 'rx_dma_err': 0, 'rx_peak': 0, 'tx_peak': 14, 'last_rx_byte': 0}}

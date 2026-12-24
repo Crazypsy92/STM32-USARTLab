@@ -1,0 +1,9 @@
+# 2026-12-19 new firmware SWD RAM snapshot (after clean build + flash Verified OK)
+uptime_ms = 63408
+selftest_done = 1, selftest_pass = 1, selftest_errors = 0
+echo_enabled = 0, echo_bytes = 0
+g_vofa_plot_enabled = 1, s_vofa_on = 1, s_echo_on = 0
+rx_total = 0, rx_drop = 0, rx_ore = 0, rx_fe = 0, rx_ne = 0
+tx_total = 6290, tx_sent = 6290, tx_dropped = 0
+rx_peak = 0, tx_peak = 14, last_rx = 0x00
+s_vofa_line = "309,0,0,0\n"

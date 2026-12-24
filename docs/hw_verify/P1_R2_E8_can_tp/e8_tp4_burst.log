@@ -1,0 +1,4 @@
+before A ack 106 tx 106 B rx 106 QPeak 1 mode 0
+trigger Tx Burst -> (536876020, 5)
+after  A ack 135 tx 135 B rx 135 QPeak 19 mode 0
+delta  A ack + 29 tx + 29 B rx + 29 TxDrop 0 SeqGap 0 SeqDup 0 CrcErr 0 HbTO 0 TEC 0 REC 0

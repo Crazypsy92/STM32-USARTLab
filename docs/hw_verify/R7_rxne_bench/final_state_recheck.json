@@ -1,0 +1,48 @@
+{
+  "active_mode": 0,
+  "req_mode": 255,
+  "echo": 0,
+  "vofa": 1,
+  "wave_cfg": {
+    "period_ms": 4000,
+    "amp": 1024
+  },
+  "parser_enabled": 1,
+  "brr": 625,
+  "reset_cause": 10,
+  "clock_degraded": 0,
+  "hw": {
+    "usart1_sr": 448,
+    "sr_error_bits": 0,
+    "sr_idle": 0,
+    "sr_rxne": 0,
+    "usart1_cr1": 8220,
+    "rxneie": 0,
+    "idleie": 1,
+    "usart1_cr3": 64,
+    "dmar": 1,
+    "dma1_ccr5": 4271,
+    "dma_ch5_enabled": 1
+  },
+  "demo_state": {
+    "active": 0,
+    "result": 0,
+    "stage": 0,
+    "done_mask": 0,
+    "fail_mask": 0,
+    "cancelled": 0,
+    "saved_mode": 0,
+    "runs": 0,
+    "passes": 0,
+    "fails": 0,
+    "cancels": 0
+  },
+  "menu_state": [
+    536875520,
+    1
+  ],
+  "vofa_frames_1_3s": 13,
+  "vofa_drop_zero": true,
+  "openocd_online": true,
+  "pass": true
+}

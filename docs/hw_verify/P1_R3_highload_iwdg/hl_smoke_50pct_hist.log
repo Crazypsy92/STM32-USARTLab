@@ -1,0 +1,10 @@
+[A] samples(hist)=40949 samples(stats)=40961 min=534us max=939us p50=~544us (bucket 8: 512..576) p99=~928us (bucket 14: 896..960) bitrate=500000 level=2
+    bucket  8 [   512,    576) us : 32954
+    bucket  9 [   576,    640) us : 133
+    bucket 10 [   640,    704) us : 60
+    bucket 11 [   704,    768) us : 4044
+    bucket 12 [   768,    832) us : 36
+    bucket 13 [   832,    896) us : 243
+    bucket 14 [   896,    960) us : 3479
+[B] samples(hist)=0 samples(stats)=0 min=4294967295us max=0us p50=n/a p99=n/a bitrate=500000 level=2
+json -> docs/hw_verify/hl_smoke_50pct_hist.json

@@ -1,0 +1,17 @@
+[23:29:55] symbols: {'g_menu_demo': '0x200011d8', 'hmenu': '0x20000d84', 's_menu_main': '0x20001200', 's_menu_ring': '0x2000123c', 's_total_count': '0x20000054', 's_single_click': '0x20001290', 's_long_press': '0x20001291', 'g_uart_strategy_mode': '0x20001db0', 'g_uart_strategy_req': '0x200006d4', 'g_uart_strategy_last_result': '0x20001db8', 'g_uart_strategy_switch_count': '0x20001db4', 'g_uart_bench': '0x20001dbc', 'g_usart_test': '0x20001ef0', 'g_vofa_plot_enabled': '0x200006d5', 's_vofa_wave_period_ms': '0x200006d8', 's_vofa_wave_amp': '0x200006dc', 'g_sys_reset_cause': '0x20001fb4', 'g_sys_clock_degraded': '0x20001fb5', 'g_sys_reset_csr_raw': '0x20001fb0', 'g_oled': '0x2000097c', 's_items_ring': '0x2000023c'}
+[23:29:55] resources: Flash 46780 -> 49200 (+2420 B, 75.07%, guard<80%=PASS, target<=+2500=PASS); RAM 9552 -> 9664 (+112 B, 47.19%)
+[23:29:57] initial baseline ok, reset_cause=0x0C
+[23:30:01] RX Mode one-click Ring -> PingPong stat=PingPong shape=square serial(period=0.5 max=800) pass=True
+[23:30:03] RX Mode one-click PingPong -> SimDouble stat=SimDouble shape=sawtooth serial(period=0.5 max=697) pass=True
+[23:30:05] RX Mode one-click SimDouble -> Ring stat=Ring shape=triangle serial(period=0.5 max=755) pass=True
+[23:30:08] Wave preset 1.00/500: SWD={'period_ms': 1000, 'amp': 500} latency=271.5ms serial(period=0.9999 amp_max=464) pass=True
+[23:30:10] Wave preset 2.00/800: SWD={'period_ms': 500, 'amp': 800} latency=271.1ms serial(period=0.5 amp_max=755) pass=True
+[23:30:19] Wave preset 0.25/1024: SWD={'period_ms': 4000, 'amp': 1024} latency=271.3ms serial(period=3.9998 amp_max=1005) pass=True
+[23:30:20] menu ops pass=True
+[23:30:24] Demo cancel: stage2=True duration=2.58s state={'active': 0, 'result': 4, 'stage': 0, 'done_mask': 3, 'fail_mask': 0, 'cancelled': 1, 'saved_mode': 0, 'runs': 1, 'passes': 0, 'fails': 0, 'cancels': 1} pass=True
+[23:30:32] Demo stage 1 Ring: window=[0.0, 1.935] swd_mode=True swd_wave=True serial(period=0.9999 max=974 shape=triangle) pass=True
+[23:30:32] Demo stage 2 PingPong: window=[2.581, 4.293] swd_mode=True swd_wave=True serial(period=0.4696 max=700 shape=square) pass=True
+[23:30:32] Demo stage 3 SimDouble: window=[4.939, 6.874] swd_mode=True swd_wave=True serial(period=1.0001 max=367 shape=sawtooth) pass=True
+[23:30:32] Demo run: duration=7.72s frames=76 stages=[1, 2, 3, 0] final={'active': 0, 'result': 2, 'stage': 0, 'done_mask': 7, 'fail_mask': 0, 'cancelled': 0, 'saved_mode': 0, 'runs': 2, 'passes': 1, 'fails': 0, 'cancels': 1} pass=True
+[23:30:35] baseline restored: mode=Ring brr=0x271 echo=0 vofa=1 wave={'period_ms': 4000, 'amp': 1024} frames=13 reset=True pass=True
+[23:30:36] final_state: mode=Ring brr=0x271 echo=0 vofa=1 wave={'period_ms': 4000, 'amp': 1024}

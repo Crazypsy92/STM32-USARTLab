@@ -1,0 +1,403 @@
+===== R7 pre-change inventory (single command) =====
+2026-12-23T23:51:37+08:00
+
+--- Flash/RAM (linker)
+   text	   data	    bss	    dec	    hex	filename
+  47440	   1760	   7904	  57104	   df10	build/Debug/Circular_Queue.elf
+-rwxrwxr-x 1 mythepsy92 mythepsy92  49200 Dec 23 23:21 build/Debug/Circular_Queue.bin
+-rwxrwxr-x 1 mythepsy92 mythepsy92 969200 Dec 23 23:21 build/Debug/Circular_Queue.elf
+da0ba7f50047d5bbcac54591adf8c719dbd838818580ce01c6abd917a3be8b37  build/Debug/Circular_Queue.bin
+1c7513152d9b0b1bb0ac4460e2f4c181ba6290f719ae9246927f7a0640052fdf  build/Debug/Circular_Queue.elf
+
+--- uart_strategy.h enum / shared union
+extern "C" {
+#endif
+
+typedef enum {
+    UART_BUF_MODE_RING      = 0,  /**< 现有基线：64 B DMA + 1024 B 软件环 */
+    UART_BUF_MODE_PINGPONG  = 1,  /**< 物理 2x512 B 循环 DMA + 1024 B 就绪环 */
+    UART_BUF_MODE_SIMDOUBLE = 2,  /**< 2x512 B 模拟双缓存（DMA Normal 切换） */
+    UART_BUF_MODE_COUNT     = 3,
+    UART_BUF_MODE_NONE      = 0xFF
+} uart_buf_mode_t;
+
+/** @brief 策略自身维护的 RX 视图（统计数值同时镜像在 hMyUart.Stats） */
+typedef struct {
+    uint32_t rx_total;        /**< 已成功进入本策略缓冲的字节数 */
+    uint32_t rx_dropped;      /**< 因缓冲满被拒绝的字节数 */
+    uint32_t rx_idle_events;  /**< 空闲中断次数 */
+    uint32_t rx_dma_wrap;     /**< DMA 缓冲回卷次数 */
+    uint32_t rx_dma_err;      /**< DMA 传输错误次数 */
+    uint16_t rx_peak;         /**< 历史最高水位 */
+    uint16_t rx_available;    /**< 当前可读字节数 */
+    uint16_t rx_capacity;     /**< 策略声明的总接收容量 */
+    uint8_t  last_rx_byte;    /**< 最近收到的字节 */
+} uart_strategy_stats_t;
+
+/**
+ * @brief 统一 RX 缓冲策略接口（const 函数指针表，零 malloc）
+ * @note  init 负责按本策略配置 DMA1_Channel5 并恢复接收；deinit 只清软件状态。
+ *        所有 on_* 均在 USART1/DMA1_Ch5 中断（同为抢占优先级 3）里调用。
+ */
+typedef struct {
+    const char *name;                     /**< 显示/日志名 */
+    uint8_t     mode;                     /**< uart_buf_mode_t */
+    uint16_t    rx_capacity;              /**< 逻辑接收容量（字节） */
+    uint16_t    rx_ram_bytes;             /**< RX 专用静态 RAM 估算（字节） */
+
+    uint8_t  (*init)(void);
+    void     (*deinit)(void);
+    void     (*on_dma_ht)(void);
+    void     (*on_dma_tc)(void);
+    void     (*on_uart_idle)(void);
+    void     (*on_dma_err)(void);
+    void     (*poll)(void);               /**< 主循环兜底搬运（可为空操作） */
+    uint16_t (*read)(uint8_t *dst, uint16_t len);
+    void     (*flush)(void);
+    void     (*get_stats)(uart_strategy_stats_t *out);
+} uart_buf_strategy_t;
+
+/* 三个独立策略实例（const 表） */
+extern const uart_buf_strategy_t uart_strategy_ring;
+extern const uart_buf_strategy_t uart_strategy_pingpong;
+extern const uart_buf_strategy_t uart_strategy_simdouble;
+
+/* ================= 共享 RX union 内存池（仅策略实现使用） =================
+ * 三个策略运行期严格互斥，全部静态可写 RX 状态都落在 uart_strategy.c
+ * 内的同一个 union 中；切换时在关中断/停 DMA 后整体清零，避免跨策略残留。
+ * 各视图的第一个成员都是 DMA 目标缓存（union 基址 4 字节对齐）。
+ */
+typedef struct {
+    uint8_t       dma[UART_RX_DMA_SIZE];
+    uint16_t      dma_pos;
+    ring_buffer_t ring;
+    uint8_t       ring_storage[UART_RX_RING_SIZE];
+} uart_strategy_ring_pool_t;
+
+typedef struct {
+    uint8_t       dma[2U * 512U];
+    uint16_t      dma_pos;
+    ring_buffer_t ring;
+    uint8_t       ring_storage[1024U];
+} uart_strategy_pingpong_pool_t;
+
+typedef struct {
+    uint8_t  active;
+
+--- uart_strategy.c shared pool
+static const uart_buf_strategy_t *s_active;
+
+/**
+ * @brief 三种互斥策略共享的唯一静态 RX 内存池
+ * @note  DMA 目标缓存位于各成员偏移 0；4 字节对齐满足 STM32F1 DMA 访问。
+ *        大小由最大视图（PingPong 2x512 DMA + 1024 就绪环）决定。
+ */
+static union {
+    uart_strategy_ring_pool_t      ring;
+    uart_strategy_pingpong_pool_t  pingpong;
+    uart_strategy_simdouble_pool_t simdouble;
+} s_rx_pool __attribute__((aligned(4)));
+
+uart_strategy_ring_pool_t *uart_strategy_pool_ring(void)
+{
+    return &s_rx_pool.ring;
+}
+
+uart_strategy_pingpong_pool_t *uart_strategy_pool_pingpong(void)
+{
+    return &s_rx_pool.pingpong;
+}
+
+uart_strategy_simdouble_pool_t *uart_strategy_pool_simdouble(void)
+{
+    return &s_rx_pool.simdouble;
+}
+
+void uart_strategy_pool_reset(void)
+{
+    memset(&s_rx_pool, 0, sizeof(s_rx_pool));
+}
+
+volatile uint8_t  g_uart_strategy_mode = UART_BUF_MODE_RING;
+volatile uint8_t  g_uart_strategy_req = UART_BUF_MODE_NONE;
+volatile uint8_t  g_uart_strategy_cmd = 0U;
+volatile uint8_t  g_uart_strategy_ack = 0U;
+volatile uint32_t g_uart_strategy_switch_count = 0U;
+volatile uint8_t  g_uart_strategy_last_result = 0U;
+
+UartBench_Snapshot_t g_uart_bench;
+
+/** @brief 清 RX 侧统计（TX 统计保留，避免热切换打断在途发送计数） */
+static void strategy_reset_rx_stats(void)
+{
+    hMyUart.Stats.rx_total       = 0U;
+    hMyUart.Stats.rx_dropped     = 0U;
+    hMyUart.Stats.rx_ore         = 0U;
+    hMyUart.Stats.rx_fe          = 0U;
+    hMyUart.Stats.rx_ne          = 0U;
+    hMyUart.Stats.rx_pe          = 0U;
+    hMyUart.Stats.rx_idle_events = 0U;
+    hMyUart.Stats.rx_dma_wrap    = 0U;
+
+--- USART1_IRQHandler -> MyUart dispatch
+/**
+  * @brief USART1 全局中断（TXE / IDLE / 错误标志）。
+  * @note  中断内只做硬件搬运与 TX 环续发，业务逻辑全部在主循环。
+  */
+void USART1_IRQHandler(void)
+{
+  MyUart_USART_IRQHandler();
+}
+
+/**
+  * @brief DMA1_Channel5 中断（USART1_RX 循环 DMA 的 HT / TC / TE）。
+  * @note  与 USART1 同为抢占优先级 3，不会互相打断共享的 RxDmaPos。
+  */
+void DMA1_Channel5_IRQHandler(void)
+{
+  MyUart_DMA_IRQHandler();
+}
+/* USER CODE END 1 */
+{
+    uint32_t primask;
+
+    if (out == NULL) {
+        return;
+    }
+    primask = __get_PRIMASK();
+    __disable_irq();
+    *out = hMyUart.Stats;
+    __set_PRIMASK(primask);
+}
+
+/* ================= 中断处理 ================= */
+
+void MyUart_USART_IRQHandler(void)
+{
+    USART_TypeDef *u = hMyUart.Usart;
+    uint32_t sr = u->SR;
+    uint8_t idle_event = 0U;
+    uint8_t rx_event = 0U;
+
+    /* 1. 错误标志：ORE/FE/NE/PE（清除动作会顺带清 IDLE/RXNE） */
+    if ((sr & UART_SR_ERROR_MASK) != 0U) {
+        (void)myuart_handle_errors(sr);
+        rx_event = 1U;
+        if ((sr & USART_SR_IDLE) != 0U) {
+            idle_event = 1U;
+        }
+    }
+
+    /* 2. TXE：继续发 TX 环里的数据 */
+    if (LL_USART_IsEnabledIT_TXE(u) && LL_USART_IsActiveFlag_TXE(u)) {
+        myuart_tx_isr();
+    }
+
+    /* 3. IDLE：一帧空闲，交给当前 RX 策略提交数据 */
+    if (idle_event == 0U && (sr & UART_SR_ERROR_MASK) == 0U &&
+        (sr & USART_SR_IDLE) != 0U) {
+        LL_USART_ClearFlag_IDLE(u);
+        idle_event = 1U;
+    }
+
+    if (idle_event != 0U) {
+        uart_strategy_on_uart_idle();
+    } else if (rx_event != 0U) {
+        uart_strategy_poll();   /* 纯错误事件：仍搬运一次 DMA 增量 */
+    }
+}
+
+void MyUart_DMA_IRQHandler(void)
+{
+    DMA_TypeDef *dma = hMyUart.Dma;
+
+    if (LL_DMA_IsActiveFlag_HT5(dma)) {
+        LL_DMA_ClearFlag_HT5(dma);
+        uart_strategy_on_dma_ht();
+    }
+    if (LL_DMA_IsActiveFlag_TC5(dma)) {
+        LL_DMA_ClearFlag_TC5(dma);
+        uart_strategy_on_dma_tc();
+    }
+    if (LL_DMA_IsActiveFlag_TE5(dma)) {
+        LL_DMA_ClearFlag_TE5(dma);
+        uart_strategy_on_dma_err();
+    }
+}
+
+--- My_Usart.c RX hardware control
+
+    LL_USART_DisableIT_IDLE(u);
+    LL_USART_DisableDMAReq_RX(u);
+    myuart_dma_program(buf, len, circular, enable_ht);
+
+    (void)u->SR;
+    (void)u->DR;
+    NVIC_ClearPendingIRQ(USART1_IRQn);
+    NVIC_ClearPendingIRQ(DMA1_Channel5_IRQn);
+
+    LL_USART_EnableDMAReq_RX(u);
+    LL_USART_EnableIT_IDLE(u);
+}
+
+/**
+ * @brief 仅重新武装 DMA（USART 的 DMA/IDLE 使能保持不动）
+ * @note  TC/IDLE 中断内直接调用：用于 Normal 模式切换缓冲区或重启循环 DMA。
+ */
+void MyUart_RxDmaRestart(uint8_t *buf, uint16_t len,
+                         uint8_t circular, uint8_t enable_ht)
+{
+    myuart_dma_program(buf, len, circular, enable_ht);
+}
+
+/* ================= 初始化 ================= */
+
+void MyUart_Init(void)
+{
+    /* 1. 绑定硬件实例 */
+    hMyUart.Usart      = MY_USART_INSTANCE;
+    hMyUart.Dma        = MY_DMA_INSTANCE;
+    hMyUart.DmaChannel = MY_DMA_CH_RX;
+
+    /* 2. 清零运行态（RX 缓冲与策略状态由共享 union 池在切换时重置） */
+    memset(&hMyUart.Stats, 0, sizeof(hMyUart.Stats));
+    hMyUart.RxDmaPos = 0U;
+
+    ring_buffer_init(&hMyUart.TxRing, hMyUart.TxRingStorage, UART_TX_RING_SIZE);
+
+    /* 3. 清掉上电/复位后残留的 USART 标志，避免一开中断就误触发 */
+    (void)MY_USART_INSTANCE->SR;
+    (void)MY_USART_INSTANCE->DR;
+
+    /* 4. 默认上电策略：Ring（保持 R1~R3 基线与 VOFA+ 兼容） */
+    LL_USART_DisableIT_TXE(hMyUart.Usart);
+    (void)uart_strategy_switch(UART_BUF_MODE_RING);
+}
+
+/* ================= RX 轮询/读取 ================= */
+
+void MyUart_Poll_Rx(void)
+{
+    uint32_t primask;
+
+    primask = __get_PRIMASK();
+    __disable_irq();
+    uart_strategy_poll();
+    __set_PRIMASK(primask);
+}
+
+uint16_t MyUart_Read(uint8_t *dst, uint16_t len)
+{
+    if (dst == NULL || len == 0U) {
+        return 0U;
+    }
+    return uart_strategy_read(dst, len);
+}
+
+uint8_t MyUart_Read_Byte(uint8_t *pByte)
+{
+    if (pByte == NULL) {
+        return 0U;
+    }
+    return (uart_strategy_read(pByte, 1U) == 1U) ? 1U : 0U;
+}
+
+
+--- Run Demo Test phase definitions
+/**
+ * @file app_menu_test.h
+ * @brief EC11 + OLED 菜单测试应用接口
+ * @details 基于 adam-menu V4 的菜单演示：主菜单 → 子菜单（开关/计数/选择/FPS/信息）。
+ * @author  西伯利亚小菜狗
+ * @version 1.0
+ */
+
+#ifndef __APP_MENU_TEST_H__
+#define __APP_MENU_TEST_H__
+
+#include "main.h"
+
+/** @brief Run Demo Test 状态（SWD 可读；result 取值见下） */
+#define APP_MENU_DEMO_RES_IDLE   0U
+#define APP_MENU_DEMO_RES_RUN    1U
+#define APP_MENU_DEMO_RES_PASS   2U
+#define APP_MENU_DEMO_RES_FAIL   3U
+#define APP_MENU_DEMO_RES_CANCEL 4U
+#define APP_MENU_DEMO_STAGES     3U
+
+typedef struct {
+    volatile uint8_t  active;      /* 1=演示进行中（含恢复阶段） */
+    volatile uint8_t  result;      /* APP_MENU_DEMO_RES_* */
+    volatile uint8_t  stage;       /* 当前阶段 1..3，0=未开始 */
+    volatile uint8_t  done_mask;   /* bit0 Ring / bit1 PingPong / bit2 SimDouble 自检通过 */
+    volatile uint8_t  fail_mask;   /* 对应位失败 */
+    volatile uint8_t  cancelled;   /* 1=用户中途取消 */
+    volatile uint8_t  saved_mode;  /* 进入前策略，测试结束恢复 */
+    volatile uint32_t runs;
+    volatile uint32_t passes;
+    volatile uint32_t fails;
+    volatile uint32_t cancels;
+} AppMenuDemo_Status_t;
+
+extern volatile AppMenuDemo_Status_t g_menu_demo;
+
+/**
+ * @brief 菜单应用初始化：OLED、按键、编码器、菜单
+ */
+void AppMenuTest_Init(void);
+
+/**
+ * @brief 菜单应用主任务（在 main 循环中调用）
+ * @note  非阻塞：处理按键/编码器事件、绘制菜单
+ */
+void AppMenuTest_Task(void);
+
+#endif /* __APP_MENU_TEST_H__ */
+48:#define MENU_DEMO_STAGE_MS    2400U   /* 每策略阶段保持时间，3 段约 7.2 s */
+49:#define MENU_DEMO_RESTORE_MS  150U    /* 恢复后等待一个可观测窗口 */
+50:#define MENU_DEMO_TIMEOUT_MS  800U    /* 异步切换超时保护 */
+54:    DEMO_PHASE_IDLE = 0,
+55:    DEMO_PHASE_WAIT,
+56:    DEMO_PHASE_HOLD,
+57:    DEMO_PHASE_RESTORE,
+60:static uint8_t  s_demo_phase = (uint8_t)DEMO_PHASE_IDLE;
+66:static const uint8_t k_demo_modes[APP_MENU_DEMO_STAGES] = {
+73:static const wave_preset_t k_demo_waves[APP_MENU_DEMO_STAGES] = {
+284:    const char *item[APP_MENU_DEMO_STAGES];
+285:    const uint8_t bit[APP_MENU_DEMO_STAGES] = { 0x01U, 0x02U, 0x04U };
+287:    for (uint8_t i = 0U; i < APP_MENU_DEMO_STAGES; i++)
+291:        else if ((g_menu_demo.done_mask & bit[i]) != 0U)
+309:    s_demo_phase = (uint8_t)DEMO_PHASE_RESTORE;
+317:    s_demo_target = k_demo_modes[idx];
+320:        uint32_t period = k_demo_waves[idx].period_ms;
+322:        (void)VofaPlot_SetWave(freq, k_demo_waves[idx].amp);
+324:    s_demo_phase = (uint8_t)DEMO_PHASE_WAIT;
+332:    g_menu_demo.done_mask = 0U;
+337:    g_menu_demo.result   = APP_MENU_DEMO_RES_RUN;
+353:            g_menu_demo.result = APP_MENU_DEMO_RES_CANCEL;
+366:    s_demo_phase = (uint8_t)DEMO_PHASE_IDLE;
+367:    if (result == APP_MENU_DEMO_RES_PASS)        g_menu_demo.passes++;
+368:    else if (result == APP_MENU_DEMO_RES_FAIL)   g_menu_demo.fails++;
+369:    else if (result == APP_MENU_DEMO_RES_CANCEL) g_menu_demo.cancels++;
+383:    case DEMO_PHASE_WAIT:
+393:            if (idx < APP_MENU_DEMO_STAGES)
+395:                if (ok != 0U) g_menu_demo.done_mask |= (uint8_t)(1U << idx);
+398:            s_demo_phase = (uint8_t)DEMO_PHASE_HOLD;
+402:        else if ((now - s_demo_t0) >= MENU_DEMO_TIMEOUT_MS)
+405:            if (idx < APP_MENU_DEMO_STAGES)
+407:            s_demo_phase = (uint8_t)DEMO_PHASE_HOLD;
+413:    case DEMO_PHASE_HOLD:
+414:        if ((now - s_demo_hold_t0) >= MENU_DEMO_STAGE_MS)
+416:            if (g_menu_demo.stage < APP_MENU_DEMO_STAGES)
+423:    case DEMO_PHASE_RESTORE:
+426:            (now - s_demo_restore_t0) >= MENU_DEMO_RESTORE_MS)
+431:                res = APP_MENU_DEMO_RES_FAIL;
+433:                res = APP_MENU_DEMO_RES_CANCEL;
+435:                     g_menu_demo.done_mask != 0x07U)
+436:                res = APP_MENU_DEMO_RES_FAIL;
+438:                res = APP_MENU_DEMO_RES_PASS;
+441:        else if ((now - s_demo_restore_t0) >= MENU_DEMO_TIMEOUT_MS)
+443:            demo_finish(APP_MENU_DEMO_RES_FAIL);
+656:    snap->demo_done      = g_menu_demo.done_mask;
+699:    g_menu_demo.result = APP_MENU_DEMO_RES_IDLE;
+700:    s_demo_phase = (uint8_t)DEMO_PHASE_IDLE;

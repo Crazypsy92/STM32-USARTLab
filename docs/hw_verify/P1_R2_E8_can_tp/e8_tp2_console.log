@@ -1,0 +1,6 @@
+INJECT {'n': 1, 't': 4.197, 'tx_ok_before': 250, 'rx_ok_before': 253, 'consumed_t': 4.205, 'tx_ok_after_consume': 255, 'rx_timeout_after': 1, 'tx_fail_after': 0}
+INJECT {'n': 2, 't': 5.233, 'tx_ok_before': 598, 'rx_ok_before': 602, 'consumed_t': 5.298, 'tx_ok_after_consume': 604, 'rx_timeout_after': 2, 'tx_fail_after': 1}
+INJECT {'n': 3, 't': 6.327, 'tx_ok_before': 967, 'rx_ok_before': 970, 'consumed_t': 6.334, 'tx_ok_after_consume': 972, 'rx_timeout_after': 3, 'tx_fail_after': 2}
+mode=tp2 samples=46 file=docs/hw_verify/e8_tp2_dropcf.csv
+A: {'test_mode': 4, 'tp_tx_ok': 1000, 'tp_tx_fail': 3, 'tp_crc_err_count': 0, 'tp_seq_err_count': 0, 'tp_timeout_count': 0, 'tp_tx_timeout_count': 3, 'tp_abort_count': 0, 'tp_drop_cf_count': 3, 'tp_corrupt_count': 0, 'tp_elapsed_ms': 2955, 'tp_run_done': 1, 'hb_timeout': 0, 'tec': 0, 'rec': 0, 'link_state': 0}
+B: {'test_mode': 4, 'tp_rx_ok': 1000, 'tp_tx_fail': 0, 'tp_crc_err_count': 0, 'tp_seq_err_count': 0, 'tp_timeout_count': 3, 'tp_tx_timeout_count': 0, 'tp_abort_count': 0, 'tp_drop_cf_count': 0, 'tp_corrupt_count': 0, 'tp_elapsed_ms': 0, 'tp_run_done': 0, 'hb_timeout': 0, 'tec': 0, 'rec': 0, 'link_state': 0}

@@ -1,0 +1,1307 @@
+{
+  "meta": {
+    "started_at": "2026-12-23T14:01:28.761634+00:00",
+    "port": "/dev/ttyUSB0",
+    "elf": "/home/mythepsy92/program/Cube_MX/Cmake/STM32F103C8T6/Agreement/Usart/Circular_Queue/build/Debug/Circular_Queue.elf",
+    "symbols": {
+      "g_uart_strategy_mode": "0x20001d40",
+      "g_uart_strategy_req": "0x200006d4",
+      "g_uart_strategy_cmd": "0x20001d41",
+      "g_uart_strategy_ack": "0x20001d42",
+      "g_uart_strategy_switch_count": "0x20001d44",
+      "g_uart_strategy_last_result": "0x20001d48",
+      "g_uart_bench": "0x20001d4c",
+      "g_usart_test": "0x20001e80",
+      "g_vofa_plot_enabled": "0x200006d5",
+      "g_sys_reset_cause": "0x20001f44",
+      "g_sys_clock_degraded": "0x20001f45",
+      "g_sys_reset_csr_raw": "0x20001f40"
+    },
+    "optional_symbols": {
+      "s_vofa_wave_period_ms": {
+        "addr": "0x200006d8",
+        "size": 4
+      },
+      "s_vofa_wave_amp": {
+        "addr": "0x200006dc",
+        "size": 2
+      },
+      "s_rx_pool": {
+        "addr": "0x20001530",
+        "size": 2064
+      },
+      "hMyUart": {
+        "addr": "0x200012d8",
+        "size": 596
+      },
+      "s_line": {
+        "addr": "0x20001da8",
+        "size": 65
+      },
+      "s_reply": {
+        "addr": "0x20001dec",
+        "size": 144
+      }
+    },
+    "baud_table_brr": {
+      "115200": "0x271",
+      "460800": "0x9c"
+    },
+    "modes": {
+      "0": "Ring",
+      "1": "PingPong",
+      "2": "SimDouble"
+    },
+    "test_baud": 460800,
+    "control_path": "serial '#' replies + SWD mailbox/bench verification",
+    "serial_probe": {
+      "reply": "#stat mode=Ring rx_total=6 rx_drop=0 tx_drop=0 rx_ne=0 rx_fe=0 rx_ore=0",
+      "pass": true
+    },
+    "finished_at": "2026-12-23T14:02:25.511340+00:00",
+    "run_log": "docs/hw_verify/R5_union_cmd/run.log"
+  },
+  "tests": {
+    "resources": {
+      "before_r4": {
+        "flash_bytes": 43760,
+        "ram_bytes": 11464,
+        "bin_bytes": 43760,
+        "bin_sha256": "1a659ff0d70fdda97ef5b13a31f1c0720bfcbafd5e43a52d47ba9dd2c4f3a762",
+        "elf_sha256": "82385a5f23b40f9b2a8481c50b3be60bb214216643c5fa27c1cd4f4d7a5eb874"
+      },
+      "after_r5": {
+        "text": 45020,
+        "data": 1760,
+        "bss": 7792,
+        "flash_bytes": 46780,
+        "ram_bytes": 9552,
+        "flash_pct": 71.38,
+        "ram_pct": 46.64,
+        "bin_bytes": 46780,
+        "bin_sha256": "23802667b0c17676152228aab48cc125b46c9b45751736d5c4759de45d56975a",
+        "elf_sha256": "ff42736a12005fabc7624979b59ab04047eb9ac0e457bf929dc70cbce766d986"
+      },
+      "ram_reclaimed_bytes": 1912,
+      "ram_target_max_bytes": 9600,
+      "flash_delta_bytes": 3020,
+      "pass": true,
+      "notes": [
+        "before values are the R4 clean-build baseline recorded in docs/hw_verify/R4_strategy_bench/result.md",
+        "after values parse arm-none-eabi-size on the freshly clean-built ELF; RAM includes .data + .bss + _user_heap_stack reservation"
+      ]
+    },
+    "hot_switch_pool": {
+      "baud": 460800,
+      "switch_events": 9,
+      "payload_bytes_each": 2048,
+      "reset_cause_before": 12,
+      "reset_cause_after": 12,
+      "clock_degraded_before": 0,
+      "clock_degraded_after": 0,
+      "rows": [
+        {
+          "event": 1,
+          "target_mode": "PingPong",
+          "active_mode": 1,
+          "switch_count_delta": 1,
+          "mode_cmd_reply": "#ok mode=pingpong",
+          "mode_cmd_ok": true,
+          "echo_on_cmd_ok": true,
+          "echo_on_state": true,
+          "vofa_off_after_echo_on": true,
+          "payload_bytes": 2048,
+          "sent_bytes": 2048,
+          "received_bytes": 2048,
+          "wrong_bytes_or_len_diff": 0,
+          "byte_exact": true,
+          "rx_total": 2048,
+          "rx_dropped": 0,
+          "tx_total": 2048,
+          "tx_dropped": 0,
+          "tx_sent": 2048,
+          "rx_available": 0,
+          "errors": {
+            "rx_ore": 0,
+            "rx_fe": 0,
+            "rx_ne": 0,
+            "rx_pe": 0,
+            "rx_dma_err": 0
+          },
+          "hw": {
+            "usart1_sr": 192,
+            "sr_error_bits": 0,
+            "usart1_cr1": 8220,
+            "usart1_cr3": 64,
+            "dmar": 1,
+            "idleie": 1,
+            "dma1_ccr5": 4271,
+            "dma_ch5_enabled": 1
+          },
+          "echo_off_cmd_ok": true,
+          "echo_off_state": true,
+          "pass": true
+        },
+        {
+          "event": 2,
+          "target_mode": "SimDouble",
+          "active_mode": 2,
+          "switch_count_delta": 1,
+          "mode_cmd_reply": "#ok mode=simdouble",
+          "mode_cmd_ok": true,
+          "echo_on_cmd_ok": true,
+          "echo_on_state": true,
+          "vofa_off_after_echo_on": true,
+          "payload_bytes": 2048,
+          "sent_bytes": 2048,
+          "received_bytes": 2048,
+          "wrong_bytes_or_len_diff": 0,
+          "byte_exact": true,
+          "rx_total": 2048,
+          "rx_dropped": 0,
+          "tx_total": 2048,
+          "tx_dropped": 0,
+          "tx_sent": 2048,
+          "rx_available": 0,
+          "errors": {
+            "rx_ore": 0,
+            "rx_fe": 0,
+            "rx_ne": 0,
+            "rx_pe": 0,
+            "rx_dma_err": 0
+          },
+          "hw": {
+            "usart1_sr": 192,
+            "sr_error_bits": 0,
+            "usart1_cr1": 8220,
+            "usart1_cr3": 64,
+            "dmar": 1,
+            "idleie": 1,
+            "dma1_ccr5": 4235,
+            "dma_ch5_enabled": 1
+          },
+          "echo_off_cmd_ok": true,
+          "echo_off_state": true,
+          "pass": true
+        },
+        {
+          "event": 3,
+          "target_mode": "Ring",
+          "active_mode": 0,
+          "switch_count_delta": 1,
+          "mode_cmd_reply": "#ok mode=ring",
+          "mode_cmd_ok": true,
+          "echo_on_cmd_ok": true,
+          "echo_on_state": true,
+          "vofa_off_after_echo_on": true,
+          "payload_bytes": 2048,
+          "sent_bytes": 2048,
+          "received_bytes": 2048,
+          "wrong_bytes_or_len_diff": 0,
+          "byte_exact": true,
+          "rx_total": 2048,
+          "rx_dropped": 0,
+          "tx_total": 2048,
+          "tx_dropped": 0,
+          "tx_sent": 2048,
+          "rx_available": 0,
+          "errors": {
+            "rx_ore": 0,
+            "rx_fe": 0,
+            "rx_ne": 0,
+            "rx_pe": 0,
+            "rx_dma_err": 0
+          },
+          "hw": {
+            "usart1_sr": 192,
+            "sr_error_bits": 0,
+            "usart1_cr1": 8220,
+            "usart1_cr3": 64,
+            "dmar": 1,
+            "idleie": 1,
+            "dma1_ccr5": 4271,
+            "dma_ch5_enabled": 1
+          },
+          "echo_off_cmd_ok": true,
+          "echo_off_state": true,
+          "pass": true
+        },
+        {
+          "event": 4,
+          "target_mode": "PingPong",
+          "active_mode": 1,
+          "switch_count_delta": 1,
+          "mode_cmd_reply": "#ok mode=pingpong",
+          "mode_cmd_ok": true,
+          "echo_on_cmd_ok": true,
+          "echo_on_state": true,
+          "vofa_off_after_echo_on": true,
+          "payload_bytes": 2048,
+          "sent_bytes": 2048,
+          "received_bytes": 2048,
+          "wrong_bytes_or_len_diff": 0,
+          "byte_exact": true,
+          "rx_total": 2048,
+          "rx_dropped": 0,
+          "tx_total": 2048,
+          "tx_dropped": 0,
+          "tx_sent": 2048,
+          "rx_available": 0,
+          "errors": {
+            "rx_ore": 0,
+            "rx_fe": 0,
+            "rx_ne": 0,
+            "rx_pe": 0,
+            "rx_dma_err": 0
+          },
+          "hw": {
+            "usart1_sr": 192,
+            "sr_error_bits": 0,
+            "usart1_cr1": 8220,
+            "usart1_cr3": 64,
+            "dmar": 1,
+            "idleie": 1,
+            "dma1_ccr5": 4271,
+            "dma_ch5_enabled": 1
+          },
+          "echo_off_cmd_ok": true,
+          "echo_off_state": true,
+          "pass": true
+        },
+        {
+          "event": 5,
+          "target_mode": "SimDouble",
+          "active_mode": 2,
+          "switch_count_delta": 1,
+          "mode_cmd_reply": "#ok mode=simdouble",
+          "mode_cmd_ok": true,
+          "echo_on_cmd_ok": true,
+          "echo_on_state": true,
+          "vofa_off_after_echo_on": true,
+          "payload_bytes": 2048,
+          "sent_bytes": 2048,
+          "received_bytes": 2048,
+          "wrong_bytes_or_len_diff": 0,
+          "byte_exact": true,
+          "rx_total": 2048,
+          "rx_dropped": 0,
+          "tx_total": 2048,
+          "tx_dropped": 0,
+          "tx_sent": 2048,
+          "rx_available": 0,
+          "errors": {
+            "rx_ore": 0,
+            "rx_fe": 0,
+            "rx_ne": 128,
+            "rx_pe": 0,
+            "rx_dma_err": 0
+          },
+          "hw": {
+            "usart1_sr": 192,
+            "sr_error_bits": 0,
+            "usart1_cr1": 8220,
+            "usart1_cr3": 64,
+            "dmar": 1,
+            "idleie": 1,
+            "dma1_ccr5": 4235,
+            "dma_ch5_enabled": 1
+          },
+          "echo_off_cmd_ok": true,
+          "echo_off_state": true,
+          "pass": true
+        },
+        {
+          "event": 6,
+          "target_mode": "Ring",
+          "active_mode": 0,
+          "switch_count_delta": 1,
+          "mode_cmd_reply": "#ok mode=ring",
+          "mode_cmd_ok": true,
+          "echo_on_cmd_ok": true,
+          "echo_on_state": true,
+          "vofa_off_after_echo_on": true,
+          "payload_bytes": 2048,
+          "sent_bytes": 2048,
+          "received_bytes": 2048,
+          "wrong_bytes_or_len_diff": 0,
+          "byte_exact": true,
+          "rx_total": 2048,
+          "rx_dropped": 0,
+          "tx_total": 2048,
+          "tx_dropped": 0,
+          "tx_sent": 2048,
+          "rx_available": 0,
+          "errors": {
+            "rx_ore": 0,
+            "rx_fe": 0,
+            "rx_ne": 0,
+            "rx_pe": 0,
+            "rx_dma_err": 0
+          },
+          "hw": {
+            "usart1_sr": 192,
+            "sr_error_bits": 0,
+            "usart1_cr1": 8220,
+            "usart1_cr3": 64,
+            "dmar": 1,
+            "idleie": 1,
+            "dma1_ccr5": 4271,
+            "dma_ch5_enabled": 1
+          },
+          "echo_off_cmd_ok": true,
+          "echo_off_state": true,
+          "pass": true
+        },
+        {
+          "event": 7,
+          "target_mode": "PingPong",
+          "active_mode": 1,
+          "switch_count_delta": 1,
+          "mode_cmd_reply": "#ok mode=pingpong",
+          "mode_cmd_ok": true,
+          "echo_on_cmd_ok": true,
+          "echo_on_state": true,
+          "vofa_off_after_echo_on": true,
+          "payload_bytes": 2048,
+          "sent_bytes": 2048,
+          "received_bytes": 2048,
+          "wrong_bytes_or_len_diff": 0,
+          "byte_exact": true,
+          "rx_total": 2048,
+          "rx_dropped": 0,
+          "tx_total": 2048,
+          "tx_dropped": 0,
+          "tx_sent": 2048,
+          "rx_available": 0,
+          "errors": {
+            "rx_ore": 0,
+            "rx_fe": 0,
+            "rx_ne": 0,
+            "rx_pe": 0,
+            "rx_dma_err": 0
+          },
+          "hw": {
+            "usart1_sr": 192,
+            "sr_error_bits": 0,
+            "usart1_cr1": 8220,
+            "usart1_cr3": 64,
+            "dmar": 1,
+            "idleie": 1,
+            "dma1_ccr5": 4271,
+            "dma_ch5_enabled": 1
+          },
+          "echo_off_cmd_ok": true,
+          "echo_off_state": true,
+          "pass": true
+        },
+        {
+          "event": 8,
+          "target_mode": "SimDouble",
+          "active_mode": 2,
+          "switch_count_delta": 1,
+          "mode_cmd_reply": "#ok mode=simdouble",
+          "mode_cmd_ok": true,
+          "echo_on_cmd_ok": true,
+          "echo_on_state": true,
+          "vofa_off_after_echo_on": true,
+          "payload_bytes": 2048,
+          "sent_bytes": 2048,
+          "received_bytes": 2048,
+          "wrong_bytes_or_len_diff": 0,
+          "byte_exact": true,
+          "rx_total": 2048,
+          "rx_dropped": 0,
+          "tx_total": 2048,
+          "tx_dropped": 0,
+          "tx_sent": 2048,
+          "rx_available": 0,
+          "errors": {
+            "rx_ore": 0,
+            "rx_fe": 0,
+            "rx_ne": 82,
+            "rx_pe": 0,
+            "rx_dma_err": 0
+          },
+          "hw": {
+            "usart1_sr": 192,
+            "sr_error_bits": 0,
+            "usart1_cr1": 8220,
+            "usart1_cr3": 64,
+            "dmar": 1,
+            "idleie": 1,
+            "dma1_ccr5": 4235,
+            "dma_ch5_enabled": 1
+          },
+          "echo_off_cmd_ok": true,
+          "echo_off_state": true,
+          "pass": true
+        },
+        {
+          "event": 9,
+          "target_mode": "Ring",
+          "active_mode": 0,
+          "switch_count_delta": 1,
+          "mode_cmd_reply": "#ok mode=ring",
+          "mode_cmd_ok": true,
+          "echo_on_cmd_ok": true,
+          "echo_on_state": true,
+          "vofa_off_after_echo_on": true,
+          "payload_bytes": 2048,
+          "sent_bytes": 2048,
+          "received_bytes": 2048,
+          "wrong_bytes_or_len_diff": 0,
+          "byte_exact": true,
+          "rx_total": 2048,
+          "rx_dropped": 0,
+          "tx_total": 2048,
+          "tx_dropped": 0,
+          "tx_sent": 2048,
+          "rx_available": 0,
+          "errors": {
+            "rx_ore": 0,
+            "rx_fe": 0,
+            "rx_ne": 0,
+            "rx_pe": 0,
+            "rx_dma_err": 0
+          },
+          "hw": {
+            "usart1_sr": 192,
+            "sr_error_bits": 0,
+            "usart1_cr1": 8220,
+            "usart1_cr3": 64,
+            "dmar": 1,
+            "idleie": 1,
+            "dma1_ccr5": 4271,
+            "dma_ch5_enabled": 1
+          },
+          "echo_off_cmd_ok": true,
+          "echo_off_state": true,
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    "cmd_parser": {
+      "baud": 460800,
+      "reset_cause_before": 12,
+      "reset_cause_after": 12,
+      "clock_degraded_before": 0,
+      "clock_degraded_after": 0,
+      "rows": [
+        {
+          "mode": "PingPong",
+          "mode_cmd": {
+            "reply": "#ok mode=pingpong",
+            "ok": true,
+            "active_mode": 1,
+            "switch_count_delta": 1
+          },
+          "stat": {
+            "reply": "#stat mode=PingPong rx_total=6 rx_drop=0 tx_drop=0 rx_ne=0 rx_fe=0 rx_ore=0",
+            "parsed": {
+              "mode": "PingPong",
+              "rx_total": 6,
+              "rx_drop": 0,
+              "tx_drop": 0,
+              "rx_ne": 0,
+              "rx_fe": 0,
+              "rx_ore": 0
+            },
+            "expected_from_swd": {
+              "mode": "PingPong",
+              "rx_total": 6,
+              "rx_drop": 0,
+              "tx_drop": 0,
+              "rx_ne": 0,
+              "rx_fe": 0,
+              "rx_ore": 0
+            },
+            "ok": true
+          },
+          "flush": {
+            "reply": "#ok flush",
+            "ok": true
+          },
+          "mutex": {
+            "plot1_reply": "#ok plot=1",
+            "plot1_state": {
+              "vofa": 1,
+              "echo": 0
+            },
+            "echo1_reply": "#ok echo=1",
+            "echo1_state": {
+              "vofa": 0,
+              "echo": 1
+            },
+            "echo_payload_exact": true,
+            "echo0_reply": "#ok echo=0",
+            "echo0_state": {
+              "vofa": 0,
+              "echo": 0
+            },
+            "plot_on_reply": "#ok plot=1",
+            "plot_on_state": {
+              "vofa": 1,
+              "echo": 0
+            },
+            "ok": true
+          },
+          "wave": {
+            "default_capture": {
+              "frames": 43,
+              "avg_frame_interval_s": 0.0999,
+              "wave_max": 1016,
+              "wave_min": 7,
+              "wave_values_sample": [
+                709,
+                760,
+                812,
+                863,
+                914,
+                965,
+                1016,
+                979,
+                928,
+                877,
+                826,
+                775
+              ],
+              "rx_used_max": 0,
+              "rx_drop_max": 0,
+              "tx_drop_max": 0,
+              "period_lag_frames": 2,
+              "estimated_period_s": 0.2,
+              "autocorr_top": [
+                [
+                  2,
+                  0.9435
+                ],
+                [
+                  3,
+                  0.8788
+                ],
+                [
+                  4,
+                  0.7949
+                ],
+                [
+                  5,
+                  0.6952
+                ],
+                [
+                  6,
+                  0.5826
+                ],
+                [
+                  7,
+                  0.4588
+                ],
+                [
+                  8,
+                  0.3226
+                ],
+                [
+                  9,
+                  0.1772
+                ]
+              ]
+            },
+            "wave_reply": "#ok wave=2,500",
+            "wave_cfg_after": {
+              "period_ms": 500,
+              "amp": 500
+            },
+            "new_capture": {
+              "frames": 27,
+              "avg_frame_interval_s": 0.0999,
+              "wave_max": 428,
+              "wave_min": 28,
+              "wave_values_sample": [
+                28,
+                172,
+                372,
+                428,
+                228,
+                28,
+                172,
+                372,
+                428,
+                228,
+                28,
+                172
+              ],
+              "rx_used_max": 0,
+              "rx_drop_max": 0,
+              "tx_drop_max": 0,
+              "period_lag_frames": 5,
+              "estimated_period_s": 0.499,
+              "autocorr_top": [
+                [
+                  2,
+                  -0.7868
+                ],
+                [
+                  3,
+                  -0.7998
+                ],
+                [
+                  4,
+                  0.2772
+                ],
+                [
+                  5,
+                  1.0
+                ],
+                [
+                  6,
+                  0.315
+                ],
+                [
+                  7,
+                  -0.7868
+                ],
+                [
+                  8,
+                  -0.8032
+                ],
+                [
+                  9,
+                  0.2706
+                ]
+              ]
+            },
+            "ok": true
+          },
+          "wave_restore": {
+            "reply": "#ok wave=0,1024",
+            "cfg": {
+              "period_ms": 4000,
+              "amp": 1024
+            },
+            "ok": true
+          },
+          "split": {
+            "command": "stat?",
+            "byte_gap_ms": 15,
+            "replies": [
+              "#stat mode=PingPong rx_total=86 rx_drop=0 tx_drop=0 rx_ne=0 rx_fe=0 rx_ore=0"
+            ],
+            "ok": true
+          },
+          "coalesced": {
+            "command": "echo=0\\nstat?\\nstat?\\n",
+            "replies": [
+              "#ok echo=0",
+              "#stat mode=PingPong rx_total=100 rx_drop=0 tx_drop=0 rx_ne=0 rx_fe=0 rx_ore=0",
+              "#stat mode=PingPong rx_total=105 rx_drop=0 tx_drop=0 rx_ne=0 rx_fe=0 rx_ore=0"
+            ],
+            "ok": true
+          },
+          "overlong": {
+            "garbage_bytes": 200,
+            "sent_bytes": 207,
+            "replies": [
+              "#stat mode=PingPong rx_total=312 rx_drop=0 tx_drop=0 rx_ne=0 rx_fe=0 rx_ore=0"
+            ],
+            "active_mode": 1,
+            "ok": true
+          },
+          "invalid": {
+            "mode_bad_reply": "#err mode",
+            "wave_bad_reply": "#err wave",
+            "recover_reply": "#stat mode=PingPong rx_total=340 rx_drop=0 tx_drop=0 rx_ne=0 rx_fe=0 rx_ore=0",
+            "ok": true
+          },
+          "plot_off": {
+            "reply": "#ok plot=0",
+            "vofa": 0,
+            "ok": true
+          },
+          "pass": true
+        },
+        {
+          "mode": "SimDouble",
+          "mode_cmd": {
+            "reply": "#ok mode=simdouble",
+            "ok": true,
+            "active_mode": 2,
+            "switch_count_delta": 1
+          },
+          "stat": {
+            "reply": "#stat mode=SimDouble rx_total=6 rx_drop=0 tx_drop=0 rx_ne=0 rx_fe=0 rx_ore=0",
+            "parsed": {
+              "mode": "SimDouble",
+              "rx_total": 6,
+              "rx_drop": 0,
+              "tx_drop": 0,
+              "rx_ne": 0,
+              "rx_fe": 0,
+              "rx_ore": 0
+            },
+            "expected_from_swd": {
+              "mode": "SimDouble",
+              "rx_total": 6,
+              "rx_drop": 0,
+              "tx_drop": 0,
+              "rx_ne": 0,
+              "rx_fe": 0,
+              "rx_ore": 0
+            },
+            "ok": true
+          },
+          "flush": {
+            "reply": "#ok flush",
+            "ok": true
+          },
+          "mutex": {
+            "plot1_reply": "#ok plot=1",
+            "plot1_state": {
+              "vofa": 1,
+              "echo": 0
+            },
+            "echo1_reply": "#ok echo=1",
+            "echo1_state": {
+              "vofa": 0,
+              "echo": 1
+            },
+            "echo_payload_exact": true,
+            "echo0_reply": "#ok echo=0",
+            "echo0_state": {
+              "vofa": 0,
+              "echo": 0
+            },
+            "plot_on_reply": "#ok plot=1",
+            "plot_on_state": {
+              "vofa": 1,
+              "echo": 0
+            },
+            "ok": true
+          },
+          "wave": {
+            "default_capture": {
+              "frames": 43,
+              "avg_frame_interval_s": 0.0999,
+              "wave_max": 1004,
+              "wave_min": 19,
+              "wave_values_sample": [
+                338,
+                287,
+                236,
+                185,
+                134,
+                82,
+                31,
+                19,
+                70,
+                121,
+                173,
+                224
+              ],
+              "rx_used_max": 0,
+              "rx_drop_max": 0,
+              "tx_drop_max": 0,
+              "period_lag_frames": 2,
+              "estimated_period_s": 0.2,
+              "autocorr_top": [
+                [
+                  2,
+                  0.9437
+                ],
+                [
+                  3,
+                  0.8792
+                ],
+                [
+                  4,
+                  0.7958
+                ],
+                [
+                  5,
+                  0.6973
+                ],
+                [
+                  6,
+                  0.5866
+                ],
+                [
+                  7,
+                  0.4655
+                ],
+                [
+                  8,
+                  0.3336
+                ],
+                [
+                  9,
+                  0.1918
+                ]
+              ]
+            },
+            "wave_reply": "#ok wave=2,500",
+            "wave_cfg_after": {
+              "period_ms": 500,
+              "amp": 500
+            },
+            "new_capture": {
+              "frames": 27,
+              "avg_frame_interval_s": 0.0999,
+              "wave_max": 476,
+              "wave_min": 76,
+              "wave_values_sample": [
+                124,
+                76,
+                276,
+                476,
+                324,
+                124,
+                76,
+                276,
+                476,
+                324,
+                124,
+                76
+              ],
+              "rx_used_max": 0,
+              "rx_drop_max": 0,
+              "tx_drop_max": 0,
+              "period_lag_frames": 5,
+              "estimated_period_s": 0.499,
+              "autocorr_top": [
+                [
+                  2,
+                  -0.7844
+                ],
+                [
+                  3,
+                  -0.7951
+                ],
+                [
+                  4,
+                  0.2812
+                ],
+                [
+                  5,
+                  1.0
+                ],
+                [
+                  6,
+                  0.3317
+                ],
+                [
+                  7,
+                  -0.7844
+                ],
+                [
+                  8,
+                  -0.7978
+                ],
+                [
+                  9,
+                  0.2756
+                ]
+              ]
+            },
+            "ok": true
+          },
+          "wave_restore": {
+            "reply": "#ok wave=0,1024",
+            "cfg": {
+              "period_ms": 4000,
+              "amp": 1024
+            },
+            "ok": true
+          },
+          "split": {
+            "command": "stat?",
+            "byte_gap_ms": 15,
+            "replies": [
+              "#stat mode=SimDouble rx_total=86 rx_drop=0 tx_drop=0 rx_ne=0 rx_fe=0 rx_ore=0"
+            ],
+            "ok": true
+          },
+          "coalesced": {
+            "command": "echo=0\\nstat?\\nstat?\\n",
+            "replies": [
+              "#ok echo=0",
+              "#stat mode=SimDouble rx_total=105 rx_drop=0 tx_drop=0 rx_ne=0 rx_fe=0 rx_ore=0",
+              "#stat mode=SimDouble rx_total=105 rx_drop=0 tx_drop=0 rx_ne=0 rx_fe=0 rx_ore=0"
+            ],
+            "ok": true
+          },
+          "overlong": {
+            "garbage_bytes": 200,
+            "sent_bytes": 207,
+            "replies": [
+              "#stat mode=SimDouble rx_total=312 rx_drop=0 tx_drop=0 rx_ne=0 rx_fe=0 rx_ore=0"
+            ],
+            "active_mode": 2,
+            "ok": true
+          },
+          "invalid": {
+            "mode_bad_reply": "#err mode",
+            "wave_bad_reply": "#err wave",
+            "recover_reply": "#stat mode=SimDouble rx_total=340 rx_drop=0 tx_drop=0 rx_ne=0 rx_fe=0 rx_ore=0",
+            "ok": true
+          },
+          "plot_off": {
+            "reply": "#ok plot=0",
+            "vofa": 0,
+            "ok": true
+          },
+          "pass": true
+        },
+        {
+          "mode": "Ring",
+          "mode_cmd": {
+            "reply": "#ok mode=ring",
+            "ok": true,
+            "active_mode": 0,
+            "switch_count_delta": 1
+          },
+          "stat": {
+            "reply": "#stat mode=Ring rx_total=6 rx_drop=0 tx_drop=0 rx_ne=0 rx_fe=0 rx_ore=0",
+            "parsed": {
+              "mode": "Ring",
+              "rx_total": 6,
+              "rx_drop": 0,
+              "tx_drop": 0,
+              "rx_ne": 0,
+              "rx_fe": 0,
+              "rx_ore": 0
+            },
+            "expected_from_swd": {
+              "mode": "Ring",
+              "rx_total": 6,
+              "rx_drop": 0,
+              "tx_drop": 0,
+              "rx_ne": 0,
+              "rx_fe": 0,
+              "rx_ore": 0
+            },
+            "ok": true
+          },
+          "flush": {
+            "reply": "#ok flush",
+            "ok": true
+          },
+          "mutex": {
+            "plot1_reply": "#ok plot=1",
+            "plot1_state": {
+              "vofa": 1,
+              "echo": 0
+            },
+            "echo1_reply": "#ok echo=1",
+            "echo1_state": {
+              "vofa": 0,
+              "echo": 1
+            },
+            "echo_payload_exact": true,
+            "echo0_reply": "#ok echo=0",
+            "echo0_state": {
+              "vofa": 0,
+              "echo": 0
+            },
+            "plot_on_reply": "#ok plot=1",
+            "plot_on_state": {
+              "vofa": 1,
+              "echo": 0
+            },
+            "ok": true
+          },
+          "wave": {
+            "default_capture": {
+              "frames": 43,
+              "avg_frame_interval_s": 0.1,
+              "wave_max": 1017,
+              "wave_min": 6,
+              "wave_values_sample": [
+                672,
+                723,
+                774,
+                825,
+                877,
+                928,
+                979,
+                1017,
+                966,
+                914,
+                863,
+                812
+              ],
+              "rx_used_max": 0,
+              "rx_drop_max": 0,
+              "tx_drop_max": 0,
+              "period_lag_frames": 2,
+              "estimated_period_s": 0.2,
+              "autocorr_top": [
+                [
+                  2,
+                  0.9431
+                ],
+                [
+                  3,
+                  0.8785
+                ],
+                [
+                  4,
+                  0.7953
+                ],
+                [
+                  5,
+                  0.6973
+                ],
+                [
+                  6,
+                  0.5874
+                ],
+                [
+                  7,
+                  0.4676
+                ],
+                [
+                  8,
+                  0.3383
+                ],
+                [
+                  9,
+                  0.1986
+                ]
+              ]
+            },
+            "wave_reply": "#ok wave=2,500",
+            "wave_cfg_after": {
+              "period_ms": 500,
+              "amp": 500
+            },
+            "new_capture": {
+              "frames": 27,
+              "avg_frame_interval_s": 0.1003,
+              "wave_max": 426,
+              "wave_min": 26,
+              "wave_values_sample": [
+                174,
+                26,
+                226,
+                426,
+                374,
+                174,
+                26,
+                226,
+                426,
+                374,
+                174,
+                26
+              ],
+              "rx_used_max": 0,
+              "rx_drop_max": 0,
+              "tx_drop_max": 0,
+              "period_lag_frames": 5,
+              "estimated_period_s": 0.501,
+              "autocorr_top": [
+                [
+                  2,
+                  -0.7864
+                ],
+                [
+                  3,
+                  -0.7993
+                ],
+                [
+                  4,
+                  0.2767
+                ],
+                [
+                  5,
+                  1.0
+                ],
+                [
+                  6,
+                  0.3133
+                ],
+                [
+                  7,
+                  -0.7864
+                ],
+                [
+                  8,
+                  -0.8027
+                ],
+                [
+                  9,
+                  0.27
+                ]
+              ]
+            },
+            "ok": true
+          },
+          "wave_restore": {
+            "reply": "#ok wave=0,1024",
+            "cfg": {
+              "period_ms": 4000,
+              "amp": 1024
+            },
+            "ok": true
+          },
+          "split": {
+            "command": "stat?",
+            "byte_gap_ms": 15,
+            "replies": [
+              "#stat mode=Ring rx_total=86 rx_drop=0 tx_drop=0 rx_ne=0 rx_fe=0 rx_ore=0"
+            ],
+            "ok": true
+          },
+          "coalesced": {
+            "command": "echo=0\\nstat?\\nstat?\\n",
+            "replies": [
+              "#ok echo=0",
+              "#stat mode=Ring rx_total=99 rx_drop=0 tx_drop=0 rx_ne=0 rx_fe=0 rx_ore=0",
+              "#stat mode=Ring rx_total=105 rx_drop=0 tx_drop=0 rx_ne=0 rx_fe=0 rx_ore=0"
+            ],
+            "ok": true
+          },
+          "overlong": {
+            "garbage_bytes": 200,
+            "sent_bytes": 207,
+            "replies": [
+              "#stat mode=Ring rx_total=312 rx_drop=0 tx_drop=0 rx_ne=0 rx_fe=0 rx_ore=0"
+            ],
+            "active_mode": 0,
+            "ok": true
+          },
+          "invalid": {
+            "mode_bad_reply": "#err mode",
+            "wave_bad_reply": "#err wave",
+            "recover_reply": "#stat mode=Ring rx_total=340 rx_drop=0 tx_drop=0 rx_ne=0 rx_fe=0 rx_ore=0",
+            "ok": true
+          },
+          "plot_off": {
+            "reply": "#ok plot=0",
+            "vofa": 0,
+            "ok": true
+          },
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    "baseline_restored": {
+      "mode": "Ring",
+      "active_mode": 0,
+      "req_mode": 255,
+      "brr": 625,
+      "echo_enabled": 0,
+      "vofa_enabled": 1,
+      "wave_cfg": {
+        "period_ms": 4000,
+        "amp": 1024
+      },
+      "vofa_lines_in_1_25s": 12,
+      "vofa_first_lines": [
+        "302,0,0,0",
+        "353,0,0,0",
+        "404,0,0,0",
+        "455,0,0,0",
+        "506,0,0,0"
+      ],
+      "sr_error_bits": 0,
+      "dma_ch5_enabled": 1,
+      "dmar": 1,
+      "idleie": 1,
+      "reset_cause": 12,
+      "clock_degraded": 0,
+      "bench": {
+        "rx_total": 347,
+        "rx_dropped": 0,
+        "tx_total": 4700,
+        "tx_dropped": 0,
+        "tx_sent": 4700,
+        "rx_ore": 0,
+        "rx_fe": 0,
+        "rx_ne": 0,
+        "rx_pe": 0,
+        "rx_idle_events": 21,
+        "rx_dma_wrap": 5,
+        "rx_dma_err": 0,
+        "switch_count": 13,
+        "switch_last_result": 1,
+        "rx_available": 0,
+        "rx_capacity": 1024,
+        "rx_peak": 6,
+        "tx_peak": 145,
+        "last_rx_byte": 10,
+        "active_mode": 0,
+        "req_mode": 255,
+        "cmd_ack": 16,
+        "reserved": 0
+      },
+      "hw": {
+        "usart1_sr": 192,
+        "sr_error_bits": 0,
+        "usart1_cr1": 8220,
+        "usart1_cr3": 64,
+        "dmar": 1,
+        "idleie": 1,
+        "dma1_ccr5": 4271,
+        "dma_ch5_enabled": 1
+      },
+      "pass": true,
+      "stat_reply_after_restore": "#stat mode=Ring rx_total=353 rx_drop=0 tx_drop=0 rx_ne=0 rx_fe=0 rx_ore=0",
+      "parser_ok_after_restore": true
+    }
+  },
+  "final_state": {
+    "active_mode": 0,
+    "req_mode": 255,
+    "bench": {
+      "rx_total": 353,
+      "rx_dropped": 0,
+      "tx_total": 4905,
+      "tx_dropped": 0,
+      "tx_sent": 4905,
+      "rx_ore": 0,
+      "rx_fe": 0,
+      "rx_ne": 0,
+      "rx_pe": 0,
+      "rx_idle_events": 22,
+      "rx_dma_wrap": 5,
+      "rx_dma_err": 0,
+      "switch_count": 13,
+      "switch_last_result": 1,
+      "rx_available": 0,
+      "rx_capacity": 1024,
+      "rx_peak": 6,
+      "tx_peak": 145,
+      "last_rx_byte": 10,
+      "active_mode": 0,
+      "req_mode": 255,
+      "cmd_ack": 16,
+      "reserved": 0
+    },
+    "hw": {
+      "usart1_sr": 192,
+      "sr_error_bits": 0,
+      "usart1_cr1": 8220,
+      "usart1_cr3": 64,
+      "dmar": 1,
+      "idleie": 1,
+      "dma1_ccr5": 4271,
+      "dma_ch5_enabled": 1
+    },
+    "brr": 625,
+    "echo_enabled": 0,
+    "vofa_enabled": 1,
+    "wave_cfg": {
+      "period_ms": 4000,
+      "amp": 1024
+    },
+    "reset_cause": 12,
+    "clock_degraded": 0,
+    "openocd_online": true
+  },
+  "summary": {
+    "resources": true,
+    "hot_switch_pool": true,
+    "cmd_parser": true,
+    "baseline_restored": true
+  }
+}

@@ -1,0 +1,14 @@
+uart_strategy_task () at /home/mythepsy92/program/Cube_MX/Cmake/STM32F103C8T6/Agreement/Usart/Circular_Queue/BSP/Src/uart_strategy.c:181
+181	        uart_strategy_stats_t ss = {0};
+[stm32f1x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x08002c3c msp: 0x20005000
+Loading section .isr_vector, size 0x10c lma 0x8000000
+Loading section .text, size 0xa154 lma 0x800010c
+Loading section .rodata, size 0xd6c lma 0x800a260
+Loading section .ARM, size 0x8 lma 0x800afcc
+Loading section .init_array, size 0x4 lma 0x800afd4
+Loading section .fini_array, size 0x4 lma 0x800afd8
+Loading section .data, size 0x6e0 lma 0x800afdc
+Start address 0x08002c3c, load size 46780
+Transfer rate: 17 KB/sec, 5197 bytes/write.
+[Inferior 1 (Remote target) detached]

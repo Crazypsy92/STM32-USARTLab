@@ -1,0 +1,295 @@
+Open On-Chip Debugger 0.12.0
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+adapter speed: 1000 kHz
+
+Info : auto-selecting first available session transport "hla_swd". To override use 'transport select <transport>'.
+Info : The selected transport took over low-level target control. The results might differ compared to plain JTAG/SWD
+Info : Listening on port 6666 for tcl connections
+Info : Listening on port 4444 for telnet connections
+Info : clock speed 1000 kHz
+Info : STLINK V2J24S4 (API v2) VID:PID 0483:3748
+Info : Target voltage: 3.158220
+Info : [stm32f1x.cpu] Cortex-M3 r1p1 processor detected
+Info : [stm32f1x.cpu] target has 6 breakpoints, 4 watchpoints
+Info : starting gdb server for stm32f1x.cpu on 3333
+Info : Listening on port 3333 for gdb connections
+Info : accepting 'telnet' connection on tcp/4444
+Error: error during read: Connection reset by peer
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+[stm32f1x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x08002c3c msp: 0x20005000
+[stm32f1x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x21000000 pc: 0x08008866 msp: 0x20004fa0
+Info : dropped 'telnet' connection
+Info : accepting 'gdb' connection on tcp/3333
+[stm32f1x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x08006d8a msp: 0x20004f08
+Info : device id = 0x00006410
+Info : flash size = 128 KiB
+Info : dropped 'gdb' connection
+Info : accepting 'telnet' connection on tcp/4444
+[stm32f1x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x08006d8c msp: 0x20004f90
+Info : dropped 'telnet' connection
+Info : accepting 'gdb' connection on tcp/3333
+Info : dropped 'gdb' connection
+Info : accepting 'gdb' connection on tcp/3333
+[stm32f1x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x080088aa msp: 0x20004f18
+[stm32f1x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x08002c3c msp: 0x20005000
+Info : dropped 'gdb' connection
+Info : accepting 'telnet' connection on tcp/4444
+[stm32f1x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x08003b56 msp: 0x20004f38
+wait_halt [milliseconds]
+      wait up to the specified number of milliseconds (default 5000) for a
+      previously requested halt
+[stm32f1x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x08002c3c msp: 0x20005000
+[stm32f1x.cpu] halted due to breakpoint, current mode: Thread 
+xPSR: 0x61000000 pc: 0x08009e5c msp: 0x20004ff8
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+[stm32f1x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x41000000 pc: 0x08000766 msp: 0x20004f30
+[stm32f1x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x08002c3c msp: 0x20005000
+[stm32f1x.cpu] halted due to breakpoint, current mode: Thread 
+xPSR: 0x61000000 pc: 0x08009d04 msp: 0x20004ff0
+invalid command name "x/4wx"
+[stm32f1x.cpu] halted due to breakpoint, current mode: Thread 
+xPSR: 0x01000000 pc: 0x08009d08 msp: 0x20004ff0
+invalid command name "x/8wx"
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+[stm32f1x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x61000000 pc: 0x08004684 msp: 0x20004f68
+Error: can't add write watchpoint at 0x20001e80, resource not available
+Error: Failure setting watchpoints
+
+[stm32f1x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x08004648 msp: 0x20004f58
+Error: no watchpoint at address 0x20001e80 found
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+[stm32f1x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x21000000 pc: 0x080025d6 msp: 0x20004ff8
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+[stm32f1x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x08002c3c msp: 0x20005000
+[stm32f1x.cpu] halted due to breakpoint, current mode: Thread 
+xPSR: 0x01000000 pc: 0x08009d08 msp: 0x20004ff0
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+[stm32f1x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x61000000 pc: 0x080082e6 msp: 0x20004f30
+[stm32f1x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x08002c3c msp: 0x20005000
+[stm32f1x.cpu] halted due to breakpoint, current mode: Thread 
+xPSR: 0x61000000 pc: 0x08009d04 msp: 0x20004ff0
+[stm32f1x.cpu] halted due to breakpoint, current mode: Thread 
+xPSR: 0x21000000 pc: 0x08009750 msp: 0x20004fa8
+  arm mcr cpnum op1 CRn CRm op2 value
+  arm mrc cpnum op1 CRn CRm op2
+  arm reg
+  cti names
+  dap init
+  dap names
+  flash write_image [erase] [unlock] filename [offset [file_type]]
+gdb_report_register_access_error ('enable'|'disable')
+gdb_sync
+get_reg list
+reg [(register_number|register_name) [(value|'force')]]
+set_reg dict
+    stm32f1x.cpu arm mcr cpnum op1 CRn CRm op2 value
+    stm32f1x.cpu arm mrc cpnum op1 CRn CRm op2
+    stm32f1x.cpu arm reg
+  stm32f1x.cpu get_reg list
+  stm32f1x.cpu set_reg dict
+  swo names
+  tpiu names
+
+[stm32f1x.cpu] halted due to single-step, current mode: Thread 
+xPSR: 0x21000000 pc: 0x08009752 msp: 0x20004fa8
+Info : halted: PC: 0x08009752
+[stm32f1x.cpu] halted due to single-step, current mode: Thread 
+xPSR: 0x21000000 pc: 0x08009754 msp: 0x20004fa8
+Info : halted: PC: 0x08009754
+  arm mcr cpnum op1 CRn CRm op2 value
+  arm mrc cpnum op1 CRn CRm op2
+  arm reg
+  cti names
+  dap init
+  dap names
+  flash write_image [erase] [unlock] filename [offset [file_type]]
+gdb_report_register_access_error ('enable'|'disable')
+gdb_sync
+get_reg list
+reg [(register_number|register_name) [(value|'force')]]
+set_reg dict
+    stm32f1x.cpu arm mcr cpnum op1 CRn CRm op2 value
+    stm32f1x.cpu arm mrc cpnum op1 CRn CRm op2
+    stm32f1x.cpu arm reg
+  stm32f1x.cpu get_reg list
+  stm32f1x.cpu set_reg dict
+  swo names
+  tpiu names
+
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+[stm32f1x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x41000000 pc: 0x080011ba msp: 0x20004fac
+[stm32f1x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x08002c3c msp: 0x20005000
+[stm32f1x.cpu] halted due to breakpoint, current mode: Thread 
+xPSR: 0x21000000 pc: 0x08009750 msp: 0x20004fa8
+[stm32f1x.cpu] halted due to single-step, current mode: Thread 
+xPSR: 0x21000000 pc: 0x08009752 msp: 0x20004fa8
+Info : halted: PC: 0x08009752
+[stm32f1x.cpu] halted due to single-step, current mode: Thread 
+xPSR: 0x21000000 pc: 0x08009754 msp: 0x20004fa8
+Info : halted: PC: 0x08009754
+Info : dropped 'telnet' connection
+Info : accepting 'gdb' connection on tcp/3333
+[stm32f1x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x61000000 pc: 0x0800832e msp: 0x20004f30
+[stm32f1x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x08002c3c msp: 0x20005000
+[stm32f1x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x08002c3c msp: 0x20005000
+[stm32f1x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x08002c3c msp: 0x20005000
+Info : dropped 'gdb' connection
+Info : accepting 'telnet' connection on tcp/4444
+[stm32f1x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x08008454 msp: 0x20004fc8
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+Error: error during read: Connection reset by peer
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+Error: error during read: Connection reset by peer
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+invalid command name "quit"
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+[stm32f1x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x08002c3c msp: 0x20005000
+** Programming Started **
+Warn : Adding extra erase range, 0x0800c05c .. 0x0800c3ff
+** Programming Finished **
+** Verify Started **
+** Verified OK **
+** Resetting Target **
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+[stm32f1x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x08002c3c msp: 0x20005000
+** Programming Started **
+Warn : Adding extra erase range, 0x0800bfe4 .. 0x0800bfff
+** Programming Finished **
+** Verify Started **
+** Verified OK **
+** Resetting Target **
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+[stm32f1x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x08002c3c msp: 0x20005000
+** Programming Started **
+Warn : Adding extra erase range, 0x0800c030 .. 0x0800c3ff
+** Programming Finished **
+** Verify Started **
+** Verified OK **
+** Resetting Target **
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+Error: error during read: Connection reset by peer
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+[stm32f1x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x08002c3c msp: 0x20005000
+** Programming Started **
+Warn : Adding extra erase range, 0x0800c5bc .. 0x0800c7ff
+** Programming Finished **
+** Verify Started **
+** Verified OK **
+** Resetting Target **
+Error: error during read: Connection reset by peer
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+[stm32f1x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x08002c3c msp: 0x20005000
+** Programming Started **
+Warn : Adding extra erase range, 0x0800c5dc .. 0x0800c7ff
+** Programming Finished **
+** Verify Started **
+** Verified OK **
+** Resetting Target **
+Error: error during read: Connection reset by peer
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+[stm32f1x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x08002c3c msp: 0x20005000
+** Programming Started **
+Warn : Adding extra erase range, 0x0800c5e8 .. 0x0800c7ff
+** Programming Finished **
+** Verify Started **
+** Verified OK **
+** Resetting Target **
+Error: error during read: Connection reset by peer
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+Info : dropped 'telnet' connection
+Info : accepting 'telnet' connection on tcp/4444
+Info : dropped 'telnet' connection
+shutdown command invoked

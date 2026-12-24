@@ -1,0 +1,10 @@
+openocd -f interface/stlink.cfg -f target/stm32f1x.cfg -c "program build/Debug/Circular_Queue.elf verify reset exit"
+** Programming Started **
+Info : device id = 0x00006410
+Info : flash size = 128 KiB
+Warn : Adding extra erase range, 0x080098c4 .. 0x08009bff
+** Programming Finished **
+** Verify Started **
+** Verified OK **
+** Resetting Target **
+shutdown command invoked

@@ -1,0 +1,29 @@
+{
+  "before_r4": {
+    "flash_bytes": 43760,
+    "ram_bytes": 11464,
+    "bin_bytes": 43760,
+    "bin_sha256": "1a659ff0d70fdda97ef5b13a31f1c0720bfcbafd5e43a52d47ba9dd2c4f3a762",
+    "elf_sha256": "82385a5f23b40f9b2a8481c50b3be60bb214216643c5fa27c1cd4f4d7a5eb874"
+  },
+  "after_r5": {
+    "text": 45020,
+    "data": 1760,
+    "bss": 7792,
+    "flash_bytes": 46780,
+    "ram_bytes": 9552,
+    "flash_pct": 71.38,
+    "ram_pct": 46.64,
+    "bin_bytes": 46780,
+    "bin_sha256": "23802667b0c17676152228aab48cc125b46c9b45751736d5c4759de45d56975a",
+    "elf_sha256": "ff42736a12005fabc7624979b59ab04047eb9ac0e457bf929dc70cbce766d986"
+  },
+  "ram_reclaimed_bytes": 1912,
+  "ram_target_max_bytes": 9600,
+  "flash_delta_bytes": 3020,
+  "pass": true,
+  "notes": [
+    "before values are the R4 clean-build baseline recorded in docs/hw_verify/R4_strategy_bench/result.md",
+    "after values parse arm-none-eabi-size on the freshly clean-built ELF; RAM includes .data + .bss + _user_heap_stack reservation"
+  ]
+}
